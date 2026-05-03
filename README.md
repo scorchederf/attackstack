@@ -32,7 +32,6 @@ The generated MITRE vault lives under:
 ```text
 vault/kb/mitre/
 ├── index.md
-├── all.md
 ├── tactics/
 │   └── index.md
 ├── techniques/
@@ -50,7 +49,7 @@ vault/kb/mitre/
 
 Every rebuild deletes and recreates `vault/kb/mitre/`. It does not delete existing workspace notes.
 
-The vault root also gets `vault/index.md`, which links to the MITRE overview, all-items index, and each generated section.
+The vault root also gets `vault/index.md`, which links to the MITRE overview and each generated section.
 
 ## Workspace Notes
 
@@ -89,7 +88,15 @@ Internal vault links use Obsidian wiki-link syntax with vault-root paths:
 [[kb/mitre/tools/certutil_s0160|certutil (S0160)]]
 ```
 
-External MITRE and reference URLs remain normal markdown links.
+When MITRE ATT&CK URLs point at an object generated in this vault, the builder rewrites them to internal wiki links. External URLs remain normal markdown links only when there is no local generated page.
+
+MITRE inline citation markers are resolved from each object's `external_references` list:
+
+```markdown
+(Citation: WMI 1-3)
+```
+
+If `WMI 1-3` matches an `external_references[].source_name`, the description renders it as a markdown link. If that reference URL points at another generated ATT&CK page, the link is internal; otherwise it stays external. Unmatched citation markers are left unchanged so missing or unusual MITRE source names stay visible.
 
 ## Page Naming
 
@@ -130,9 +137,12 @@ contributors:
 source:
 source_url:
 mitre_url:
+external_references:
 generated_by:
 tags:
 ```
+
+`external_references` is normalized to a compact list of `source_name`, `external_id`, and `url` values. The full ATT&CK description stays in the page body rather than front matter.
 
 Technique and subtechnique pages also include:
 
@@ -162,6 +172,8 @@ Tags are lowercase and slugged for filtering, while raw MITRE values keep MITRE 
 
 Generated object pages do not include a duplicate title heading, summary heading, or MITRE metadata section. They start with the MITRE description, then the workspace note link, then relationship sections such as tools, detection, data components, and references.
 
+Relationship sections render as markdown lists with linked names. Tool and data-component relationships prefer internal wiki links when the target object exists locally.
+
 Technique pages include a compact relationship summary after the description:
 
 ```markdown
@@ -169,22 +181,21 @@ Technique pages include a compact relationship summary after the description:
 **Technique:** [[kb/mitre/techniques/T1059-command-and-scripting-interpreter|T1059 Command and Scripting Interpreter]]
 ```
 
-Subtechniques remain separate pages, but indexes and relationship lists nest subtechniques under their parent techniques.
+Subtechniques remain separate pages, but indexes and relationship lists nest subtechniques under their parent techniques. Parent technique pages roll up tools from their subtechniques so a parent such as `T1053 Scheduled Task/Job` shows tools attached to `T1053.*` child techniques as well as tools directly attached to the parent.
+
+References are built from `external_references`. If a description cites specific references, the page-level References section is limited to those cited entries. The page's own MITRE ATT&CK URL is omitted from References to avoid self-links.
 
 ## Indexes
 
-The build generates focused folder indexes and one grouped all-items index:
+The build generates focused folder indexes:
 
 ```text
-vault/kb/mitre/all.md
 vault/kb/mitre/tactics/index.md
 vault/kb/mitre/techniques/index.md
 vault/kb/mitre/tools/index.md
 vault/kb/mitre/data-sources/index.md
 vault/kb/mitre/data-components/index.md
 ```
-
-The all-items index groups tactics, techniques/subtechniques, tools, data sources, and data components in one page.
 
 ## Templates
 
