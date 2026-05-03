@@ -12,6 +12,10 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0021"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0021"
+    url: "https://attack.mitre.org/datasources/DS0021"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -30,4 +34,4 @@ A malicious online profile representing a user commonly used by adversaries to s
 
 ## References
 
-- [mitre-attack DS0021](https://attack.mitre.org/datasources/DS0021)
+None.

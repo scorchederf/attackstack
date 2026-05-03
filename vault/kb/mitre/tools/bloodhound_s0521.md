@@ -12,6 +12,16 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0521"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0521"
+    url: "https://attack.mitre.org/software/S0521"
+  - source_name: "FoxIT Wocao December 2019"
+    url: "https://www.fox-it.com/media/kadlze5c/201912_report_operation_wocao.pdf"
+  - source_name: "CrowdStrike BloodHound April 2018"
+    url: "https://www.crowdstrike.com/blog/hidden-administrative-accounts-bloodhound-to-the-rescue/"
+  - source_name: "GitHub Bloodhound"
+    url: "https://github.com/BloodHoundAD/BloodHound"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -35,7 +45,7 @@ techniques:
   - "T1615"
 ---
 
-[BloodHound](https://attack.mitre.org/software/S0521) is an Active Directory (AD) reconnaissance tool that can reveal hidden relationships and identify attack paths within an AD environment.(Citation: GitHub Bloodhound)(Citation: CrowdStrike BloodHound April 2018)(Citation: FoxIT Wocao December 2019)
+[[kb/mitre/tools/bloodhound_s0521|BloodHound]] is an Active Directory (AD) reconnaissance tool that can reveal hidden relationships and identify attack paths within an AD environment.([GitHub Bloodhound](https://github.com/BloodHoundAD/BloodHound))([CrowdStrike BloodHound April 2018](https://www.crowdstrike.com/blog/hidden-administrative-accounts-bloodhound-to-the-rescue/))([FoxIT Wocao December 2019](https://www.fox-it.com/media/kadlze5c/201912_report_operation_wocao.pdf))
 
 - [[ws/mitre/tools/bloodhound_s0521-note|Note does not exist, click to create]]
 
@@ -55,7 +65,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S0521](https://attack.mitre.org/software/S0521)
 - [FoxIT Wocao December 2019](https://www.fox-it.com/media/kadlze5c/201912_report_operation_wocao.pdf)
 - [CrowdStrike BloodHound April 2018](https://www.crowdstrike.com/blog/hidden-administrative-accounts-bloodhound-to-the-rescue/)
 - [GitHub Bloodhound](https://github.com/BloodHoundAD/BloodHound)

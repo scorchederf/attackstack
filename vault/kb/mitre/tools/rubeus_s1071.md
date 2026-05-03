@@ -14,6 +14,18 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S1071"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S1071"
+    url: "https://attack.mitre.org/software/S1071"
+  - source_name: "GitHub Rubeus March 2023"
+    url: "https://github.com/GhostPack/Rubeus"
+  - source_name: "FireEye KEGTAP SINGLEMALT October 2020"
+    url: "https://www.fireeye.com/blog/threat-research/2020/10/kegtap-and-singlemalt-with-a-ransomware-chaser.html"
+  - source_name: "DFIR Ryuk 2 Hour Speed Run November 2020"
+    url: "https://thedfirreport.com/2020/11/05/ryuk-speed-run-2-hours-to-ransom/"
+  - source_name: "DFIR Ryuk's Return October 2020"
+    url: "https://thedfirreport.com/2020/10/08/ryuks-return/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -31,7 +43,7 @@ techniques:
   - "T1558.004"
 ---
 
-[Rubeus](https://attack.mitre.org/software/S1071) is a C# toolset designed for raw Kerberos interaction that has been used since at least 2020, including in ransomware operations.(Citation: GitHub Rubeus March 2023)(Citation: FireEye KEGTAP SINGLEMALT October 2020)(Citation: DFIR Ryuk's Return October 2020)(Citation: DFIR Ryuk 2 Hour Speed Run November 2020)
+[[kb/mitre/tools/rubeus_s1071|Rubeus]] is a C# toolset designed for raw Kerberos interaction that has been used since at least 2020, including in ransomware operations.([GitHub Rubeus March 2023](https://github.com/GhostPack/Rubeus))([FireEye KEGTAP SINGLEMALT October 2020](https://www.fireeye.com/blog/threat-research/2020/10/kegtap-and-singlemalt-with-a-ransomware-chaser.html))([DFIR Ryuk's Return October 2020](https://thedfirreport.com/2020/10/08/ryuks-return/))([DFIR Ryuk 2 Hour Speed Run November 2020](https://thedfirreport.com/2020/11/05/ryuk-speed-run-2-hours-to-ransom/))
 
 - [[ws/mitre/tools/rubeus_s1071-note|Note does not exist, click to create]]
 
@@ -45,7 +57,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S1071](https://attack.mitre.org/software/S1071)
 - [GitHub Rubeus March 2023](https://github.com/GhostPack/Rubeus)
 - [FireEye KEGTAP SINGLEMALT October 2020](https://www.fireeye.com/blog/threat-research/2020/10/kegtap-and-singlemalt-with-a-ransomware-chaser.html)
 - [DFIR Ryuk 2 Hour Speed Run November 2020](https://thedfirreport.com/2020/11/05/ryuk-speed-run-2-hours-to-ransom/)

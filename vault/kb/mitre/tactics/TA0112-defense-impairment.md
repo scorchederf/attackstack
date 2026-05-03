@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0112"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0112"
+    url: "https://attack.mitre.org/tactics/TA0112"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/defense-impairment"
 shortname: "defense-impairment"
-technique_count: "56"
+technique_count: 56
 techniques:
   - "T1112"
   - "T1207"
@@ -145,4 +149,4 @@ Defense Impairment consists of techniques that degrade, disable, or undermine th
 
 ## References
 
-- [mitre-attack TA0112](https://attack.mitre.org/tactics/TA0112)
+None.

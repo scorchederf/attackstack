@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0488"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0488"
+    url: "https://attack.mitre.org/software/S0488"
+  - source_name: "CME Github September 2018"
+    url: "https://github.com/byt3bl33d3r/CrackMapExec/wiki/SMB-Command-Reference"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -44,7 +50,7 @@ techniques:
   - "T1680"
 ---
 
-[CrackMapExec](https://attack.mitre.org/software/S0488), or CME, is a post-exploitation tool developed in Python and designed for penetration testing against networks. [CrackMapExec](https://attack.mitre.org/software/S0488) collects Active Directory information to conduct lateral movement through targeted networks.(Citation: CME Github September 2018)
+[[kb/mitre/tools/crackmapexec_s0488|CrackMapExec]], or CME, is a post-exploitation tool developed in Python and designed for penetration testing against networks. [[kb/mitre/tools/crackmapexec_s0488|CrackMapExec]] collects Active Directory information to conduct lateral movement through targeted networks.([CME Github September 2018](https://github.com/byt3bl33d3r/CrackMapExec/wiki/SMB-Command-Reference))
 
 - [[ws/mitre/tools/crackmapexec_s0488-note|Note does not exist, click to create]]
 
@@ -73,5 +79,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0488](https://attack.mitre.org/software/S0488)
 - [CME Github September 2018](https://github.com/byt3bl33d3r/CrackMapExec/wiki/SMB-Command-Reference)

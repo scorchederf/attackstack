@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0445"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0445"
+    url: "https://attack.mitre.org/software/S0445"
+  - source_name: "FOX-IT May 2016 Mofang"
+    url: "https://foxitsecurity.files.wordpress.com/2016/06/fox-it_mofang_threatreport_tlp-white.pdf"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -40,7 +46,7 @@ techniques:
   - "T1560"
 ---
 
-[ShimRatReporter](https://attack.mitre.org/software/S0445) is a tool used by suspected Chinese adversary [Mofang](https://attack.mitre.org/groups/G0103) to automatically conduct initial discovery. The details from this discovery are used to customize follow-on payloads (such as [ShimRat](https://attack.mitre.org/software/S0444)) as well as set up faux infrastructure which mimics the adversary's targets. [ShimRatReporter](https://attack.mitre.org/software/S0445) has been used in campaigns targeting multiple countries and sectors including government, military, critical infrastructure, automobile, and weapons development.(Citation: FOX-IT May 2016 Mofang)
+[[kb/mitre/tools/shimratreporter_s0445|ShimRatReporter]] is a tool used by suspected Chinese adversary [Mofang](https://attack.mitre.org/groups/G0103) to automatically conduct initial discovery. The details from this discovery are used to customize follow-on payloads (such as [ShimRat](https://attack.mitre.org/software/S0444)) as well as set up faux infrastructure which mimics the adversary's targets. [[kb/mitre/tools/shimratreporter_s0445|ShimRatReporter]] has been used in campaigns targeting multiple countries and sectors including government, military, critical infrastructure, automobile, and weapons development.([FOX-IT May 2016 Mofang](https://foxitsecurity.files.wordpress.com/2016/06/fox-it_mofang_threatreport_tlp-white.pdf))
 
 - [[ws/mitre/tools/shimratreporter_s0445-note|Note does not exist, click to create]]
 
@@ -65,5 +71,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0445](https://attack.mitre.org/software/S0445)
 - [FOX-IT May 2016 Mofang](https://foxitsecurity.files.wordpress.com/2016/06/fox-it_mofang_threatreport_tlp-white.pdf)

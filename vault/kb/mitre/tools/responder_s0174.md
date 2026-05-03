@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0174"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0174"
+    url: "https://attack.mitre.org/software/S0174"
+  - source_name: "GitHub Responder"
+    url: "https://github.com/SpiderLabs/Responder"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -24,7 +30,7 @@ techniques:
   - "T1557.001"
 ---
 
-Responder is an open source tool used for LLMNR, NBT-NS and MDNS poisoning, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication. (Citation: GitHub Responder)
+Responder is an open source tool used for LLMNR, NBT-NS and MDNS poisoning, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication. ([GitHub Responder](https://github.com/SpiderLabs/Responder))
 
 - [[ws/mitre/tools/responder_s0174-note|Note does not exist, click to create]]
 
@@ -35,5 +41,4 @@ Responder is an open source tool used for LLMNR, NBT-NS and MDNS poisoning, with
 
 ## References
 
-- [mitre-attack S0174](https://attack.mitre.org/software/S0174)
 - [GitHub Responder](https://github.com/SpiderLabs/Responder)

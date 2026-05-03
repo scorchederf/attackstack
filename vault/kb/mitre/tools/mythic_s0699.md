@@ -13,6 +13,18 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0699"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0699"
+    url: "https://attack.mitre.org/software/S0699"
+  - source_name: "RecordedFuture 2021 Ad Infra"
+    url: "https://go.recordedfuture.com/hubfs/reports/cta-2022-0118.pdf"
+  - source_name: "Mythic Github"
+    url: "https://github.com/its-a-feature/Mythic"
+  - source_name: "Mythic SpecterOps"
+    url: "https://posts.specterops.io/a-change-of-mythic-proportions-21debeb03617"
+  - source_name: "Mythc Documentation"
+    url: "https://docs.mythic-c2.net/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -42,7 +54,7 @@ techniques:
   - "T1573.002"
 ---
 
-[Mythic](https://attack.mitre.org/software/S0699) is an open source, cross-platform post-exploitation/command and control platform. [Mythic](https://attack.mitre.org/software/S0699) is designed to "plug-n-play" with various agents and communication channels.(Citation: Mythic Github)(Citation: Mythic SpecterOps)(Citation: Mythc Documentation) Deployed [Mythic](https://attack.mitre.org/software/S0699) C2 servers have been observed as part of potentially malicious infrastructure.(Citation: RecordedFuture 2021 Ad Infra)
+[[kb/mitre/tools/mythic_s0699|Mythic]] is an open source, cross-platform post-exploitation/command and control platform. [[kb/mitre/tools/mythic_s0699|Mythic]] is designed to "plug-n-play" with various agents and communication channels.([Mythic Github](https://github.com/its-a-feature/Mythic))([Mythic SpecterOps](https://posts.specterops.io/a-change-of-mythic-proportions-21debeb03617))([Mythc Documentation](https://docs.mythic-c2.net/)) Deployed [[kb/mitre/tools/mythic_s0699|Mythic]] C2 servers have been observed as part of potentially malicious infrastructure.([RecordedFuture 2021 Ad Infra](https://go.recordedfuture.com/hubfs/reports/cta-2022-0118.pdf))
 
 - [[ws/mitre/tools/mythic_s0699-note|Note does not exist, click to create]]
 
@@ -64,7 +76,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S0699](https://attack.mitre.org/software/S0699)
 - [RecordedFuture 2021 Ad Infra](https://go.recordedfuture.com/hubfs/reports/cta-2022-0118.pdf)
 - [Mythic Github](https://github.com/its-a-feature/Mythic)
 - [Mythic SpecterOps](https://posts.specterops.io/a-change-of-mythic-proportions-21debeb03617)

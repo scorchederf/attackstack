@@ -14,6 +14,21 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S1063"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S1063"
+    url: "https://attack.mitre.org/software/S1063"
+  - source_name: "BRc4"
+  - source_name: "MDSec Brute Ratel August 2022"
+    url: "https://www.mdsec.co.uk/2022/08/part-3-how-i-met-your-beacon-brute-ratel/"
+  - source_name: "Dark Vortex Brute Ratel C4"
+    url: "https://bruteratel.com/"
+  - source_name: "Palo Alto Brute Ratel July 2022"
+    url: "https://unit42.paloaltonetworks.com/brute-ratel-c4-tool/"
+  - source_name: "Trend Micro Black Basta October 2022"
+    url: "https://www.trendmicro.com/en_us/research/22/j/black-basta-infiltrates-networks-via-qakbot-brute-ratel-and-coba.html"
+  - source_name: "SANS Brute Ratel October 2022"
+    url: "https://www.sans.org/blog/cracked-brute-ratel-c4-framework-proliferates-across-the-cybercriminal-underground/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -60,7 +75,7 @@ techniques:
   - "T1685"
 ---
 
-[Brute Ratel C4](https://attack.mitre.org/software/S1063) is a commercial red-teaming and adversarial attack simulation tool that first appeared in December 2020. [Brute Ratel C4](https://attack.mitre.org/software/S1063) was specifically designed to avoid detection by endpoint detection and response (EDR) and antivirus (AV) capabilities, and deploys agents called badgers to enable arbitrary command execution for lateral movement, privilege escalation, and persistence. In September 2022, a cracked version of [Brute Ratel C4](https://attack.mitre.org/software/S1063) was leaked in the cybercriminal underground, leading to its use by threat actors.(Citation: Dark Vortex Brute Ratel C4)(Citation: Palo Alto Brute Ratel July 2022)(Citation: MDSec Brute Ratel August 2022)(Citation: SANS Brute Ratel October 2022)(Citation: Trend Micro Black Basta October 2022)
+[[kb/mitre/tools/brute_ratel_c4_s1063|Brute Ratel C4]] is a commercial red-teaming and adversarial attack simulation tool that first appeared in December 2020. [[kb/mitre/tools/brute_ratel_c4_s1063|Brute Ratel C4]] was specifically designed to avoid detection by endpoint detection and response (EDR) and antivirus (AV) capabilities, and deploys agents called badgers to enable arbitrary command execution for lateral movement, privilege escalation, and persistence. In September 2022, a cracked version of [[kb/mitre/tools/brute_ratel_c4_s1063|Brute Ratel C4]] was leaked in the cybercriminal underground, leading to its use by threat actors.([Dark Vortex Brute Ratel C4](https://bruteratel.com/))([Palo Alto Brute Ratel July 2022](https://unit42.paloaltonetworks.com/brute-ratel-c4-tool/))([MDSec Brute Ratel August 2022](https://www.mdsec.co.uk/2022/08/part-3-how-i-met-your-beacon-brute-ratel/))([SANS Brute Ratel October 2022](https://www.sans.org/blog/cracked-brute-ratel-c4-framework-proliferates-across-the-cybercriminal-underground/))([Trend Micro Black Basta October 2022](https://www.trendmicro.com/en_us/research/22/j/black-basta-infiltrates-networks-via-qakbot-brute-ratel-and-coba.html))
 
 - [[ws/mitre/tools/brute_ratel_c4_s1063-note|Note does not exist, click to create]]
 
@@ -102,8 +117,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S1063](https://attack.mitre.org/software/S1063)
-- BRc4
 - [MDSec Brute Ratel August 2022](https://www.mdsec.co.uk/2022/08/part-3-how-i-met-your-beacon-brute-ratel/)
 - [Dark Vortex Brute Ratel C4](https://bruteratel.com/)
 - [Palo Alto Brute Ratel July 2022](https://unit42.paloaltonetworks.com/brute-ratel-c4-tool/)

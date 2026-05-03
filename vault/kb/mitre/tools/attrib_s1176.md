@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S1176"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S1176"
+    url: "https://attack.mitre.org/software/S1176"
+  - source_name: "Microsoft attrib 2023"
+    url: "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/attrib"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -27,7 +33,7 @@ techniques:
   - "T1564.001"
 ---
 
-[attrib](https://attack.mitre.org/software/S1176) is a Windows utility used to display, set or remove attributes assigned to files or directories.(Citation: Microsoft attrib 2023) 
+[[kb/mitre/tools/attrib_s1176|attrib]] is a Windows utility used to display, set or remove attributes assigned to files or directories.([Microsoft attrib 2023](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/attrib)) 
 
 - [[ws/mitre/tools/attrib_s1176-note|Note does not exist, click to create]]
 
@@ -37,5 +43,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S1176](https://attack.mitre.org/software/S1176)
 - [Microsoft attrib 2023](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/attrib)

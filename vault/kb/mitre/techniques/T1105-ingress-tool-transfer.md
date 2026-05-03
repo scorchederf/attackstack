@@ -22,6 +22,22 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1105"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1105"
+    url: "https://attack.mitre.org/techniques/T1105"
+  - source_name: "T1105: Trellix_search-ms"
+    url: "https://www.trellix.com/blogs/research/beyond-file-search-a-novel-method/"
+  - source_name: "Google Cloud Threat Intelligence COSCMICENERGY 2023"
+    url: "https://cloud.google.com/blog/topics/threat-intelligence/cosmicenergy-ot-malware-russian-response/"
+  - source_name: "Dropbox Malware Sync"
+    url: "https://www.technologyreview.com/2013/08/21/83143/dropbox-and-similar-services-can-sync-malware/"
+  - source_name: "University of Birmingham C2"
+    url: "https://arxiv.org/ftp/arxiv/papers/1408/1408.1136.pdf"
+  - source_name: "t1105_lolbas"
+    url: "https://lolbas-project.github.io/#t1105"
+  - source_name: "PTSecurity Cobalt Dec 2016"
+    url: "https://www.ptsecurity.com/upload/corporate/ww-en/analytics/Cobalt-Snatch-eng.pdf"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -42,8 +58,14 @@ platforms:
   - "macOS"
   - "Network Devices"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0039"
+  - "DC0064"
+  - "DC0078"
+  - "DC0082"
 tools:
   - "S1087"
   - "S0190"
@@ -67,13 +89,13 @@ tools:
   - "S0633"
 ---
 
-Adversaries may transfer tools or other files from an external system into a compromised environment. Tools or files may be copied from an external adversary-controlled system to the victim network through the command and control channel or through alternate protocols such as [ftp](https://attack.mitre.org/software/S0095). Once present, adversaries may also transfer/spread tools between victim devices within a compromised environment (i.e. [Lateral Tool Transfer](https://attack.mitre.org/techniques/T1570)). 
+Adversaries may transfer tools or other files from an external system into a compromised environment. Tools or files may be copied from an external adversary-controlled system to the victim network through the command and control channel or through alternate protocols such as [[kb/mitre/tools/ftp_s0095|ftp]]. Once present, adversaries may also transfer/spread tools between victim devices within a compromised environment (i.e. [[kb/mitre/techniques/T1570-lateral-tool-transfer|Lateral Tool Transfer]]). 
 
-On Windows, adversaries may use various utilities to download tools, such as `copy`, `finger`, [certutil](https://attack.mitre.org/software/S0160), and [PowerShell](https://attack.mitre.org/techniques/T1059/001) commands such as <code>IEX(New-Object Net.WebClient).downloadString()</code> and <code>Invoke-WebRequest</code>. On Linux and macOS systems, a variety of utilities also exist, such as `curl`, `scp`, `sftp`, `tftp`, `rsync`, `finger`, and `wget`.(Citation: t1105_lolbas)  A number of these tools, such as `wget`, `curl`, and `scp`, also exist on ESXi. After downloading a file, a threat actor may attempt to verify its integrity by checking its hash value (e.g., via `certutil -hashfile`).(Citation: Google Cloud Threat Intelligence COSCMICENERGY 2023)
+On Windows, adversaries may use various utilities to download tools, such as `copy`, `finger`, [[kb/mitre/tools/certutil_s0160|certutil]], and [[kb/mitre/techniques/T1059.001-powershell|PowerShell]] commands such as `IEX(New-Object Net.WebClient).downloadString()` and `Invoke-WebRequest`. On Linux and macOS systems, a variety of utilities also exist, such as `curl`, `scp`, `sftp`, `tftp`, `rsync`, `finger`, and `wget`.([t1105_lolbas](https://lolbas-project.github.io/#t1105))  A number of these tools, such as `wget`, `curl`, and `scp`, also exist on ESXi. After downloading a file, a threat actor may attempt to verify its integrity by checking its hash value (e.g., via `certutil -hashfile`).([Google Cloud Threat Intelligence COSCMICENERGY 2023](https://cloud.google.com/blog/topics/threat-intelligence/cosmicenergy-ot-malware-russian-response/))
 
-Adversaries may also abuse installers and package managers, such as `yum` or `winget`, to download tools to victim hosts. Adversaries have also abused file application features, such as the Windows `search-ms` protocol handler, to deliver malicious files to victims through remote file searches invoked by [User Execution](https://attack.mitre.org/techniques/T1204) (typically after interacting with [Phishing](https://attack.mitre.org/techniques/T1566) lures).(Citation: T1105: Trellix_search-ms)
+Adversaries may also abuse installers and package managers, such as `yum` or `winget`, to download tools to victim hosts. Adversaries have also abused file application features, such as the Windows `search-ms` protocol handler, to deliver malicious files to victims through remote file searches invoked by [[kb/mitre/techniques/T1204-user-execution|User Execution]] (typically after interacting with [[kb/mitre/techniques/T1566-phishing|Phishing]] lures).([T1105: Trellix_search-ms](https://www.trellix.com/blogs/research/beyond-file-search-a-novel-method/))
 
-Files can also be transferred using various [Web Service](https://attack.mitre.org/techniques/T1102)s as well as native or otherwise present tools on the victim system.(Citation: PTSecurity Cobalt Dec 2016) In some cases, adversaries may be able to leverage services that sync between a web-based and an on-premises client, such as Dropbox or OneDrive, to transfer files onto victim systems. For example, by compromising a cloud account and logging into the service's web portal, an adversary may be able to trigger an automatic syncing process that transfers the file onto the victim's machine.(Citation: Dropbox Malware Sync)
+Files can also be transferred using various [[kb/mitre/techniques/T1102-web-service|Web Service]]s as well as native or otherwise present tools on the victim system.([PTSecurity Cobalt Dec 2016](https://www.ptsecurity.com/upload/corporate/ww-en/analytics/Cobalt-Snatch-eng.pdf)) In some cases, adversaries may be able to leverage services that sync between a web-based and an on-premises client, such as Dropbox or OneDrive, to transfer files onto victim systems. For example, by compromising a cloud account and logging into the service's web portal, an adversary may be able to trigger an automatic syncing process that transfers the file onto the victim's machine.([Dropbox Malware Sync](https://www.technologyreview.com/2013/08/21/83143/dropbox-and-similar-services-can-sync-malware/))
 
 **Tactics:** [[kb/mitre/tactics/TA0011-command-and-control|TA0011 Command and Control]]  
 **Technique:** [[kb/mitre/techniques/T1105-ingress-tool-transfer|T1105 Ingress Tool Transfer]]
@@ -105,18 +127,20 @@ Files can also be transferred using various [Web Service](https://attack.mitre.o
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0060 Detect Ingress Tool Transfers via Behavioral Chain](https://attack.mitre.org/detectionstrategies/DET0060)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0039-file-creation|DC0039 File Creation]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
+- [[kb/mitre/data-components/DC0078-network-traffic-flow|DC0078 Network Traffic Flow]]
+- [[kb/mitre/data-components/DC0082-network-connection-creation|DC0082 Network Connection Creation]]
 
 ## References
 
-- [mitre-attack T1105](https://attack.mitre.org/techniques/T1105)
 - [T1105: Trellix_search-ms](https://www.trellix.com/blogs/research/beyond-file-search-a-novel-method/)
 - [Google Cloud Threat Intelligence COSCMICENERGY 2023](https://cloud.google.com/blog/topics/threat-intelligence/cosmicenergy-ot-malware-russian-response/)
 - [Dropbox Malware Sync](https://www.technologyreview.com/2013/08/21/83143/dropbox-and-similar-services-can-sync-malware/)
-- [University of Birmingham C2](https://arxiv.org/ftp/arxiv/papers/1408/1408.1136.pdf)
 - [t1105_lolbas](https://lolbas-project.github.io/#t1105)
 - [PTSecurity Cobalt Dec 2016](https://www.ptsecurity.com/upload/corporate/ww-en/analytics/Cobalt-Snatch-eng.pdf)

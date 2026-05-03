@@ -13,6 +13,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0024"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0024"
+    url: "https://attack.mitre.org/datasources/DS0024"
+  - source_name: "Microsoft Registry"
+    url: "https://docs.microsoft.com/en-us/windows/win32/sysinfo/registry"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +27,7 @@ tags:
 data_components: []
 ---
 
-A Windows OS hierarchical database that stores much of the information and settings for software programs, hardware devices, user preferences, and operating-system configurations(Citation: Microsoft Registry)
+A Windows OS hierarchical database that stores much of the information and settings for software programs, hardware devices, user preferences, and operating-system configurations([Microsoft Registry](https://docs.microsoft.com/en-us/windows/win32/sysinfo/registry))
 
 - [[ws/mitre/data-sources/DS0024-windows-registry-note|Note does not exist, click to create]]
 
@@ -31,5 +37,4 @@ A Windows OS hierarchical database that stores much of the information and setti
 
 ## References
 
-- [mitre-attack DS0024](https://attack.mitre.org/datasources/DS0024)
 - [Microsoft Registry](https://docs.microsoft.com/en-us/windows/win32/sysinfo/registry)

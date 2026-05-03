@@ -12,6 +12,10 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1574"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1574"
+    url: "https://attack.mitre.org/techniques/T1574"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -30,9 +34,19 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
-tools: []
+data_components:
+  - "DC0016"
+  - "DC0032"
+  - "DC0039"
+  - "DC0041"
+  - "DC0061"
+  - "DC0063"
+tools:
+  - "S1063"
+  - "S0363"
+  - "S0194"
 ---
 
 Adversaries may execute their own malicious payloads by hijacking the way operating systems run programs. Hijacking execution flow can be for the purposes of persistence, since this hijacked execution may reoccur over time. Adversaries may also use these mechanisms to elevate privileges or evade defenses, such as application control or other restrictions on execution.
@@ -46,16 +60,23 @@ There are many ways an adversary may hijack the flow of execution, including by 
 
 ## Tools
 
-None.
+- [[kb/mitre/tools/brute_ratel_c4_s1063|Brute Ratel C4 (S1063)]]
+- [[kb/mitre/tools/empire_s0363|Empire (S0363)]]
+- [[kb/mitre/tools/powersploit_s0194|PowerSploit (S0194)]]
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0218 Detection Strategy for Hijack Execution Flow across OS platforms.](https://attack.mitre.org/detectionstrategies/DET0218)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0016-module-load|DC0016 Module Load]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0039-file-creation|DC0039 File Creation]]
+- [[kb/mitre/data-components/DC0041-service-metadata|DC0041 Service Metadata]]
+- [[kb/mitre/data-components/DC0061-file-modification|DC0061 File Modification]]
+- [[kb/mitre/data-components/DC0063-windows-registry-key-modification|DC0063 Windows Registry Key Modification]]
 
 ## References
 
-- [mitre-attack T1574](https://attack.mitre.org/techniques/T1574)
+None.

@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0581"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0581"
+    url: "https://attack.mitre.org/software/S0581"
+  - source_name: "Unit 42 IronNetInjector February 2021"
+    url: "https://unit42.paloaltonetworks.com/ironnetinjector/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -32,7 +38,7 @@ techniques:
   - "T1140"
 ---
 
-[IronNetInjector](https://attack.mitre.org/software/S0581) is a [Turla](https://attack.mitre.org/groups/G0010) toolchain that utilizes scripts from the open-source IronPython implementation of Python with a .NET injector to drop one or more payloads including [ComRAT](https://attack.mitre.org/software/S0126).(Citation: Unit 42 IronNetInjector February 2021 )
+[[kb/mitre/tools/ironnetinjector_s0581|IronNetInjector]] is a [Turla](https://attack.mitre.org/groups/G0010) toolchain that utilizes scripts from the open-source IronPython implementation of Python with a .NET injector to drop one or more payloads including [ComRAT](https://attack.mitre.org/software/S0126).([Unit 42 IronNetInjector February 2021](https://unit42.paloaltonetworks.com/ironnetinjector/))
 
 - [[ws/mitre/tools/ironnetinjector_s0581-note|Note does not exist, click to create]]
 
@@ -49,5 +55,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0581](https://attack.mitre.org/software/S0581)
-- [Unit 42 IronNetInjector February 2021 ](https://unit42.paloaltonetworks.com/ironnetinjector/)
+- [Unit 42 IronNetInjector February 2021](https://unit42.paloaltonetworks.com/ironnetinjector/)

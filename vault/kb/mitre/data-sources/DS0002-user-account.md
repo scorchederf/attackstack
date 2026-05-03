@@ -14,6 +14,10 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0002"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0002"
+    url: "https://attack.mitre.org/datasources/DS0002"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -32,4 +36,4 @@ A profile representing a user, device, service, or application used to authentic
 
 ## References
 
-- [mitre-attack DS0002](https://attack.mitre.org/datasources/DS0002)
+None.

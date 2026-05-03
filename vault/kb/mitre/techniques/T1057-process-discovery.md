@@ -13,6 +13,18 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1057"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1057"
+    url: "https://attack.mitre.org/techniques/T1057"
+  - source_name: "show_processes_cisco_cmd"
+    url: "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/show_monitor_permit_list_through_show_process_memory.html#wp3599497760"
+  - source_name: "Crowdstrike Hypervisor Jackpotting Pt 2 2021"
+    url: "https://www.crowdstrike.com/en-us/blog/hypervisor-jackpotting-ecrime-actors-increase-targeting-of-esxi-servers/"
+  - source_name: "US-CERT-TA18-106A"
+    url: "https://www.us-cert.gov/ncas/alerts/TA18-106A"
+  - source_name: "Sygnia ESXi Ransomware 2025"
+    url: "https://www.sygnia.co/blog/esxi-ransomware-ssh-tunneling-defense-strategies/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -33,8 +45,14 @@ platforms:
   - "macOS"
   - "Network Devices"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0034"
+  - "DC0035"
+  - "DC0055"
+  - "DC0064"
 tools:
   - "S1087"
   - "S1063"
@@ -51,11 +69,11 @@ tools:
   - "S0057"
 ---
 
-Adversaries may attempt to get information about running processes on a system. Information obtained could be used to gain an understanding of common software/applications running on systems within the network. Administrator or otherwise elevated access may provide better process details. Adversaries may use the information from [Process Discovery](https://attack.mitre.org/techniques/T1057) during automated discovery to shape follow-on behaviors, including whether or not the adversary fully infects the target and/or attempts specific actions.
+Adversaries may attempt to get information about running processes on a system. Information obtained could be used to gain an understanding of common software/applications running on systems within the network. Administrator or otherwise elevated access may provide better process details. Adversaries may use the information from [[kb/mitre/techniques/T1057-process-discovery|Process Discovery]] during automated discovery to shape follow-on behaviors, including whether or not the adversary fully infects the target and/or attempts specific actions.
 
-In Windows environments, adversaries could obtain details on running processes using the [Tasklist](https://attack.mitre.org/software/S0057) utility via [cmd](https://attack.mitre.org/software/S0106) or <code>Get-Process</code> via [PowerShell](https://attack.mitre.org/techniques/T1059/001). Information about processes can also be extracted from the output of [Native API](https://attack.mitre.org/techniques/T1106) calls such as <code>CreateToolhelp32Snapshot</code>. In Mac and Linux, this is accomplished with the <code>ps</code> command. Adversaries may also opt to enumerate processes via `/proc`. ESXi also supports use of the `ps` command, as well as `esxcli system process list`.(Citation: Sygnia ESXi Ransomware 2025)(Citation: Crowdstrike Hypervisor Jackpotting Pt 2 2021)
+In Windows environments, adversaries could obtain details on running processes using the [[kb/mitre/tools/tasklist_s0057|Tasklist]] utility via [[kb/mitre/tools/cmd_s0106|cmd]] or `Get-Process` via [[kb/mitre/techniques/T1059.001-powershell|PowerShell]]. Information about processes can also be extracted from the output of [[kb/mitre/techniques/T1106-native-api|Native API]] calls such as `CreateToolhelp32Snapshot`. In Mac and Linux, this is accomplished with the `ps` command. Adversaries may also opt to enumerate processes via `/proc`. ESXi also supports use of the `ps` command, as well as `esxcli system process list`.([Sygnia ESXi Ransomware 2025](https://www.sygnia.co/blog/esxi-ransomware-ssh-tunneling-defense-strategies/))([Crowdstrike Hypervisor Jackpotting Pt 2 2021](https://www.crowdstrike.com/en-us/blog/hypervisor-jackpotting-ecrime-actors-increase-targeting-of-esxi-servers/))
 
-On network devices, [Network Device CLI](https://attack.mitre.org/techniques/T1059/008) commands such as `show processes` can be used to display current running processes.(Citation: US-CERT-TA18-106A)(Citation: show_processes_cisco_cmd)
+On network devices, [[kb/mitre/techniques/T1059.008-network-device-cli|Network Device CLI]] commands such as `show processes` can be used to display current running processes.([US-CERT-TA18-106A](https://www.us-cert.gov/ncas/alerts/TA18-106A))([show_processes_cisco_cmd](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/show_monitor_permit_list_through_show_process_memory.html#wp3599497760))
 
 **Tactics:** [[kb/mitre/tactics/TA0007-discovery|TA0007 Discovery]]  
 **Technique:** [[kb/mitre/techniques/T1057-process-discovery|T1057 Process Discovery]]
@@ -80,15 +98,18 @@ On network devices, [Network Device CLI](https://attack.mitre.org/techniques/T10
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0034 Detection of Adversarial Process Discovery Behavior](https://attack.mitre.org/detectionstrategies/DET0034)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0034-process-metadata|DC0034 Process Metadata]]
+- [[kb/mitre/data-components/DC0035-process-access|DC0035 Process Access]]
+- [[kb/mitre/data-components/DC0055-file-access|DC0055 File Access]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
 
 ## References
 
-- [mitre-attack T1057](https://attack.mitre.org/techniques/T1057)
 - [show_processes_cisco_cmd](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/show_monitor_permit_list_through_show_process_memory.html#wp3599497760)
 - [Crowdstrike Hypervisor Jackpotting Pt 2 2021](https://www.crowdstrike.com/en-us/blog/hypervisor-jackpotting-ecrime-actors-increase-targeting-of-esxi-servers/)
 - [US-CERT-TA18-106A](https://www.us-cert.gov/ncas/alerts/TA18-106A)

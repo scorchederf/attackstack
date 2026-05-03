@@ -12,6 +12,16 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0194"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0194"
+    url: "https://attack.mitre.org/software/S0194"
+  - source_name: "PowerShellMagazine PowerSploit July 2014"
+    url: "http://www.powershellmagazine.com/2014/07/08/powersploit/"
+  - source_name: "GitHub PowerSploit May 2012"
+    url: "https://github.com/PowerShellMafia/PowerSploit"
+  - source_name: "PowerSploit Documentation"
+    url: "http://powersploit.readthedocs.io"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -52,7 +62,7 @@ techniques:
   - "T1620"
 ---
 
-[PowerSploit](https://attack.mitre.org/software/S0194) is an open source, offensive security framework comprised of [PowerShell](https://attack.mitre.org/techniques/T1059/001) modules and scripts that perform a wide range of tasks related to penetration testing such as code execution, persistence, bypassing anti-virus, recon, and exfiltration. (Citation: GitHub PowerSploit May 2012) (Citation: PowerShellMagazine PowerSploit July 2014) (Citation: PowerSploit Documentation)
+[[kb/mitre/tools/powersploit_s0194|PowerSploit]] is an open source, offensive security framework comprised of [[kb/mitre/techniques/T1059.001-powershell|PowerShell]] modules and scripts that perform a wide range of tasks related to penetration testing such as code execution, persistence, bypassing anti-virus, recon, and exfiltration. ([GitHub PowerSploit May 2012](https://github.com/PowerShellMafia/PowerSploit)) ([PowerShellMagazine PowerSploit July 2014](http://www.powershellmagazine.com/2014/07/08/powersploit/)) ([PowerSploit Documentation](http://powersploit.readthedocs.io))
 
 - [[ws/mitre/tools/powersploit_s0194-note|Note does not exist, click to create]]
 
@@ -89,7 +99,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S0194](https://attack.mitre.org/software/S0194)
 - [PowerShellMagazine PowerSploit July 2014](http://www.powershellmagazine.com/2014/07/08/powersploit/)
 - [GitHub PowerSploit May 2012](https://github.com/PowerShellMafia/PowerSploit)
 - [PowerSploit Documentation](http://powersploit.readthedocs.io)

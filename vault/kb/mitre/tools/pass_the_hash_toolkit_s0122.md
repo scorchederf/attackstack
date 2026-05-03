@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0122"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0122"
+    url: "https://attack.mitre.org/software/S0122"
+  - source_name: "Mandiant APT1"
+    url: "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ techniques:
   - "T1550.002"
 ---
 
-[Pass-The-Hash Toolkit](https://attack.mitre.org/software/S0122) is a toolkit that allows an adversary to "pass" a password hash (without knowing the original password) to log in to systems. (Citation: Mandiant APT1)
+[[kb/mitre/tools/pass_the_hash_toolkit_s0122|Pass-The-Hash Toolkit]] is a toolkit that allows an adversary to "pass" a password hash (without knowing the original password) to log in to systems. ([Mandiant APT1](https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf))
 
 - [[ws/mitre/tools/pass_the_hash_toolkit_s0122-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0122](https://attack.mitre.org/software/S0122)
 - [Mandiant APT1](https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf)

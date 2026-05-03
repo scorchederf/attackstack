@@ -14,6 +14,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0033"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0033"
+    url: "https://attack.mitre.org/datasources/DS0033"
+  - source_name: "Microsoft NFS Overview"
+    url: "https://docs.microsoft.com/en-us/windows-server/storage/nfs/nfs-overview"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ tags:
 data_components: []
 ---
 
-A storage resource (typically a folder or drive) made available from one host to others using network protocols, such as Server Message Block (SMB) or Network File System (NFS)(Citation: Microsoft NFS Overview)
+A storage resource (typically a folder or drive) made available from one host to others using network protocols, such as Server Message Block (SMB) or Network File System (NFS)([Microsoft NFS Overview](https://docs.microsoft.com/en-us/windows-server/storage/nfs/nfs-overview))
 
 - [[ws/mitre/data-sources/DS0033-network-share-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ A storage resource (typically a folder or drive) made available from one host to
 
 ## References
 
-- [mitre-attack DS0033](https://attack.mitre.org/datasources/DS0033)
 - [Microsoft NFS Overview](https://docs.microsoft.com/en-us/windows-server/storage/nfs/nfs-overview)

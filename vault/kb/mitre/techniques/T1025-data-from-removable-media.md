@@ -13,6 +13,10 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1025"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1025"
+    url: "https://attack.mitre.org/techniques/T1025"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,14 +33,18 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0042"
+  - "DC0055"
 tools: []
 ---
 
-Adversaries may search connected removable media on computers they have compromised to find files of interest. Sensitive data can be collected from any removable media (optical disk drive, USB memory, etc.) connected to the compromised system prior to Exfiltration. Interactive command shells may be in use, and common functionality within [cmd](https://attack.mitre.org/software/S0106) may be used to gather information. 
+Adversaries may search connected removable media on computers they have compromised to find files of interest. Sensitive data can be collected from any removable media (optical disk drive, USB memory, etc.) connected to the compromised system prior to Exfiltration. Interactive command shells may be in use, and common functionality within [[kb/mitre/tools/cmd_s0106|cmd]] may be used to gather information. 
 
-Some adversaries may also use [Automated Collection](https://attack.mitre.org/techniques/T1119) on removable media.
+Some adversaries may also use [[kb/mitre/techniques/T1119-automated-collection|Automated Collection]] on removable media.
 
 **Tactics:** [[kb/mitre/tactics/TA0009-collection|TA0009 Collection]]  
 **Technique:** [[kb/mitre/techniques/T1025-data-from-removable-media|T1025 Data from Removable Media]]
@@ -49,12 +57,14 @@ None.
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0511 Detection of Data Access and Collection from Removable Media](https://attack.mitre.org/detectionstrategies/DET0511)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0042-drive-creation|DC0042 Drive Creation]]
+- [[kb/mitre/data-components/DC0055-file-access|DC0055 File Access]]
 
 ## References
 
-- [mitre-attack T1025](https://attack.mitre.org/techniques/T1025)
+None.

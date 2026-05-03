@@ -12,6 +12,10 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datacomponents/DC0051"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DC0051"
+    url: "https://attack.mitre.org/datacomponents/DC0051"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -71,4 +75,4 @@ None.
 
 ## References
 
-- [mitre-attack DC0051](https://attack.mitre.org/datacomponents/DC0051)
+None.

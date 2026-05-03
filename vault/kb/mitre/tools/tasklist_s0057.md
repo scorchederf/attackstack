@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0057"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0057"
+    url: "https://attack.mitre.org/software/S0057"
+  - source_name: "Microsoft Tasklist"
+    url: "https://technet.microsoft.com/en-us/library/bb491010.aspx"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -25,7 +31,7 @@ techniques:
   - "T1518.001"
 ---
 
-The [Tasklist](https://attack.mitre.org/software/S0057) utility displays a list of applications and services with their Process IDs (PID) for all tasks running on either a local or a remote computer. It is packaged with Windows operating systems and can be executed from the command-line interface. (Citation: Microsoft Tasklist)
+The [[kb/mitre/tools/tasklist_s0057|Tasklist]] utility displays a list of applications and services with their Process IDs (PID) for all tasks running on either a local or a remote computer. It is packaged with Windows operating systems and can be executed from the command-line interface. ([Microsoft Tasklist](https://technet.microsoft.com/en-us/library/bb491010.aspx))
 
 - [[ws/mitre/tools/tasklist_s0057-note|Note does not exist, click to create]]
 
@@ -37,5 +43,4 @@ The [Tasklist](https://attack.mitre.org/software/S0057) utility displays a list 
 
 ## References
 
-- [mitre-attack S0057](https://attack.mitre.org/software/S0057)
 - [Microsoft Tasklist](https://technet.microsoft.com/en-us/library/bb491010.aspx)

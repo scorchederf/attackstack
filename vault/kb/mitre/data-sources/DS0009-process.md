@@ -15,6 +15,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0009"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0009"
+    url: "https://attack.mitre.org/datasources/DS0009"
+  - source_name: "Microsoft Processes and Threads"
+    url: "https://docs.microsoft.com/en-us/windows/win32/procthread/processes-and-threads"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -23,7 +29,7 @@ tags:
 data_components: []
 ---
 
-Instances of computer programs that are being executed by at least one thread. Processes have memory space for process executables, loaded modules (DLLs or shared libraries), and allocated memory regions containing everything from user input to application-specific data structures(Citation: Microsoft Processes and Threads)
+Instances of computer programs that are being executed by at least one thread. Processes have memory space for process executables, loaded modules (DLLs or shared libraries), and allocated memory regions containing everything from user input to application-specific data structures([Microsoft Processes and Threads](https://docs.microsoft.com/en-us/windows/win32/procthread/processes-and-threads))
 
 - [[ws/mitre/data-sources/DS0009-process-note|Note does not exist, click to create]]
 
@@ -33,5 +39,4 @@ Instances of computer programs that are being executed by at least one thread. P
 
 ## References
 
-- [mitre-attack DS0009](https://attack.mitre.org/datasources/DS0009)
 - [Microsoft Processes and Threads](https://docs.microsoft.com/en-us/windows/win32/procthread/processes-and-threads)

@@ -12,6 +12,14 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0006"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0006"
+    url: "https://attack.mitre.org/datasources/DS0006"
+  - source_name: "Medium Authentication Tokens"
+    url: "https://medium.com/@sherryhsu/session-vs-token-based-authentication-11a6c5ac45e4"
+  - source_name: "Auth0 Access Tokens"
+    url: "https://auth0.com/docs/tokens/access-tokens"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -20,7 +28,7 @@ tags:
 data_components: []
 ---
 
-Credential material, such as session cookies or tokens, used to authenticate to web applications and services(Citation: Medium Authentication Tokens)(Citation: Auth0 Access Tokens)
+Credential material, such as session cookies or tokens, used to authenticate to web applications and services([Medium Authentication Tokens](https://medium.com/@sherryhsu/session-vs-token-based-authentication-11a6c5ac45e4))([Auth0 Access Tokens](https://auth0.com/docs/tokens/access-tokens))
 
 - [[ws/mitre/data-sources/DS0006-web-credential-note|Note does not exist, click to create]]
 
@@ -30,6 +38,5 @@ Credential material, such as session cookies or tokens, used to authenticate to 
 
 ## References
 
-- [mitre-attack DS0006](https://attack.mitre.org/datasources/DS0006)
 - [Medium Authentication Tokens](https://medium.com/@sherryhsu/session-vs-token-based-authentication-11a6c5ac45e4)
 - [Auth0 Access Tokens](https://auth0.com/docs/tokens/access-tokens)

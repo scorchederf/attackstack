@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0097"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0097"
+    url: "https://attack.mitre.org/software/S0097"
+  - source_name: "TechNet Ping"
+    url: "https://technet.microsoft.com/en-us/library/bb490968.aspx"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -23,7 +29,7 @@ techniques:
   - "T1018"
 ---
 
-[Ping](https://attack.mitre.org/software/S0097) is an operating system utility commonly used to troubleshoot and verify network connections. (Citation: TechNet Ping)
+[[kb/mitre/tools/ping_s0097|Ping]] is an operating system utility commonly used to troubleshoot and verify network connections. ([TechNet Ping](https://technet.microsoft.com/en-us/library/bb490968.aspx))
 
 - [[ws/mitre/tools/ping_s0097-note|Note does not exist, click to create]]
 
@@ -33,5 +39,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0097](https://attack.mitre.org/software/S0097)
 - [TechNet Ping](https://technet.microsoft.com/en-us/library/bb490968.aspx)

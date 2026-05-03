@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0004"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0004"
+    url: "https://attack.mitre.org/tactics/TA0004"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/privilege-escalation"
 shortname: "privilege-escalation"
-technique_count: "96"
+technique_count: 96
 techniques:
   - "T1037"
   - "T1037.001"
@@ -232,4 +236,4 @@ These techniques often overlap with Persistence techniques, as OS features that 
 
 ## References
 
-- [mitre-attack TA0004](https://attack.mitre.org/tactics/TA0004)
+None.

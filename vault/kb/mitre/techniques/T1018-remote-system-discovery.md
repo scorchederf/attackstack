@@ -15,6 +15,16 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1018"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1018"
+    url: "https://attack.mitre.org/techniques/T1018"
+  - source_name: "CISA AR21-126A FIVEHANDS May 2021"
+    url: "https://us-cert.cisa.gov/ncas/analysis-reports/ar21-126a"
+  - source_name: "Elastic - Koadiac Detection with EQL"
+    url: "https://www.elastic.co/security-labs/embracing-offensive-tooling-building-detections-against-koadic-using-eql"
+  - source_name: "US-CERT-TA18-106A"
+    url: "https://www.us-cert.gov/ncas/alerts/TA18-106A"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -35,8 +45,13 @@ platforms:
   - "macOS"
   - "Network Devices"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0055"
+  - "DC0064"
+  - "DC0082"
 tools:
   - "S0552"
   - "S0099"
@@ -50,11 +65,11 @@ tools:
   - "S0692"
 ---
 
-Adversaries may attempt to get a listing of other systems by IP address, hostname, or other logical identifier on a network that may be used for Lateral Movement from the current system. Functionality could exist within remote access tools to enable this, but utilities available on the operating system could also be used such as  [Ping](https://attack.mitre.org/software/S0097), <code>net view</code> using [Net](https://attack.mitre.org/software/S0039), or, on ESXi servers, `esxcli network diag ping`.
+Adversaries may attempt to get a listing of other systems by IP address, hostname, or other logical identifier on a network that may be used for Lateral Movement from the current system. Functionality could exist within remote access tools to enable this, but utilities available on the operating system could also be used such as  [[kb/mitre/tools/ping_s0097|Ping]], `net view` using [[kb/mitre/tools/net_s0039|Net]], or, on ESXi servers, `esxcli network diag ping`.
 
-Adversaries may also analyze data from local host files (ex: <code>C:\Windows\System32\Drivers\etc\hosts</code> or <code>/etc/hosts</code>) or other passive means (such as local [Arp](https://attack.mitre.org/software/S0099) cache entries) in order to discover the presence of remote systems in an environment.
+Adversaries may also analyze data from local host files (ex: `C:\Windows\System32\Drivers\etc\hosts` or `/etc/hosts`) or other passive means (such as local [[kb/mitre/tools/arp_s0099|Arp]] cache entries) in order to discover the presence of remote systems in an environment.
 
-Adversaries may also target discovery of network infrastructure as well as leverage [Network Device CLI](https://attack.mitre.org/techniques/T1059/008) commands on network devices to gather detailed information about systems within a network (e.g. <code>show cdp neighbors</code>, <code>show arp</code>).(Citation: US-CERT-TA18-106A)(Citation: CISA AR21-126A FIVEHANDS May 2021)  
+Adversaries may also target discovery of network infrastructure as well as leverage [[kb/mitre/techniques/T1059.008-network-device-cli|Network Device CLI]] commands on network devices to gather detailed information about systems within a network (e.g. `show cdp neighbors`, `show arp`).([US-CERT-TA18-106A](https://www.us-cert.gov/ncas/alerts/TA18-106A))([CISA AR21-126A FIVEHANDS May 2021](https://us-cert.cisa.gov/ncas/analysis-reports/ar21-126a))  
 
 
 **Tactics:** [[kb/mitre/tactics/TA0007-discovery|TA0007 Discovery]]  
@@ -77,15 +92,16 @@ Adversaries may also target discovery of network infrastructure as well as lever
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0574 Detection Strategy for Remote System Enumeration Behavior](https://attack.mitre.org/detectionstrategies/DET0574)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0055-file-access|DC0055 File Access]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
+- [[kb/mitre/data-components/DC0082-network-connection-creation|DC0082 Network Connection Creation]]
 
 ## References
 
-- [mitre-attack T1018](https://attack.mitre.org/techniques/T1018)
 - [CISA AR21-126A FIVEHANDS May 2021](https://us-cert.cisa.gov/ncas/analysis-reports/ar21-126a)
-- [Elastic - Koadiac Detection with EQL](https://www.elastic.co/security-labs/embracing-offensive-tooling-building-detections-against-koadic-using-eql)
 - [US-CERT-TA18-106A](https://www.us-cert.gov/ncas/alerts/TA18-106A)

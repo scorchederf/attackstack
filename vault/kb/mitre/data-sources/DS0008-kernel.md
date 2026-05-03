@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0008"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0008"
+    url: "https://attack.mitre.org/datasources/DS0008"
+  - source_name: "STIG Audit Kernel Modules"
+    url: "https://www.stigviewer.com/stig/oracle_linux_5/2016-12-20/finding/V-22383"
+  - source_name: "Init Man Page"
+    url: "https://man7.org/linux/man-pages/man2/init_module.2.html"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +29,7 @@ tags:
 data_components: []
 ---
 
-A computer program, at the core of a computer OS, that resides in memory and facilitates interactions between hardware and software components(Citation: STIG Audit Kernel Modules)(Citation: Init Man Page)
+A computer program, at the core of a computer OS, that resides in memory and facilitates interactions between hardware and software components([STIG Audit Kernel Modules](https://www.stigviewer.com/stig/oracle_linux_5/2016-12-20/finding/V-22383))([Init Man Page](https://man7.org/linux/man-pages/man2/init_module.2.html))
 
 - [[ws/mitre/data-sources/DS0008-kernel-note|Note does not exist, click to create]]
 
@@ -31,6 +39,5 @@ A computer program, at the core of a computer OS, that resides in memory and fac
 
 ## References
 
-- [mitre-attack DS0008](https://attack.mitre.org/datasources/DS0008)
 - [STIG Audit Kernel Modules](https://www.stigviewer.com/stig/oracle_linux_5/2016-12-20/finding/V-22383)
 - [Init Man Page](https://man7.org/linux/man-pages/man2/init_module.2.html)

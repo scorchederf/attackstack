@@ -14,6 +14,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1119"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1119"
+    url: "https://attack.mitre.org/techniques/T1119"
+  - source_name: "Mandiant UNC3944 SMS Phishing 2023"
+    url: "https://www.mandiant.com/resources/blog/unc3944-sms-phishing-sim-swapping-ransomware"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -36,8 +42,14 @@ platforms:
   - "Office Suite"
   - "SaaS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0002"
+  - "DC0029"
+  - "DC0032"
+  - "DC0039"
+  - "DC0055"
 tools:
   - "S0363"
   - "S0699"
@@ -48,13 +60,13 @@ tools:
   - "S0445"
 ---
 
-Once established within a system or network, an adversary may use automated techniques for collecting internal data. Methods for performing this technique could include use of a [Command and Scripting Interpreter](https://attack.mitre.org/techniques/T1059) to search for and copy information fitting set criteria such as file type, location, or name at specific time intervals. 
+Once established within a system or network, an adversary may use automated techniques for collecting internal data. Methods for performing this technique could include use of a [[kb/mitre/techniques/T1059-command-and-scripting-interpreter|Command and Scripting Interpreter]] to search for and copy information fitting set criteria such as file type, location, or name at specific time intervals. 
 
-In cloud-based environments, adversaries may also use cloud APIs, data pipelines, command line interfaces, or extract, transform, and load (ETL) services to automatically collect data.(Citation: Mandiant UNC3944 SMS Phishing 2023) 
+In cloud-based environments, adversaries may also use cloud APIs, data pipelines, command line interfaces, or extract, transform, and load (ETL) services to automatically collect data.([Mandiant UNC3944 SMS Phishing 2023](https://www.mandiant.com/resources/blog/unc3944-sms-phishing-sim-swapping-ransomware)) 
 
 This functionality could also be built into remote access tools. 
 
-This technique may incorporate use of other techniques such as [File and Directory Discovery](https://attack.mitre.org/techniques/T1083) and [Lateral Tool Transfer](https://attack.mitre.org/techniques/T1570) to identify and move files, as well as [Cloud Service Dashboard](https://attack.mitre.org/techniques/T1538) and [Cloud Storage Object Discovery](https://attack.mitre.org/techniques/T1619) to identify resources in cloud environments.
+This technique may incorporate use of other techniques such as [[kb/mitre/techniques/T1083-file-and-directory-discovery|File and Directory Discovery]] and [[kb/mitre/techniques/T1570-lateral-tool-transfer|Lateral Tool Transfer]] to identify and move files, as well as [[kb/mitre/techniques/T1538-cloud-service-dashboard|Cloud Service Dashboard]] and [[kb/mitre/techniques/T1619-cloud-storage-object-discovery|Cloud Storage Object Discovery]] to identify resources in cloud environments.
 
 **Tactics:** [[kb/mitre/tactics/TA0009-collection|TA0009 Collection]]  
 **Technique:** [[kb/mitre/techniques/T1119-automated-collection|T1119 Automated Collection]]
@@ -73,13 +85,16 @@ This technique may incorporate use of other techniques such as [File and Directo
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0186 Automated File and API Collection Detection Across Platforms](https://attack.mitre.org/detectionstrategies/DET0186)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0002-user-account-authentication|DC0002 User Account Authentication]]
+- [[kb/mitre/data-components/DC0029-script-execution|DC0029 Script Execution]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0039-file-creation|DC0039 File Creation]]
+- [[kb/mitre/data-components/DC0055-file-access|DC0055 File Access]]
 
 ## References
 
-- [mitre-attack T1119](https://attack.mitre.org/techniques/T1119)
 - [Mandiant UNC3944 SMS Phishing 2023](https://www.mandiant.com/resources/blog/unc3944-sms-phishing-sim-swapping-ransomware)

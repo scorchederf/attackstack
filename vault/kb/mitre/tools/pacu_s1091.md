@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S1091"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S1091"
+    url: "https://attack.mitre.org/software/S1091"
+  - source_name: "GitHub Pacu"
+    url: "https://github.com/RhinoSecurityLabs/pacu"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -46,7 +52,7 @@ techniques:
   - "T1686.001"
 ---
 
-Pacu is an open-source AWS exploitation framework. The tool is written in Python and publicly available on GitHub.(Citation: GitHub Pacu)
+Pacu is an open-source AWS exploitation framework. The tool is written in Python and publicly available on GitHub.([GitHub Pacu](https://github.com/RhinoSecurityLabs/pacu))
 
 - [[ws/mitre/tools/pacu_s1091-note|Note does not exist, click to create]]
 
@@ -76,5 +82,4 @@ Pacu is an open-source AWS exploitation framework. The tool is written in Python
 
 ## References
 
-- [mitre-attack S1091](https://attack.mitre.org/software/S1091)
 - [GitHub Pacu](https://github.com/RhinoSecurityLabs/pacu)

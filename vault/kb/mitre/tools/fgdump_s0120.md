@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0120"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0120"
+    url: "https://attack.mitre.org/software/S0120"
+  - source_name: "Mandiant APT1"
+    url: "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -25,7 +31,7 @@ techniques:
   - "T1003.002"
 ---
 
-[Fgdump](https://attack.mitre.org/software/S0120) is a Windows password hash dumper. (Citation: Mandiant APT1)
+[[kb/mitre/tools/fgdump_s0120|Fgdump]] is a Windows password hash dumper. ([Mandiant APT1](https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf))
 
 - [[ws/mitre/tools/fgdump_s0120-note|Note does not exist, click to create]]
 
@@ -35,5 +41,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0120](https://attack.mitre.org/software/S0120)
 - [Mandiant APT1](https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf)

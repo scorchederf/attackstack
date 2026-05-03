@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1125"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1125"
+    url: "https://attack.mitre.org/techniques/T1125"
+  - source_name: "objective-see 2017 review"
+    url: "https://objective-see.com/blog/blog_0x25.html"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,8 +35,18 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0016"
+  - "DC0021"
+  - "DC0032"
+  - "DC0034"
+  - "DC0039"
+  - "DC0055"
+  - "DC0064"
+  - "DC0082"
+  - "DC0085"
 tools:
   - "S1087"
   - "S0591"
@@ -45,9 +61,9 @@ tools:
 
 An adversary can leverage a computer's peripheral devices (e.g., integrated cameras or webcams) or applications (e.g., video call services) to capture video recordings for the purpose of gathering information. Images may also be captured from devices or applications, potentially in specified intervals, in lieu of video files.
 
-Malware or scripts may be used to interact with the devices through an available API provided by the operating system or an application to capture video or images. Video or image files may be written to disk and exfiltrated later. This technique differs from [Screen Capture](https://attack.mitre.org/techniques/T1113) due to use of specific devices or applications for video recording rather than capturing the victim's screen.
+Malware or scripts may be used to interact with the devices through an available API provided by the operating system or an application to capture video or images. Video or image files may be written to disk and exfiltrated later. This technique differs from [[kb/mitre/techniques/T1113-screen-capture|Screen Capture]] due to use of specific devices or applications for video recording rather than capturing the victim's screen.
 
-In macOS, there are a few different malware samples that record the user's webcam such as FruitFly and Proton. (Citation: objective-see 2017 review)
+In macOS, there are a few different malware samples that record the user's webcam such as FruitFly and Proton. ([objective-see 2017 review](https://objective-see.com/blog/blog_0x25.html))
 
 **Tactics:** [[kb/mitre/tactics/TA0009-collection|TA0009 Collection]]  
 **Technique:** [[kb/mitre/techniques/T1125-video-capture|T1125 Video Capture]]
@@ -68,13 +84,20 @@ In macOS, there are a few different malware samples that record the user's webca
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0197 Behavior-chain, platform-aware detection strategy for T1125 Video Capture](https://attack.mitre.org/detectionstrategies/DET0197)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0016-module-load|DC0016 Module Load]]
+- [[kb/mitre/data-components/DC0021-os-api-execution|DC0021 OS API Execution]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0034-process-metadata|DC0034 Process Metadata]]
+- [[kb/mitre/data-components/DC0039-file-creation|DC0039 File Creation]]
+- [[kb/mitre/data-components/DC0055-file-access|DC0055 File Access]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
+- [[kb/mitre/data-components/DC0082-network-connection-creation|DC0082 Network Connection Creation]]
+- [[kb/mitre/data-components/DC0085-network-traffic-content|DC0085 Network Traffic Content]]
 
 ## References
 
-- [mitre-attack T1125](https://attack.mitre.org/techniques/T1125)
 - [objective-see 2017 review](https://objective-see.com/blog/blog_0x25.html)

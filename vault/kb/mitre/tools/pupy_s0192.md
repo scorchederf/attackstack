@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0192"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0192"
+    url: "https://attack.mitre.org/software/S0192"
+  - source_name: "GitHub Pupy"
+    url: "https://github.com/n1nj4sec/pupy"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -71,7 +77,7 @@ techniques:
   - "T1685.005"
 ---
 
-[Pupy](https://attack.mitre.org/software/S0192) is an open source, cross-platform (Windows, Linux, OSX, Android) remote administration and post-exploitation tool. (Citation: GitHub Pupy) It is written in Python and can be generated as a payload in several different ways (Windows exe, Python file, PowerShell oneliner/file, Linux elf, APK, Rubber Ducky, etc.). (Citation: GitHub Pupy) [Pupy](https://attack.mitre.org/software/S0192) is publicly available on GitHub. (Citation: GitHub Pupy)
+[[kb/mitre/tools/pupy_s0192|Pupy]] is an open source, cross-platform (Windows, Linux, OSX, Android) remote administration and post-exploitation tool. ([GitHub Pupy](https://github.com/n1nj4sec/pupy)) It is written in Python and can be generated as a payload in several different ways (Windows exe, Python file, PowerShell oneliner/file, Linux elf, APK, Rubber Ducky, etc.). ([GitHub Pupy](https://github.com/n1nj4sec/pupy)) [[kb/mitre/tools/pupy_s0192|Pupy]] is publicly available on GitHub. ([GitHub Pupy](https://github.com/n1nj4sec/pupy))
 
 - [[ws/mitre/tools/pupy_s0192-note|Note does not exist, click to create]]
 
@@ -121,5 +127,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0192](https://attack.mitre.org/software/S0192)
 - [GitHub Pupy](https://github.com/n1nj4sec/pupy)

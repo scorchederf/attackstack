@@ -13,6 +13,16 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S1087"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S1087"
+    url: "https://attack.mitre.org/software/S1087"
+  - source_name: "Telefonica Snip3 December 2021"
+    url: "https://telefonicatech.com/blog/snip3-investigacion-malware"
+  - source_name: "Morphisec Snip3 May 2021"
+    url: "https://blog.morphisec.com/revealing-the-snip3-crypter-a-highly-evasive-rat-loader"
+  - source_name: "Cisco Operation Layover September 2021"
+    url: "https://blog.talosintelligence.com/operation-layover-how-we-tracked-attack/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -45,7 +55,7 @@ techniques:
   - "T1680"
 ---
 
-[AsyncRAT](https://attack.mitre.org/software/S1087) is an open-source remote access tool originally available through the NYANxCAT Github repository that has been used in malicious campaigns.(Citation: Morphisec Snip3 May 2021)(Citation: Cisco Operation Layover September 2021)(Citation: Telefonica Snip3 December 2021)
+[[kb/mitre/tools/asyncrat_s1087|AsyncRAT]] is an open-source remote access tool originally available through the NYANxCAT Github repository that has been used in malicious campaigns.([Morphisec Snip3 May 2021](https://blog.morphisec.com/revealing-the-snip3-crypter-a-highly-evasive-rat-loader))([Cisco Operation Layover September 2021](https://blog.talosintelligence.com/operation-layover-how-we-tracked-attack/))([Telefonica Snip3 December 2021](https://telefonicatech.com/blog/snip3-investigacion-malware))
 
 - [[ws/mitre/tools/asyncrat_s1087-note|Note does not exist, click to create]]
 
@@ -74,7 +84,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S1087](https://attack.mitre.org/software/S1087)
 - [Telefonica Snip3 December 2021](https://telefonicatech.com/blog/snip3-investigacion-malware)
 - [Morphisec Snip3 May 2021](https://blog.morphisec.com/revealing-the-snip3-crypter-a-highly-evasive-rat-loader)
 - [Cisco Operation Layover September 2021](https://blog.talosintelligence.com/operation-layover-how-we-tracked-attack/)

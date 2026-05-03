@@ -12,6 +12,14 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1591"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1591"
+    url: "https://attack.mitre.org/techniques/T1591"
+  - source_name: "ThreatPost Broadvoice Leak"
+    url: "https://threatpost.com/broadvoice-leaks-350m-records-voicemail-transcripts/160158/"
+  - source_name: "SEC EDGAR Search"
+    url: "https://www.sec.gov/edgar/search/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -24,6 +32,7 @@ tactics:
   - "TA0043"
 platforms:
   - "PRE"
+x_mitre_impact_type: []
 data_sources: []
 data_components: []
 tools: []
@@ -31,7 +40,7 @@ tools: []
 
 Adversaries may gather information about the victim's organization that can be used during targeting. Information about an organization may include a variety of details, including the names of divisions/departments, specifics of business operations, as well as the roles and responsibilities of key employees.
 
-Adversaries may gather this information in various ways, such as direct elicitation via [Phishing for Information](https://attack.mitre.org/techniques/T1598). Information about an organization may also be exposed to adversaries via online or other accessible data sets (ex: [Social Media](https://attack.mitre.org/techniques/T1593/001) or [Search Victim-Owned Websites](https://attack.mitre.org/techniques/T1594)).(Citation: ThreatPost Broadvoice Leak)(Citation: SEC EDGAR Search) Gathering this information may reveal opportunities for other forms of reconnaissance (ex: [Phishing for Information](https://attack.mitre.org/techniques/T1598) or [Search Open Websites/Domains](https://attack.mitre.org/techniques/T1593)), establishing operational resources (ex: [Establish Accounts](https://attack.mitre.org/techniques/T1585) or [Compromise Accounts](https://attack.mitre.org/techniques/T1586)), and/or initial access (ex: [Phishing](https://attack.mitre.org/techniques/T1566) or [Trusted Relationship](https://attack.mitre.org/techniques/T1199)).
+Adversaries may gather this information in various ways, such as direct elicitation via [[kb/mitre/techniques/T1598-phishing-for-information|Phishing for Information]]. Information about an organization may also be exposed to adversaries via online or other accessible data sets (ex: [[kb/mitre/techniques/T1593.001-social-media|Social Media]] or [[kb/mitre/techniques/T1594-search-victim-owned-websites|Search Victim-Owned Websites]]).([ThreatPost Broadvoice Leak](https://threatpost.com/broadvoice-leaks-350m-records-voicemail-transcripts/160158/))([SEC EDGAR Search](https://www.sec.gov/edgar/search/)) Gathering this information may reveal opportunities for other forms of reconnaissance (ex: [[kb/mitre/techniques/T1598-phishing-for-information|Phishing for Information]] or [[kb/mitre/techniques/T1593-search-open-websites-domains|Search Open Websites/Domains]]), establishing operational resources (ex: [[kb/mitre/techniques/T1585-establish-accounts|Establish Accounts]] or [[kb/mitre/techniques/T1586-compromise-accounts|Compromise Accounts]]), and/or initial access (ex: [[kb/mitre/techniques/T1566-phishing|Phishing]] or [[kb/mitre/techniques/T1199-trusted-relationship|Trusted Relationship]]).
 
 **Tactics:** [[kb/mitre/tactics/TA0043-reconnaissance|TA0043 Reconnaissance]]  
 **Technique:** [[kb/mitre/techniques/T1591-gather-victim-org-information|T1591 Gather Victim Org Information]]
@@ -44,14 +53,11 @@ None.
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0890 Detection of Gather Victim Org Information](https://attack.mitre.org/detectionstrategies/DET0890)
 
-## Data Components
 
-None.
 
 ## References
 
-- [mitre-attack T1591](https://attack.mitre.org/techniques/T1591)
 - [ThreatPost Broadvoice Leak](https://threatpost.com/broadvoice-leaks-350m-records-voicemail-transcripts/160158/)
 - [SEC EDGAR Search](https://www.sec.gov/edgar/search/)

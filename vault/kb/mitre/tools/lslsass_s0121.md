@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0121"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0121"
+    url: "https://attack.mitre.org/software/S0121"
+  - source_name: "Mandiant APT1"
+    url: "https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -25,7 +31,7 @@ techniques:
   - "T1003.001"
 ---
 
-[Lslsass](https://attack.mitre.org/software/S0121) is a publicly-available tool that can dump active logon session password hashes from the lsass process. (Citation: Mandiant APT1)
+[[kb/mitre/tools/lslsass_s0121|Lslsass]] is a publicly-available tool that can dump active logon session password hashes from the lsass process. ([Mandiant APT1](https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf))
 
 - [[ws/mitre/tools/lslsass_s0121-note|Note does not exist, click to create]]
 
@@ -35,5 +41,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0121](https://attack.mitre.org/software/S0121)
 - [Mandiant APT1](https://www.fireeye.com/content/dam/fireeye-www/services/pdfs/mandiant-apt1-report.pdf)

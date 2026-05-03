@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0413"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0413"
+    url: "https://attack.mitre.org/software/S0413"
+  - source_name: "GitHub MailSniper"
+    url: "https://github.com/dafthack/MailSniper"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,7 +35,7 @@ techniques:
   - "T1114.002"
 ---
 
-MailSniper is a penetration testing tool for searching through email in a Microsoft Exchange environment for specific terms (passwords, insider intel, network architecture information, etc.). It can be used by a non-administrative user to search their own email, or by an Exchange administrator to search the mailboxes of every user in a domain.(Citation: GitHub MailSniper)
+MailSniper is a penetration testing tool for searching through email in a Microsoft Exchange environment for specific terms (passwords, insider intel, network architecture information, etc.). It can be used by a non-administrative user to search their own email, or by an Exchange administrator to search the mailboxes of every user in a domain.([GitHub MailSniper](https://github.com/dafthack/MailSniper))
 
 - [[ws/mitre/tools/mailsniper_s0413-note|Note does not exist, click to create]]
 
@@ -41,5 +47,4 @@ MailSniper is a penetration testing tool for searching through email in a Micros
 
 ## References
 
-- [mitre-attack S0413](https://attack.mitre.org/software/S0413)
 - [GitHub MailSniper](https://github.com/dafthack/MailSniper)

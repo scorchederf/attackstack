@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0500"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0500"
+    url: "https://attack.mitre.org/software/S0500"
+  - source_name: "Secureworks MCMD July 2019"
+    url: "https://www.secureworks.com/research/mcmd-malware-analysis"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -34,7 +40,7 @@ techniques:
   - "T1564.003"
 ---
 
-[MCMD](https://attack.mitre.org/software/S0500) is a remote access tool that provides remote command shell capability used by [Dragonfly](https://attack.mitre.org/groups/G0035).(Citation: Secureworks MCMD July 2019)
+[[kb/mitre/tools/mcmd_s0500|MCMD]] is a remote access tool that provides remote command shell capability used by [Dragonfly](https://attack.mitre.org/groups/G0035).([Secureworks MCMD July 2019](https://www.secureworks.com/research/mcmd-malware-analysis))
 
 - [[ws/mitre/tools/mcmd_s0500-note|Note does not exist, click to create]]
 
@@ -53,5 +59,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0500](https://attack.mitre.org/software/S0500)
 - [Secureworks MCMD July 2019](https://www.secureworks.com/research/mcmd-malware-analysis)

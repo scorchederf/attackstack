@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0102"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0102"
+    url: "https://attack.mitre.org/software/S0102"
+  - source_name: "TechNet Nbtstat"
+    url: "https://technet.microsoft.com/en-us/library/cc940106.aspx"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -24,7 +30,7 @@ techniques:
   - "T1049"
 ---
 
-[nbtstat](https://attack.mitre.org/software/S0102) is a utility used to troubleshoot NetBIOS name resolution. (Citation: TechNet Nbtstat)
+[[kb/mitre/tools/nbtstat_s0102|nbtstat]] is a utility used to troubleshoot NetBIOS name resolution. ([TechNet Nbtstat](https://technet.microsoft.com/en-us/library/cc940106.aspx))
 
 - [[ws/mitre/tools/nbtstat_s0102-note|Note does not exist, click to create]]
 
@@ -35,5 +41,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0102](https://attack.mitre.org/software/S0102)
 - [TechNet Nbtstat](https://technet.microsoft.com/en-us/library/cc940106.aspx)

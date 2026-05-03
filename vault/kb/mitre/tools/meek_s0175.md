@@ -12,6 +12,10 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0175"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0175"
+    url: "https://attack.mitre.org/software/S0175"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,7 +33,7 @@ techniques:
   - "T1090.004"
 ---
 
-[meek](https://attack.mitre.org/software/S0175) is an open-source Tor plugin that tunnels Tor traffic through HTTPS connections.
+[[kb/mitre/tools/meek_s0175|meek]] is an open-source Tor plugin that tunnels Tor traffic through HTTPS connections.
 
 - [[ws/mitre/tools/meek_s0175-note|Note does not exist, click to create]]
 
@@ -39,4 +43,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0175](https://attack.mitre.org/software/S0175)
+None.

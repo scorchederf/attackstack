@@ -13,6 +13,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0015"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0015"
+    url: "https://attack.mitre.org/datasources/DS0015"
+  - source_name: "Confluence Logs"
+    url: "https://confluence.atlassian.com/doc/working-with-confluence-logs-108364721.html"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +27,7 @@ tags:
 data_components: []
 ---
 
-Events collected by third-party services such as mail servers, web applications, or other appliances (not by the native OS or platform)(Citation: Confluence Logs)
+Events collected by third-party services such as mail servers, web applications, or other appliances (not by the native OS or platform)([Confluence Logs](https://confluence.atlassian.com/doc/working-with-confluence-logs-108364721.html))
 
 - [[ws/mitre/data-sources/DS0015-application-log-note|Note does not exist, click to create]]
 
@@ -31,5 +37,4 @@ Events collected by third-party services such as mail servers, web applications,
 
 ## References
 
-- [mitre-attack DS0015](https://attack.mitre.org/datasources/DS0015)
 - [Confluence Logs](https://confluence.atlassian.com/doc/working-with-confluence-logs-108364721.html)

@@ -12,6 +12,10 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1601"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1601"
+    url: "https://attack.mitre.org/techniques/T1601"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -24,8 +28,11 @@ tactics:
   - "TA0112"
 platforms:
   - "Network Devices"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0061"
+  - "DC0064"
 tools: []
 ---
 
@@ -44,12 +51,13 @@ None.
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0170 Detection Strategy for Modify System Image on Network Devices](https://attack.mitre.org/detectionstrategies/DET0170)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0061-file-modification|DC0061 File Modification]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
 
 ## References
 
-- [mitre-attack T1601](https://attack.mitre.org/techniques/T1601)
+None.

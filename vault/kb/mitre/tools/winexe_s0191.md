@@ -12,6 +12,14 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0191"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0191"
+    url: "https://attack.mitre.org/software/S0191"
+  - source_name: "\u00dcberwachung APT28 Forfiles June 2015"
+    url: "https://netzpolitik.org/2015/digital-attack-on-german-parliament-investigative-report-on-the-hack-of-the-left-party-infrastructure-in-bundestag/"
+  - source_name: "Winexe Github Sept 2013"
+    url: "https://github.com/skalkoto/winexe/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -23,7 +31,7 @@ techniques:
   - "T1569.002"
 ---
 
-[Winexe](https://attack.mitre.org/software/S0191) is a lightweight, open source tool similar to [PsExec](https://attack.mitre.org/software/S0029) designed to allow system administrators to execute commands on remote servers. (Citation: Winexe Github Sept 2013) [Winexe](https://attack.mitre.org/software/S0191) is unique in that it is a GNU/Linux based client. (Citation: Überwachung APT28 Forfiles June 2015)
+[[kb/mitre/tools/winexe_s0191|Winexe]] is a lightweight, open source tool similar to [[kb/mitre/tools/psexec_s0029|PsExec]] designed to allow system administrators to execute commands on remote servers. ([Winexe Github Sept 2013](https://github.com/skalkoto/winexe/)) [[kb/mitre/tools/winexe_s0191|Winexe]] is unique in that it is a GNU/Linux based client. ([Überwachung APT28 Forfiles June 2015](https://netzpolitik.org/2015/digital-attack-on-german-parliament-investigative-report-on-the-hack-of-the-left-party-infrastructure-in-bundestag/))
 
 - [[ws/mitre/tools/winexe_s0191-note|Note does not exist, click to create]]
 
@@ -33,6 +41,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S0191](https://attack.mitre.org/software/S0191)
 - [Überwachung APT28 Forfiles June 2015](https://netzpolitik.org/2015/digital-attack-on-german-parliament-investigative-report-on-the-hack-of-the-left-party-infrastructure-in-bundestag/)
 - [Winexe Github Sept 2013](https://github.com/skalkoto/winexe/)

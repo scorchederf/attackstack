@@ -12,6 +12,15 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0040"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0040"
+    url: "https://attack.mitre.org/software/S0040"
+  - source_name: "HUC Packet Transmit Tool"
+  - source_name: "Operation Quantum Entanglement"
+    url: "https://web.archive.org/web/20210920193513/https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/wp-operation-quantum-entanglement.pdf"
+  - source_name: "NCSC Joint Report Public Tools"
+    url: "https://www.ncsc.gov.uk/report/joint-report-on-publicly-available-hacking-tools"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -30,7 +39,7 @@ techniques:
   - "T1090"
 ---
 
-[HTRAN](https://attack.mitre.org/software/S0040) is a tool that proxies connections through intermediate hops and aids users in disguising their true geographical location. It can be used by adversaries to hide their location when interacting with the victim networks. (Citation: Operation Quantum Entanglement)(Citation: NCSC Joint Report Public Tools)
+[[kb/mitre/tools/htran_s0040|HTRAN]] is a tool that proxies connections through intermediate hops and aids users in disguising their true geographical location. It can be used by adversaries to hide their location when interacting with the victim networks. ([Operation Quantum Entanglement](https://web.archive.org/web/20210920193513/https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/wp-operation-quantum-entanglement.pdf))([NCSC Joint Report Public Tools](https://www.ncsc.gov.uk/report/joint-report-on-publicly-available-hacking-tools))
 
 - [[ws/mitre/tools/htran_s0040-note|Note does not exist, click to create]]
 
@@ -42,7 +51,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S0040](https://attack.mitre.org/software/S0040)
-- HUC Packet Transmit Tool
 - [Operation Quantum Entanglement](https://web.archive.org/web/20210920193513/https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/wp-operation-quantum-entanglement.pdf)
 - [NCSC Joint Report Public Tools](https://www.ncsc.gov.uk/report/joint-report-on-publicly-available-hacking-tools)

@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0010"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0010"
+    url: "https://attack.mitre.org/tactics/TA0010"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/exfiltration"
 shortname: "exfiltration"
-technique_count: "19"
+technique_count: 19
 techniques:
   - "T1011"
   - "T1011.001"
@@ -71,4 +75,4 @@ Exfiltration consists of techniques that adversaries may use to steal data from 
 
 ## References
 
-- [mitre-attack TA0010](https://attack.mitre.org/tactics/TA0010)
+None.

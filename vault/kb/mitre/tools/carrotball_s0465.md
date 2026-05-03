@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0465"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0465"
+    url: "https://attack.mitre.org/software/S0465"
+  - source_name: "Unit 42 CARROTBAT January 2020"
+    url: "https://unit42.paloaltonetworks.com/the-fractured-statue-campaign-u-s-government-targeted-in-spear-phishing-attacks/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -28,7 +34,7 @@ techniques:
   - "T1204.002"
 ---
 
-[CARROTBALL](https://attack.mitre.org/software/S0465) is an FTP downloader utility that has been in use since at least 2019. [CARROTBALL](https://attack.mitre.org/software/S0465) has been used as a downloader to install [SYSCON](https://attack.mitre.org/software/S0464).(Citation: Unit 42 CARROTBAT January 2020)
+[[kb/mitre/tools/carrotball_s0465|CARROTBALL]] is an FTP downloader utility that has been in use since at least 2019. [[kb/mitre/tools/carrotball_s0465|CARROTBALL]] has been used as a downloader to install [SYSCON](https://attack.mitre.org/software/S0464).([Unit 42 CARROTBAT January 2020](https://unit42.paloaltonetworks.com/the-fractured-statue-campaign-u-s-government-targeted-in-spear-phishing-attacks/))
 
 - [[ws/mitre/tools/carrotball_s0465-note|Note does not exist, click to create]]
 
@@ -41,5 +47,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0465](https://attack.mitre.org/software/S0465)
 - [Unit 42 CARROTBAT January 2020](https://unit42.paloaltonetworks.com/the-fractured-statue-campaign-u-s-government-targeted-in-spear-phishing-attacks/)

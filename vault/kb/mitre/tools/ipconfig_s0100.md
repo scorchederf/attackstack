@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0100"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0100"
+    url: "https://attack.mitre.org/software/S0100"
+  - source_name: "TechNet Ipconfig"
+    url: "https://technet.microsoft.com/en-us/library/bb490921.aspx"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -23,7 +29,7 @@ techniques:
   - "T1016"
 ---
 
-[ipconfig](https://attack.mitre.org/software/S0100) is a Windows utility that can be used to find information about a system's TCP/IP, DNS, DHCP, and adapter configuration. (Citation: TechNet Ipconfig)
+[[kb/mitre/tools/ipconfig_s0100|ipconfig]] is a Windows utility that can be used to find information about a system's TCP/IP, DNS, DHCP, and adapter configuration. ([TechNet Ipconfig](https://technet.microsoft.com/en-us/library/bb490921.aspx))
 
 - [[ws/mitre/tools/ipconfig_s0100-note|Note does not exist, click to create]]
 
@@ -33,5 +39,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0100](https://attack.mitre.org/software/S0100)
 - [TechNet Ipconfig](https://technet.microsoft.com/en-us/library/bb490921.aspx)

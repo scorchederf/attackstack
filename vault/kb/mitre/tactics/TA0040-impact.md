@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0040"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0040"
+    url: "https://attack.mitre.org/tactics/TA0040"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/impact"
 shortname: "impact"
-technique_count: "33"
+technique_count: 33
 techniques:
   - "T1485"
   - "T1485.001"
@@ -99,4 +103,4 @@ Impact consists of techniques that adversaries use to disrupt availability or co
 
 ## References
 
-- [mitre-attack TA0040](https://attack.mitre.org/tactics/TA0040)
+None.

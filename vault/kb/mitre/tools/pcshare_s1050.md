@@ -12,6 +12,14 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S1050"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S1050"
+    url: "https://attack.mitre.org/software/S1050"
+  - source_name: "GitHub PcShare 2014"
+    url: "https://github.com/LiveMirror/pcshare"
+  - source_name: "Bitdefender FunnyDream Campaign November 2020"
+    url: "https://www.bitdefender.com/files/News/CaseStudies/study/379/Bitdefender-Whitepaper-Chinese-APT.pdf"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -45,7 +53,7 @@ techniques:
   - "T1546.015"
 ---
 
-[PcShare](https://attack.mitre.org/software/S1050) is an open source remote access tool that has been modified and used by Chinese threat actors, most notably during the FunnyDream campaign since late 2018.(Citation: Bitdefender FunnyDream Campaign November 2020)(Citation: GitHub PcShare 2014)
+[[kb/mitre/tools/pcshare_s1050|PcShare]] is an open source remote access tool that has been modified and used by Chinese threat actors, most notably during the FunnyDream campaign since late 2018.([Bitdefender FunnyDream Campaign November 2020](https://www.bitdefender.com/files/News/CaseStudies/study/379/Bitdefender-Whitepaper-Chinese-APT.pdf))([GitHub PcShare 2014](https://github.com/LiveMirror/pcshare))
 
 - [[ws/mitre/tools/pcshare_s1050-note|Note does not exist, click to create]]
 
@@ -75,6 +83,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S1050](https://attack.mitre.org/software/S1050)
 - [GitHub PcShare 2014](https://github.com/LiveMirror/pcshare)
 - [Bitdefender FunnyDream Campaign November 2020](https://www.bitdefender.com/files/News/CaseStudies/study/379/Bitdefender-Whitepaper-Chinese-APT.pdf)

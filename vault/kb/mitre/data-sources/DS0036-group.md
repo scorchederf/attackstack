@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0036"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0036"
+    url: "https://attack.mitre.org/datasources/DS0036"
+  - source_name: "Amazon IAM Groups"
+    url: "https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups.html"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +27,7 @@ tags:
 data_components: []
 ---
 
-A collection of multiple user accounts that share the same access rights to the computer and/or network resources and have common security rights(Citation: Amazon IAM Groups)
+A collection of multiple user accounts that share the same access rights to the computer and/or network resources and have common security rights([Amazon IAM Groups](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups.html))
 
 - [[ws/mitre/data-sources/DS0036-group-note|Note does not exist, click to create]]
 
@@ -31,5 +37,4 @@ A collection of multiple user accounts that share the same access rights to the 
 
 ## References
 
-- [mitre-attack DS0036](https://attack.mitre.org/datasources/DS0036)
 - [Amazon IAM Groups](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_groups.html)

@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0224"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0224"
+    url: "https://attack.mitre.org/software/S0224"
+  - source_name: "Check Point Havij Analysis"
+    url: "https://blog.checkpoint.com/2015/05/14/analysis-havij-sql-injection-tool/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ techniques:
   - "T1190"
 ---
 
-[Havij](https://attack.mitre.org/software/S0224) is an automatic SQL Injection tool distributed by the Iranian ITSecTeam security company. Havij has been used by penetration testers and adversaries. (Citation: Check Point Havij Analysis)
+[[kb/mitre/tools/havij_s0224|Havij]] is an automatic SQL Injection tool distributed by the Iranian ITSecTeam security company. Havij has been used by penetration testers and adversaries. ([Check Point Havij Analysis](https://blog.checkpoint.com/2015/05/14/analysis-havij-sql-injection-tool/))
 
 - [[ws/mitre/tools/havij_s0224-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0224](https://attack.mitre.org/software/S0224)
 - [Check Point Havij Analysis](https://blog.checkpoint.com/2015/05/14/analysis-havij-sql-injection-tool/)

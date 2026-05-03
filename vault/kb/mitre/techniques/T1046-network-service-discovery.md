@@ -14,6 +14,16 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1046"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1046"
+    url: "https://attack.mitre.org/techniques/T1046"
+  - source_name: "apple doco bonjour description"
+    url: "https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/NetServices/Introduction.html"
+  - source_name: "CISA AR21-126A FIVEHANDS May 2021"
+    url: "https://us-cert.cisa.gov/ncas/analysis-reports/ar21-126a"
+  - source_name: "macOS APT Activity Bradley"
+    url: "https://themittenmac.com/what-does-apt-activity-look-like-on-macos/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -36,8 +46,13 @@ platforms:
   - "macOS"
   - "Network Devices"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0078"
+  - "DC0082"
+  - "DC0085"
 tools:
   - "S1063"
   - "S0363"
@@ -50,11 +65,11 @@ tools:
   - "S0692"
 ---
 
-Adversaries may attempt to get a listing of services running on remote hosts and local network infrastructure devices, including those that may be vulnerable to remote software exploitation. Common methods to acquire this information include port, vulnerability, and/or wordlist scans using tools that are brought onto a system.(Citation: CISA AR21-126A FIVEHANDS May 2021)   
+Adversaries may attempt to get a listing of services running on remote hosts and local network infrastructure devices, including those that may be vulnerable to remote software exploitation. Common methods to acquire this information include port, vulnerability, and/or wordlist scans using tools that are brought onto a system.([CISA AR21-126A FIVEHANDS May 2021](https://us-cert.cisa.gov/ncas/analysis-reports/ar21-126a))   
 
 Within cloud environments, adversaries may attempt to discover services running on other cloud hosts. Additionally, if the cloud environment is connected to a on-premises environment, adversaries may be able to identify services running on non-cloud systems as well.
 
-Within macOS environments, adversaries may use the native Bonjour application to discover services running on other macOS hosts within a network. The Bonjour mDNSResponder daemon automatically registers and advertises a host’s registered services on the network. For example, adversaries can use a mDNS query (such as <code>dns-sd -B _ssh._tcp .</code>) to find other systems broadcasting the ssh service.(Citation: apple doco bonjour description)(Citation: macOS APT Activity Bradley)
+Within macOS environments, adversaries may use the native Bonjour application to discover services running on other macOS hosts within a network. The Bonjour mDNSResponder daemon automatically registers and advertises a host’s registered services on the network. For example, adversaries can use a mDNS query (such as `dns-sd -B _ssh._tcp .`) to find other systems broadcasting the ssh service.([apple doco bonjour description](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/NetServices/Introduction.html))([macOS APT Activity Bradley](https://themittenmac.com/what-does-apt-activity-look-like-on-macos/))
 
 **Tactics:** [[kb/mitre/tactics/TA0007-discovery|TA0007 Discovery]]  
 **Technique:** [[kb/mitre/techniques/T1046-network-service-discovery|T1046 Network Service Discovery]]
@@ -75,15 +90,17 @@ Within macOS environments, adversaries may use the native Bonjour application to
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0376 Behavioral Detection Strategy for Network Service Discovery Across Platforms](https://attack.mitre.org/detectionstrategies/DET0376)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0078-network-traffic-flow|DC0078 Network Traffic Flow]]
+- [[kb/mitre/data-components/DC0082-network-connection-creation|DC0082 Network Connection Creation]]
+- [[kb/mitre/data-components/DC0085-network-traffic-content|DC0085 Network Traffic Content]]
 
 ## References
 
-- [mitre-attack T1046](https://attack.mitre.org/techniques/T1046)
 - [apple doco bonjour description](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/NetServices/Introduction.html)
 - [CISA AR21-126A FIVEHANDS May 2021](https://us-cert.cisa.gov/ncas/analysis-reports/ar21-126a)
 - [macOS APT Activity Bradley](https://themittenmac.com/what-does-apt-activity-look-like-on-macos/)

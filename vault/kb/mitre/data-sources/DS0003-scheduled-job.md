@@ -14,6 +14,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0003"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0003"
+    url: "https://attack.mitre.org/datasources/DS0003"
+  - source_name: "Microsoft Tasks"
+    url: "https://docs.microsoft.com/en-us/windows/win32/taskschd/tasks"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ tags:
 data_components: []
 ---
 
-Automated tasks that can be executed at a specific time or on a recurring schedule running in the background (ex: Cron daemon, task scheduler, BITS)(Citation: Microsoft Tasks)
+Automated tasks that can be executed at a specific time or on a recurring schedule running in the background (ex: Cron daemon, task scheduler, BITS)([Microsoft Tasks](https://docs.microsoft.com/en-us/windows/win32/taskschd/tasks))
 
 - [[ws/mitre/data-sources/DS0003-scheduled-job-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ Automated tasks that can be executed at a specific time or on a recurring schedu
 
 ## References
 
-- [mitre-attack DS0003](https://attack.mitre.org/datasources/DS0003)
 - [Microsoft Tasks](https://docs.microsoft.com/en-us/windows/win32/taskschd/tasks)

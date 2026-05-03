@@ -12,6 +12,16 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S9003"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S9003"
+    url: "https://attack.mitre.org/software/S9003"
+  - source_name: "Sophos Evilginx MAR 2025"
+    url: "https://www.sophos.com/en-us/blog/stealing-user-credentials-with-evilginx"
+  - source_name: "Breakdev Evilginx 2.1 SEP 2018"
+    url: "https://breakdev.org/evilginx-2-1-the-first-post-release-update/"
+  - source_name: "Evilginx 2 July 2018"
+    url: "https://breakdev.org/evilginx-2-next-generation-of-phishing-2fa-tokens/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -44,7 +54,7 @@ techniques:
   - "T1598.003"
 ---
 
-[evilginx2](https://attack.mitre.org/software/S9003) is an open-source adversary-in-the-middle (AiTM) attack framework based on the open-source nginx web server. [evilginx2](https://attack.mitre.org/software/S9003) can be used as a reverse proxy between victims and legitimate web services to intercept and capture credentials, authentication tokens, and session cookies.(Citation: Evilginx 2 July 2018)(Citation: Breakdev Evilginx 2.1 SEP 2018)(Citation: Sophos Evilginx MAR 2025)
+[[kb/mitre/tools/evilginx2_s9003|evilginx2]] is an open-source adversary-in-the-middle (AiTM) attack framework based on the open-source nginx web server. [[kb/mitre/tools/evilginx2_s9003|evilginx2]] can be used as a reverse proxy between victims and legitimate web services to intercept and capture credentials, authentication tokens, and session cookies.([Evilginx 2 July 2018](https://breakdev.org/evilginx-2-next-generation-of-phishing-2fa-tokens/))([Breakdev Evilginx 2.1 SEP 2018](https://breakdev.org/evilginx-2-1-the-first-post-release-update/))([Sophos Evilginx MAR 2025](https://www.sophos.com/en-us/blog/stealing-user-credentials-with-evilginx))
  
 
 - [[ws/mitre/tools/evilginx2_s9003-note|Note does not exist, click to create]]
@@ -68,7 +78,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S9003](https://attack.mitre.org/software/S9003)
 - [Sophos Evilginx MAR 2025](https://www.sophos.com/en-us/blog/stealing-user-credentials-with-evilginx)
 - [Breakdev Evilginx 2.1 SEP 2018](https://breakdev.org/evilginx-2-1-the-first-post-release-update/)
 - [Evilginx 2 July 2018](https://breakdev.org/evilginx-2-next-generation-of-phishing-2fa-tokens/)

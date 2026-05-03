@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0011"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0011"
+    url: "https://attack.mitre.org/tactics/TA0011"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/command-and-control"
 shortname: "command-and-control"
-technique_count: "45"
+technique_count: 45
 techniques:
   - "T1001"
   - "T1001.001"
@@ -123,4 +127,4 @@ Command and Control consists of techniques that adversaries may use to communica
 
 ## References
 
-- [mitre-attack TA0011](https://attack.mitre.org/tactics/TA0011)
+None.

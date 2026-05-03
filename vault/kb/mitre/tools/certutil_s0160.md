@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0160"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0160"
+    url: "https://attack.mitre.org/software/S0160"
+  - source_name: "TechNet Certutil"
+    url: "https://technet.microsoft.com/library/cc732443.aspx"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,7 +35,7 @@ techniques:
   - "T1560.001"
 ---
 
-[certutil](https://attack.mitre.org/software/S0160) is a command-line utility that can be used to obtain certificate authority information and configure Certificate Services. (Citation: TechNet Certutil)
+[[kb/mitre/tools/certutil_s0160|certutil]] is a command-line utility that can be used to obtain certificate authority information and configure Certificate Services. ([TechNet Certutil](https://technet.microsoft.com/library/cc732443.aspx))
 
 - [[ws/mitre/tools/certutil_s0160-note|Note does not exist, click to create]]
 
@@ -42,5 +48,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0160](https://attack.mitre.org/software/S0160)
 - [TechNet Certutil](https://technet.microsoft.com/library/cc732443.aspx)

@@ -14,6 +14,10 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0001"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0001"
+    url: "https://attack.mitre.org/datasources/DS0001"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -32,4 +36,4 @@ Computer software that provides low-level control for the hardware and device(s)
 
 ## References
 
-- [mitre-attack DS0001](https://attack.mitre.org/datasources/DS0001)
+None.

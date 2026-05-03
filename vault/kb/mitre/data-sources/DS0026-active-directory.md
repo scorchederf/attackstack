@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0026"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0026"
+    url: "https://attack.mitre.org/datasources/DS0026"
+  - source_name: "Microsoft AD DS Getting Started"
+    url: "https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/ad-ds-getting-started"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +27,7 @@ tags:
 data_components: []
 ---
 
-A database and set of services that allows administrators to manage permissions, access to network resources, and stored data objects (user, group, application, or devices)(Citation: Microsoft AD DS Getting Started)
+A database and set of services that allows administrators to manage permissions, access to network resources, and stored data objects (user, group, application, or devices)([Microsoft AD DS Getting Started](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/ad-ds-getting-started))
 
 - [[ws/mitre/data-sources/DS0026-active-directory-note|Note does not exist, click to create]]
 
@@ -31,5 +37,4 @@ A database and set of services that allows administrators to manage permissions,
 
 ## References
 
-- [mitre-attack DS0026](https://attack.mitre.org/datasources/DS0026)
 - [Microsoft AD DS Getting Started](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/ad-ds-getting-started)

@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1083"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1083"
+    url: "https://attack.mitre.org/techniques/T1083"
+  - source_name: "Windows Commands JPCERT"
+    url: "https://blogs.jpcert.or.jp/en/2016/01/windows-commands-abused-by-attackers.html"
+  - source_name: "US-CERT-TA18-106A"
+    url: "https://www.us-cert.gov/ncas/alerts/TA18-106A"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -33,8 +41,13 @@ platforms:
   - "macOS"
   - "Network Devices"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0039"
+  - "DC0055"
+  - "DC0064"
 tools:
   - "S0106"
   - "S0488"
@@ -53,9 +66,9 @@ tools:
   - "S9009"
 ---
 
-Adversaries may enumerate files and directories or may search in specific locations of a host or network share for certain information within a file system. Adversaries may use the information from [File and Directory Discovery](https://attack.mitre.org/techniques/T1083) during automated discovery to shape follow-on behaviors, including whether or not the adversary fully infects the target and/or attempts specific actions.
+Adversaries may enumerate files and directories or may search in specific locations of a host or network share for certain information within a file system. Adversaries may use the information from [[kb/mitre/techniques/T1083-file-and-directory-discovery|File and Directory Discovery]] during automated discovery to shape follow-on behaviors, including whether or not the adversary fully infects the target and/or attempts specific actions.
 
-Many command shell utilities can be used to obtain this information. Examples include <code>dir</code>, <code>tree</code>, <code>ls</code>, <code>find</code>, and <code>locate</code>.(Citation: Windows Commands JPCERT) Custom tools may also be used to gather file and directory information and interact with the [Native API](https://attack.mitre.org/techniques/T1106). Adversaries may also leverage a [Network Device CLI](https://attack.mitre.org/techniques/T1059/008) on network devices to gather file and directory information (e.g. <code>dir</code>, <code>show flash</code>, and/or <code>nvram</code>).(Citation: US-CERT-TA18-106A)
+Many command shell utilities can be used to obtain this information. Examples include `dir`, `tree`, `ls`, `find`, and `locate`.([Windows Commands JPCERT](https://blogs.jpcert.or.jp/en/2016/01/windows-commands-abused-by-attackers.html)) Custom tools may also be used to gather file and directory information and interact with the [[kb/mitre/techniques/T1106-native-api|Native API]]. Adversaries may also leverage a [[kb/mitre/techniques/T1059.008-network-device-cli|Network Device CLI]] on network devices to gather file and directory information (e.g. `dir`, `show flash`, and/or `nvram`).([US-CERT-TA18-106A](https://www.us-cert.gov/ncas/alerts/TA18-106A))
 
 Some files and directories may require elevated or specific user permissions to access.
 
@@ -84,14 +97,16 @@ Some files and directories may require elevated or specific user permissions to 
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0370 Recursive Enumeration of Files and Directories Across Privilege Contexts](https://attack.mitre.org/detectionstrategies/DET0370)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0039-file-creation|DC0039 File Creation]]
+- [[kb/mitre/data-components/DC0055-file-access|DC0055 File Access]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
 
 ## References
 
-- [mitre-attack T1083](https://attack.mitre.org/techniques/T1083)
 - [Windows Commands JPCERT](https://blogs.jpcert.or.jp/en/2016/01/windows-commands-abused-by-attackers.html)
 - [US-CERT-TA18-106A](https://www.us-cert.gov/ncas/alerts/TA18-106A)

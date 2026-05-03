@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0003"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0003"
+    url: "https://attack.mitre.org/tactics/TA0003"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/persistence"
 shortname: "persistence"
-technique_count: "113"
+technique_count: 113
 techniques:
   - "T1037"
   - "T1037.001"
@@ -139,7 +143,7 @@ The adversary is trying to maintain their foothold.
 
 Persistence consists of techniques that adversaries use to keep access to systems across restarts, changed credentials, and other interruptions that could cut off their access. Techniques used for persistence include any access, action, or configuration changes that let them maintain their foothold on systems, such as replacing or hijacking legitimate code or adding startup code. 
 
-- [[ws/mitre/tactics/TA0003-persistence-note|Note does not exist, click to create]]
+- ![[ws/mitre/tactics/TA0003-persistence-note|Note]]
 
 ## Techniques
 
@@ -259,4 +263,4 @@ Persistence consists of techniques that adversaries use to keep access to system
 
 ## References
 
-- [mitre-attack TA0003](https://attack.mitre.org/tactics/TA0003)
+None.

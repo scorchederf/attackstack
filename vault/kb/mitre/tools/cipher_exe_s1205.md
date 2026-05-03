@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S1205"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S1205"
+    url: "https://attack.mitre.org/software/S1205"
+  - source_name: "cipher.exe"
+    url: "https://support.microsoft.com/en-us/topic/cipher-exe-security-tool-for-the-encrypting-file-system-56c85edd-85cf-ac07-f2f7-ca2d35dab7e4"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -25,7 +31,7 @@ techniques:
   - "T1561.001"
 ---
 
-[cipher.exe](https://attack.mitre.org/software/S1205) is a native Microsoft utility that manages encryption of directories and files on NTFS (New Technology File System) partitions by using the Encrypting File System (EFS).(Citation: cipher.exe)
+[[kb/mitre/tools/cipher_exe_s1205|cipher.exe]] is a native Microsoft utility that manages encryption of directories and files on NTFS (New Technology File System) partitions by using the Encrypting File System (EFS).([cipher.exe](https://support.microsoft.com/en-us/topic/cipher-exe-security-tool-for-the-encrypting-file-system-56c85edd-85cf-ac07-f2f7-ca2d35dab7e4))
 
 - [[ws/mitre/tools/cipher_exe_s1205-note|Note does not exist, click to create]]
 
@@ -35,5 +41,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S1205](https://attack.mitre.org/software/S1205)
 - [cipher.exe](https://support.microsoft.com/en-us/topic/cipher-exe-security-tool-for-the-encrypting-file-system-56c85edd-85cf-ac07-f2f7-ca2d35dab7e4)

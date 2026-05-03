@@ -12,6 +12,16 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0677"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0677"
+    url: "https://attack.mitre.org/software/S0677"
+  - source_name: "AADInternals"
+    url: "https://o365blog.com/aadinternals/"
+  - source_name: "AADInternals Documentation"
+    url: "https://o365blog.com/aadinternals"
+  - source_name: "AADInternals Github"
+    url: "https://github.com/Gerenios/AADInternals"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -52,7 +62,7 @@ techniques:
   - "T1651"
 ---
 
-[AADInternals](https://attack.mitre.org/software/S0677) is a PowerShell-based framework for administering, enumerating, and exploiting Azure Active Directory. The tool is publicly available on GitHub.(Citation: AADInternals Github)(Citation: AADInternals Documentation)
+[[kb/mitre/tools/aadinternals_s0677|AADInternals]] is a PowerShell-based framework for administering, enumerating, and exploiting Azure Active Directory. The tool is publicly available on GitHub.([AADInternals Github](https://github.com/Gerenios/AADInternals))([AADInternals Documentation](https://o365blog.com/aadinternals))
 
 - [[ws/mitre/tools/aadinternals_s0677-note|Note does not exist, click to create]]
 
@@ -85,7 +95,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S0677](https://attack.mitre.org/software/S0677)
-- [AADInternals](https://o365blog.com/aadinternals/)
 - [AADInternals Documentation](https://o365blog.com/aadinternals)
 - [AADInternals Github](https://github.com/Gerenios/AADInternals)

@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0001"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0001"
+    url: "https://attack.mitre.org/tactics/TA0001"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/initial-access"
 shortname: "initial-access"
-technique_count: "22"
+technique_count: 22
 techniques:
   - "T1078"
   - "T1078.001"
@@ -77,4 +81,4 @@ Initial Access consists of techniques that use various entry vectors to gain the
 
 ## References
 
-- [mitre-attack TA0001](https://attack.mitre.org/tactics/TA0001)
+None.

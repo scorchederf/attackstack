@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0592"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0592"
+    url: "https://attack.mitre.org/software/S0592"
+  - source_name: "Trend Micro Muddy Water March 2021"
+    url: "https://www.trendmicro.com/en_us/research/21/c/earth-vetala---muddywater-continues-to-target-organizations-in-t.html"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -28,7 +34,7 @@ techniques:
   - "T1218.007"
 ---
 
-[RemoteUtilities](https://attack.mitre.org/software/S0592) is a legitimate remote administration tool that has been used by [MuddyWater](https://attack.mitre.org/groups/G0069) since at least 2021 for execution on target machines.(Citation: Trend Micro Muddy Water March 2021)
+[[kb/mitre/tools/remoteutilities_s0592|RemoteUtilities]] is a legitimate remote administration tool that has been used by [MuddyWater](https://attack.mitre.org/groups/G0069) since at least 2021 for execution on target machines.([Trend Micro Muddy Water March 2021](https://www.trendmicro.com/en_us/research/21/c/earth-vetala---muddywater-continues-to-target-organizations-in-t.html))
 
 - [[ws/mitre/tools/remoteutilities_s0592-note|Note does not exist, click to create]]
 
@@ -41,5 +47,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0592](https://attack.mitre.org/software/S0592)
 - [Trend Micro Muddy Water March 2021](https://www.trendmicro.com/en_us/research/21/c/earth-vetala---muddywater-continues-to-target-organizations-in-t.html)

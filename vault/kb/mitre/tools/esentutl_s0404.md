@@ -14,6 +14,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0404"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0404"
+    url: "https://attack.mitre.org/software/S0404"
+  - source_name: "Microsoft Esentutl"
+    url: "https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh875546(v=ws.11)"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -33,7 +39,7 @@ techniques:
   - "T1570"
 ---
 
-[esentutl](https://attack.mitre.org/software/S0404) is a command-line tool that provides database utilities for the Windows Extensible Storage Engine.(Citation: Microsoft Esentutl)
+[[kb/mitre/tools/esentutl_s0404|esentutl]] is a command-line tool that provides database utilities for the Windows Extensible Storage Engine.([Microsoft Esentutl](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh875546(v=ws.11)))
 
 - [[ws/mitre/tools/esentutl_s0404-note|Note does not exist, click to create]]
 
@@ -48,5 +54,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0404](https://attack.mitre.org/software/S0404)
 - [Microsoft Esentutl](https://docs.microsoft.com/en-us/previous-versions/windows/it-pro/windows-server-2012-R2-and-2012/hh875546(v=ws.11))

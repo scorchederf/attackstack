@@ -13,6 +13,10 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1556"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1556"
+    url: "https://attack.mitre.org/techniques/T1556"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -43,13 +47,22 @@ platforms:
   - "Office Suite"
   - "SaaS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0010"
+  - "DC0016"
+  - "DC0032"
+  - "DC0035"
+  - "DC0061"
+  - "DC0063"
+  - "DC0069"
 tools:
+  - "S0677"
   - "S0692"
 ---
 
-Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts. The authentication process is handled by mechanisms, such as the Local Security Authentication Server (LSASS) process and the Security Accounts Manager (SAM) on Windows, pluggable authentication modules (PAM) on Unix-based systems, and authorization plugins on MacOS systems, responsible for gathering, storing, and validating credentials. By modifying an authentication process, an adversary may be able to authenticate to a service or system without using [Valid Accounts](https://attack.mitre.org/techniques/T1078).
+Adversaries may modify authentication mechanisms and processes to access user credentials or enable otherwise unwarranted access to accounts. The authentication process is handled by mechanisms, such as the Local Security Authentication Server (LSASS) process and the Security Accounts Manager (SAM) on Windows, pluggable authentication modules (PAM) on Unix-based systems, and authorization plugins on MacOS systems, responsible for gathering, storing, and validating credentials. By modifying an authentication process, an adversary may be able to authenticate to a service or system without using [[kb/mitre/techniques/T1078-valid-accounts|Valid Accounts]].
 
 Adversaries may maliciously modify a part of this process to either reveal credentials or bypass authentication mechanisms. Compromised credentials or access may be used to bypass access controls placed on various resources on systems within the network and may even be used for persistent access to remote systems and externally available services, such as VPNs, Outlook Web Access and remote desktop.
 
@@ -60,16 +73,23 @@ Adversaries may maliciously modify a part of this process to either reveal crede
 
 ## Tools
 
+- [[kb/mitre/tools/aadinternals_s0677|AADInternals (S0677)]]
 - [[kb/mitre/tools/silenttrinity_s0692|SILENTTRINITY (S0692)]]
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0104 Detect Modification of Authentication Processes Across Platforms](https://attack.mitre.org/detectionstrategies/DET0104)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0010-user-account-modification|DC0010 User Account Modification]]
+- [[kb/mitre/data-components/DC0016-module-load|DC0016 Module Load]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0035-process-access|DC0035 Process Access]]
+- [[kb/mitre/data-components/DC0061-file-modification|DC0061 File Modification]]
+- [[kb/mitre/data-components/DC0063-windows-registry-key-modification|DC0063 Windows Registry Key Modification]]
+- [[kb/mitre/data-components/DC0069-cloud-service-modification|DC0069 Cloud Service Modification]]
 
 ## References
 
-- [mitre-attack T1556](https://attack.mitre.org/techniques/T1556)
+None.

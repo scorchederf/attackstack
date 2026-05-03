@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0007"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0007"
+    url: "https://attack.mitre.org/datasources/DS0007"
+  - source_name: "Microsoft Image"
+    url: "https://docs.microsoft.com/en-us/azure/virtual-machines/windows/capture-image-resource"
+  - source_name: "Amazon AMI"
+    url: "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +29,7 @@ tags:
 data_components: []
 ---
 
-A single file used to deploy a virtual machine/bootable disk into an on-premise or third-party cloud environment(Citation: Microsoft Image)(Citation: Amazon AMI)
+A single file used to deploy a virtual machine/bootable disk into an on-premise or third-party cloud environment([Microsoft Image](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/capture-image-resource))([Amazon AMI](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html))
 
 - [[ws/mitre/data-sources/DS0007-image-note|Note does not exist, click to create]]
 
@@ -31,6 +39,5 @@ A single file used to deploy a virtual machine/bootable disk into an on-premise 
 
 ## References
 
-- [mitre-attack DS0007](https://attack.mitre.org/datasources/DS0007)
 - [Microsoft Image](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/capture-image-resource)
 - [Amazon AMI](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/AMIs.html)

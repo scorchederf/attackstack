@@ -12,6 +12,14 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1595"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1595"
+    url: "https://attack.mitre.org/techniques/T1595"
+  - source_name: "Botnet Scan"
+    url: "https://www.caida.org/publications/papers/2012/analysis_slash_zero/analysis_slash_zero.pdf"
+  - source_name: "OWASP Fingerprinting"
+    url: "https://wiki.owasp.org/index.php/OAT-004_Fingerprinting"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -24,14 +32,17 @@ tactics:
   - "TA0043"
 platforms:
   - "PRE"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0078"
+  - "DC0085"
 tools: []
 ---
 
 Adversaries may execute active reconnaissance scans to gather information that can be used during targeting. Active scans are those where the adversary probes victim infrastructure via network traffic, as opposed to other forms of reconnaissance that do not involve direct interaction.
 
-Adversaries may perform different forms of active scanning depending on what information they seek to gather. These scans can also be performed in various ways, including using native features of network protocols such as ICMP.(Citation: Botnet Scan)(Citation: OWASP Fingerprinting) Information from these scans may reveal opportunities for other forms of reconnaissance (ex: [Search Open Websites/Domains](https://attack.mitre.org/techniques/T1593) or [Search Open Technical Databases](https://attack.mitre.org/techniques/T1596)), establishing operational resources (ex: [Develop Capabilities](https://attack.mitre.org/techniques/T1587) or [Obtain Capabilities](https://attack.mitre.org/techniques/T1588)), and/or initial access (ex: [External Remote Services](https://attack.mitre.org/techniques/T1133) or [Exploit Public-Facing Application](https://attack.mitre.org/techniques/T1190)).
+Adversaries may perform different forms of active scanning depending on what information they seek to gather. These scans can also be performed in various ways, including using native features of network protocols such as ICMP.([Botnet Scan](https://www.caida.org/publications/papers/2012/analysis_slash_zero/analysis_slash_zero.pdf))([OWASP Fingerprinting](https://wiki.owasp.org/index.php/OAT-004_Fingerprinting)) Information from these scans may reveal opportunities for other forms of reconnaissance (ex: [[kb/mitre/techniques/T1593-search-open-websites-domains|Search Open Websites/Domains]] or [[kb/mitre/techniques/T1596-search-open-technical-databases|Search Open Technical Databases]]), establishing operational resources (ex: [[kb/mitre/techniques/T1587-develop-capabilities|Develop Capabilities]] or [[kb/mitre/techniques/T1588-obtain-capabilities|Obtain Capabilities]]), and/or initial access (ex: [[kb/mitre/techniques/T1133-external-remote-services|External Remote Services]] or [[kb/mitre/techniques/T1190-exploit-public-facing-application|Exploit Public-Facing Application]]).
 
 **Tactics:** [[kb/mitre/tactics/TA0043-reconnaissance|TA0043 Reconnaissance]]  
 **Technique:** [[kb/mitre/techniques/T1595-active-scanning|T1595 Active Scanning]]
@@ -44,14 +55,14 @@ None.
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0830 Detection of Active Scanning](https://attack.mitre.org/detectionstrategies/DET0830)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0078-network-traffic-flow|DC0078 Network Traffic Flow]]
+- [[kb/mitre/data-components/DC0085-network-traffic-content|DC0085 Network Traffic Content]]
 
 ## References
 
-- [mitre-attack T1595](https://attack.mitre.org/techniques/T1595)
 - [Botnet Scan](https://www.caida.org/publications/papers/2012/analysis_slash_zero/analysis_slash_zero.pdf)
 - [OWASP Fingerprinting](https://wiki.owasp.org/index.php/OAT-004_Fingerprinting)

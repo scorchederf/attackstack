@@ -12,6 +12,10 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0035"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0035"
+    url: "https://attack.mitre.org/datasources/DS0035"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -30,4 +34,4 @@ Information obtained (commonly via active network traffic probes or web crawling
 
 ## References
 
-- [mitre-attack DS0035](https://attack.mitre.org/datasources/DS0035)
+None.

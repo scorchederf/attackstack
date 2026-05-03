@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0357"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0357"
+    url: "https://attack.mitre.org/software/S0357"
+  - source_name: "Impacket Tools"
+    url: "https://www.secureauth.com/labs/open-source-tools/impacket"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -40,7 +46,7 @@ techniques:
   - "T1570"
 ---
 
-[Impacket](https://attack.mitre.org/software/S0357) is an open source collection of modules written in Python for programmatically constructing and manipulating network protocols. [Impacket](https://attack.mitre.org/software/S0357) contains several tools for remote service execution, Kerberos manipulation, Windows credential dumping, packet sniffing, and relay attacks.(Citation: Impacket Tools)
+[[kb/mitre/tools/impacket_s0357|Impacket]] is an open source collection of modules written in Python for programmatically constructing and manipulating network protocols. [[kb/mitre/tools/impacket_s0357|Impacket]] contains several tools for remote service execution, Kerberos manipulation, Windows credential dumping, packet sniffing, and relay attacks.([Impacket Tools](https://www.secureauth.com/labs/open-source-tools/impacket))
 
 - [[ws/mitre/tools/impacket_s0357-note|Note does not exist, click to create]]
 
@@ -60,5 +66,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0357](https://attack.mitre.org/software/S0357)
 - [Impacket Tools](https://www.secureauth.com/labs/open-source-tools/impacket)

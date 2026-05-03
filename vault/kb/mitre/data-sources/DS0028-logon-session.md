@@ -14,6 +14,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0028"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0028"
+    url: "https://attack.mitre.org/datasources/DS0028"
+  - source_name: "Microsoft Audit Logon Events"
+    url: "https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/basic-audit-logon-events"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ tags:
 data_components: []
 ---
 
-Logon occurring on a system or resource (local, domain, or cloud) to which a user/device is gaining access after successful authentication and authorization(Citation: Microsoft Audit Logon Events)
+Logon occurring on a system or resource (local, domain, or cloud) to which a user/device is gaining access after successful authentication and authorization([Microsoft Audit Logon Events](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/basic-audit-logon-events))
 
 - [[ws/mitre/data-sources/DS0028-logon-session-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ Logon occurring on a system or resource (local, domain, or cloud) to which a use
 
 ## References
 
-- [mitre-attack DS0028](https://attack.mitre.org/datasources/DS0028)
 - [Microsoft Audit Logon Events](https://docs.microsoft.com/en-us/windows/security/threat-protection/auditing/basic-audit-logon-events)

@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0434"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0434"
+    url: "https://attack.mitre.org/software/S0434"
+  - source_name: "Imminent Unit42 Dec2019"
+    url: "https://unit42.paloaltonetworks.com/imminent-monitor-a-rat-down-under/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -41,7 +47,7 @@ techniques:
   - "T1685"
 ---
 
-[Imminent Monitor](https://attack.mitre.org/software/S0434) was a commodity remote access tool (RAT) offered for sale from 2012 until 2019, when an operation was conducted to take down the Imminent Monitor infrastructure. Various cracked versions and variations of this RAT are still in circulation.(Citation: Imminent Unit42 Dec2019)
+[[kb/mitre/tools/imminent_monitor_s0434|Imminent Monitor]] was a commodity remote access tool (RAT) offered for sale from 2012 until 2019, when an operation was conducted to take down the Imminent Monitor infrastructure. Various cracked versions and variations of this RAT are still in circulation.([Imminent Unit42 Dec2019](https://unit42.paloaltonetworks.com/imminent-monitor-a-rat-down-under/))
 
 - [[ws/mitre/tools/imminent_monitor_s0434-note|Note does not exist, click to create]]
 
@@ -66,5 +72,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0434](https://attack.mitre.org/software/S0434)
 - [Imminent Unit42 Dec2019](https://unit42.paloaltonetworks.com/imminent-monitor-a-rat-down-under/)

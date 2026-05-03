@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0527"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0527"
+    url: "https://attack.mitre.org/software/S0527"
+  - source_name: "Cybereason Kimsuky November 2020"
+    url: "https://www.cybereason.com/blog/back-to-the-future-inside-the-kimsuky-kgh-spyware-suite"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -36,7 +42,7 @@ techniques:
   - "T1553.002"
 ---
 
-[CSPY Downloader](https://attack.mitre.org/software/S0527) is a tool designed to evade analysis and download additional payloads used by [Kimsuky](https://attack.mitre.org/groups/G0094).(Citation: Cybereason Kimsuky November 2020)
+[[kb/mitre/tools/cspy_downloader_s0527|CSPY Downloader]] is a tool designed to evade analysis and download additional payloads used by [Kimsuky](https://attack.mitre.org/groups/G0094).([Cybereason Kimsuky November 2020](https://www.cybereason.com/blog/back-to-the-future-inside-the-kimsuky-kgh-spyware-suite))
 
 - [[ws/mitre/tools/cspy_downloader_s0527-note|Note does not exist, click to create]]
 
@@ -57,5 +63,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0527](https://attack.mitre.org/software/S0527)
 - [Cybereason Kimsuky November 2020](https://www.cybereason.com/blog/back-to-the-future-inside-the-kimsuky-kgh-spyware-suite)

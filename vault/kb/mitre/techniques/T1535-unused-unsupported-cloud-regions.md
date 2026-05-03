@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1535"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1535"
+    url: "https://attack.mitre.org/techniques/T1535"
+  - source_name: "CloudSploit - Unused AWS Regions"
+    url: "https://medium.com/cloudsploit/the-danger-of-unused-aws-regions-af0bf1b878fc"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -25,8 +31,13 @@ tactics:
   - "TA0005"
 platforms:
   - "IaaS"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0013"
+  - "DC0024"
+  - "DC0080"
+  - "DC0082"
 tools: []
 ---
 
@@ -36,7 +47,7 @@ Cloud service providers often provide infrastructure throughout the world in ord
 
 A variation on this behavior takes advantage of differences in functionality across cloud regions. An adversary could utilize regions which do not support advanced detection services in order to avoid detection of their activity.
 
-An example of adversary use of unused AWS regions is to mine cryptocurrency through [Resource Hijacking](https://attack.mitre.org/techniques/T1496), which can cost organizations substantial amounts of money over time depending on the processing power used.(Citation: CloudSploit - Unused AWS Regions)
+An example of adversary use of unused AWS regions is to mine cryptocurrency through [[kb/mitre/techniques/T1496-resource-hijacking|Resource Hijacking]], which can cost organizations substantial amounts of money over time depending on the processing power used.([CloudSploit - Unused AWS Regions](https://medium.com/cloudsploit/the-danger-of-unused-aws-regions-af0bf1b878fc))
 
 **Tactics:** [[kb/mitre/tactics/TA0005-stealth|TA0005 Stealth]]  
 **Technique:** [[kb/mitre/techniques/T1535-unused-unsupported-cloud-regions|T1535 Unused/Unsupported Cloud Regions]]
@@ -49,13 +60,15 @@ None.
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0247 Detection of Adversary Use of Unused or Unsupported Cloud Regions (IaaS)](https://attack.mitre.org/detectionstrategies/DET0247)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0013-user-account-metadata|DC0013 User Account Metadata]]
+- [[kb/mitre/data-components/DC0024-cloud-storage-creation|DC0024 Cloud Storage Creation]]
+- [[kb/mitre/data-components/DC0080-instance-start|DC0080 Instance Start]]
+- [[kb/mitre/data-components/DC0082-network-connection-creation|DC0082 Network Connection Creation]]
 
 ## References
 
-- [mitre-attack T1535](https://attack.mitre.org/techniques/T1535)
 - [CloudSploit - Unused AWS Regions](https://medium.com/cloudsploit/the-danger-of-unused-aws-regions-af0bf1b878fc)

@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0007"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0007"
+    url: "https://attack.mitre.org/tactics/TA0007"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/discovery"
 shortname: "discovery"
-technique_count: "49"
+technique_count: 49
 techniques:
   - "T1007"
   - "T1010"
@@ -131,4 +135,4 @@ Discovery consists of techniques an adversary may use to gain knowledge about th
 
 ## References
 
-- [mitre-attack TA0007](https://attack.mitre.org/tactics/TA0007)
+None.

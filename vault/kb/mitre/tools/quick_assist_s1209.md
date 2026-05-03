@@ -14,6 +14,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S1209"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S1209"
+    url: "https://attack.mitre.org/software/S1209"
+  - source_name: "Microsoft Storm-1811 2024"
+    url: "https://www.microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware/"
+  - source_name: "Microsoft Quick Assist 2024"
+    url: "https://learn.microsoft.com/en-us/windows/client-management/client-tools/quick-assist"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -31,7 +39,7 @@ techniques:
   - "T1125"
 ---
 
-[Quick Assist](https://attack.mitre.org/software/S1209) is a remote assistance tool primarily for Microsoft Windows, although a macOS version also exists. [Quick Assist](https://attack.mitre.org/software/S1209) allows for remote screen sharing and, with end user approval, remote control and command execution on the enabling device.(Citation: Microsoft Storm-1811 2024)(Citation: Microsoft Quick Assist 2024)
+[[kb/mitre/tools/quick_assist_s1209|Quick Assist]] is a remote assistance tool primarily for Microsoft Windows, although a macOS version also exists. [[kb/mitre/tools/quick_assist_s1209|Quick Assist]] allows for remote screen sharing and, with end user approval, remote control and command execution on the enabling device.([Microsoft Storm-1811 2024](https://www.microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware/))([Microsoft Quick Assist 2024](https://learn.microsoft.com/en-us/windows/client-management/client-tools/quick-assist))
 
 - [[ws/mitre/tools/quick_assist_s1209-note|Note does not exist, click to create]]
 
@@ -43,6 +51,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S1209](https://attack.mitre.org/software/S1209)
 - [Microsoft Storm-1811 2024](https://www.microsoft.com/en-us/security/blog/2024/05/15/threat-actors-misusing-quick-assist-in-social-engineering-attacks-leading-to-ransomware/)
 - [Microsoft Quick Assist 2024](https://learn.microsoft.com/en-us/windows/client-management/client-tools/quick-assist)

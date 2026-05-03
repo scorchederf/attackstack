@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0105"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0105"
+    url: "https://attack.mitre.org/software/S0105"
+  - source_name: "TechNet Dsquery"
+    url: "https://technet.microsoft.com/en-us/library/cc732952.aspx"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,7 +35,7 @@ techniques:
   - "T1482"
 ---
 
-[dsquery](https://attack.mitre.org/software/S0105) is a command-line utility that can be used to query Active Directory for information from a system within a domain. (Citation: TechNet Dsquery) It is typically installed only on Windows Server versions but can be installed on non-server variants through the Microsoft-provided Remote Server Administration Tools bundle.
+[[kb/mitre/tools/dsquery_s0105|dsquery]] is a command-line utility that can be used to query Active Directory for information from a system within a domain. ([TechNet Dsquery](https://technet.microsoft.com/en-us/library/cc732952.aspx)) It is typically installed only on Windows Server versions but can be installed on non-server variants through the Microsoft-provided Remote Server Administration Tools bundle.
 
 - [[ws/mitre/tools/dsquery_s0105-note|Note does not exist, click to create]]
 
@@ -42,5 +48,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0105](https://attack.mitre.org/software/S0105)
 - [TechNet Dsquery](https://technet.microsoft.com/en-us/library/cc732952.aspx)

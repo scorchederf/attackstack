@@ -12,6 +12,15 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0349"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0349"
+    url: "https://attack.mitre.org/software/S0349"
+  - source_name: "LaZagne"
+  - source_name: "GitHub LaZagne Dec 2018"
+    url: "https://github.com/AlessandroZ/LaZagne"
+  - source_name: "GitHub LaZange Dec 2018"
+    url: "https://github.com/AlessandroZ/LaZagne"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -38,7 +47,7 @@ techniques:
   - "T1555.004"
 ---
 
-[LaZagne](https://attack.mitre.org/software/S0349) is a post-exploitation, open-source tool used to recover stored passwords on a system. It has modules for Windows, Linux, and OSX, but is mainly focused on Windows systems. [LaZagne](https://attack.mitre.org/software/S0349) is publicly available on GitHub.(Citation: GitHub LaZagne Dec 2018)
+[[kb/mitre/tools/lazagne_s0349|LaZagne]] is a post-exploitation, open-source tool used to recover stored passwords on a system. It has modules for Windows, Linux, and OSX, but is mainly focused on Windows systems. [[kb/mitre/tools/lazagne_s0349|LaZagne]] is publicly available on GitHub.([GitHub LaZagne Dec 2018](https://github.com/AlessandroZ/LaZagne))
 
 - [[ws/mitre/tools/lazagne_s0349-note|Note does not exist, click to create]]
 
@@ -57,7 +66,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0349](https://attack.mitre.org/software/S0349)
-- LaZagne
 - [GitHub LaZagne Dec 2018](https://github.com/AlessandroZ/LaZagne)
-- [GitHub LaZange Dec 2018](https://github.com/AlessandroZ/LaZagne)

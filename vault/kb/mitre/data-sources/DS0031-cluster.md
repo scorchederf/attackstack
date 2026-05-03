@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0031"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0031"
+    url: "https://attack.mitre.org/datasources/DS0031"
+  - source_name: "Kube Cluster Admin"
+    url: "https://kubernetes.io/docs/concepts/cluster-administration/"
+  - source_name: "Kube Cluster Info"
+    url: "https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#cluster-info"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +29,7 @@ tags:
 data_components: []
 ---
 
-A set of containerized computing resources that are managed together but have separate nodes to execute various tasks and/or applications(Citation: Kube Cluster Admin)(Citation: Kube Cluster Info)
+A set of containerized computing resources that are managed together but have separate nodes to execute various tasks and/or applications([Kube Cluster Admin](https://kubernetes.io/docs/concepts/cluster-administration/))([Kube Cluster Info](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#cluster-info))
 
 - [[ws/mitre/data-sources/DS0031-cluster-note|Note does not exist, click to create]]
 
@@ -31,6 +39,5 @@ A set of containerized computing resources that are managed together but have se
 
 ## References
 
-- [mitre-attack DS0031](https://attack.mitre.org/datasources/DS0031)
 - [Kube Cluster Admin](https://kubernetes.io/docs/concepts/cluster-administration/)
 - [Kube Cluster Info](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#cluster-info)

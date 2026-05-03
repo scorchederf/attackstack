@@ -14,6 +14,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1619"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1619"
+    url: "https://attack.mitre.org/techniques/T1619"
+  - source_name: "ListObjectsV2"
+    url: "https://docs.aws.amazon.com/AmazonS3/latest/API/API_ListObjectsV2.html"
+  - source_name: "List Blobs"
+    url: "https://docs.microsoft.com/en-us/rest/api/storageservices/list-blobs"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -26,17 +34,20 @@ tactics:
   - "TA0007"
 platforms:
   - "IaaS"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0017"
+  - "DC0025"
 tools:
   - "S1091"
   - "S0683"
   - "S9009"
 ---
 
-Adversaries may enumerate objects in cloud storage infrastructure. Adversaries may use this information during automated discovery to shape follow-on behaviors, including requesting all or specific objects from cloud storage.  Similar to [File and Directory Discovery](https://attack.mitre.org/techniques/T1083) on a local host, after identifying available storage services (i.e. [Cloud Infrastructure Discovery](https://attack.mitre.org/techniques/T1580)) adversaries may access the contents/objects stored in cloud infrastructure.
+Adversaries may enumerate objects in cloud storage infrastructure. Adversaries may use this information during automated discovery to shape follow-on behaviors, including requesting all or specific objects from cloud storage.  Similar to [[kb/mitre/techniques/T1083-file-and-directory-discovery|File and Directory Discovery]] on a local host, after identifying available storage services (i.e. [[kb/mitre/techniques/T1580-cloud-infrastructure-discovery|Cloud Infrastructure Discovery]]) adversaries may access the contents/objects stored in cloud infrastructure.
 
-Cloud service providers offer APIs allowing users to enumerate objects stored within cloud storage. Examples include ListObjectsV2 in AWS (Citation: ListObjectsV2) and List Blobs in Azure(Citation: List Blobs) .
+Cloud service providers offer APIs allowing users to enumerate objects stored within cloud storage. Examples include ListObjectsV2 in AWS ([ListObjectsV2](https://docs.aws.amazon.com/AmazonS3/latest/API/API_ListObjectsV2.html)) and List Blobs in Azure([List Blobs](https://docs.microsoft.com/en-us/rest/api/storageservices/list-blobs)) .
 
 **Tactics:** [[kb/mitre/tactics/TA0007-discovery|TA0007 Discovery]]  
 **Technique:** [[kb/mitre/techniques/T1619-cloud-storage-object-discovery|T1619 Cloud Storage Object Discovery]]
@@ -51,14 +62,14 @@ Cloud service providers offer APIs allowing users to enumerate objects stored wi
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0578 Detection Strategy for Cloud Storage Object Discovery](https://attack.mitre.org/detectionstrategies/DET0578)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0017-cloud-storage-enumeration|DC0017 Cloud Storage Enumeration]]
+- [[kb/mitre/data-components/DC0025-cloud-storage-access|DC0025 Cloud Storage Access]]
 
 ## References
 
-- [mitre-attack T1619](https://attack.mitre.org/techniques/T1619)
 - [ListObjectsV2](https://docs.aws.amazon.com/AmazonS3/latest/API/API_ListObjectsV2.html)
 - [List Blobs](https://docs.microsoft.com/en-us/rest/api/storageservices/list-blobs)

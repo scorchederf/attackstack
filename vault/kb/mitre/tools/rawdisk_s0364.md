@@ -12,6 +12,14 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0364"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0364"
+    url: "https://attack.mitre.org/software/S0364"
+  - source_name: "EldoS RawDisk ITpro"
+    url: "https://www.itprotoday.com/windows-78/eldos-provides-raw-disk-access-vista-and-xp"
+  - source_name: "Novetta Blockbuster Destructive Malware"
+    url: "https://web.archive.org/web/20160303200515/https:/operationblockbuster.com/wp-content/uploads/2016/02/Operation-Blockbuster-Destructive-Malware-Report.pdf"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -27,7 +35,7 @@ techniques:
   - "T1561.002"
 ---
 
-[RawDisk](https://attack.mitre.org/software/S0364) is a legitimate commercial driver from the EldoS Corporation that is used for interacting with files, disks, and partitions. The driver allows for direct modification of data on a local computer's hard drive. In some cases, the tool can enact these raw disk modifications from user-mode processes, circumventing Windows operating system security features.(Citation: EldoS RawDisk ITpro)(Citation: Novetta Blockbuster Destructive Malware)
+[[kb/mitre/tools/rawdisk_s0364|RawDisk]] is a legitimate commercial driver from the EldoS Corporation that is used for interacting with files, disks, and partitions. The driver allows for direct modification of data on a local computer's hard drive. In some cases, the tool can enact these raw disk modifications from user-mode processes, circumventing Windows operating system security features.([EldoS RawDisk ITpro](https://www.itprotoday.com/windows-78/eldos-provides-raw-disk-access-vista-and-xp))([Novetta Blockbuster Destructive Malware](https://web.archive.org/web/20160303200515/https:/operationblockbuster.com/wp-content/uploads/2016/02/Operation-Blockbuster-Destructive-Malware-Report.pdf))
 
 - [[ws/mitre/tools/rawdisk_s0364-note|Note does not exist, click to create]]
 
@@ -39,6 +47,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S0364](https://attack.mitre.org/software/S0364)
 - [EldoS RawDisk ITpro](https://www.itprotoday.com/windows-78/eldos-provides-raw-disk-access-vista-and-xp)
 - [Novetta Blockbuster Destructive Malware](https://web.archive.org/web/20160303200515/https:/operationblockbuster.com/wp-content/uploads/2016/02/Operation-Blockbuster-Destructive-Malware-Report.pdf)

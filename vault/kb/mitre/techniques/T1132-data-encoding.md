@@ -13,6 +13,16 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1132"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1132"
+    url: "https://attack.mitre.org/techniques/T1132"
+  - source_name: "University of Birmingham C2"
+    url: "https://arxiv.org/ftp/arxiv/papers/1408/1408.1136.pdf"
+  - source_name: "Wikipedia Binary-to-text Encoding"
+    url: "https://en.wikipedia.org/wiki/Binary-to-text_encoding"
+  - source_name: "Wikipedia Character Encoding"
+    url: "https://en.wikipedia.org/wiki/Character_encoding"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -31,14 +41,22 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0002"
+  - "DC0032"
+  - "DC0064"
+  - "DC0082"
+  - "DC0085"
 tools:
   - "S9003"
   - "S0699"
+  - "S0332"
+  - "S0633"
 ---
 
-Adversaries may encode data to make the content of command and control traffic more difficult to detect. Command and control (C2) information can be encoded using a standard data encoding system. Use of data encoding may adhere to existing protocol specifications and includes use of ASCII, Unicode, Base64, MIME, or other binary-to-text and character encoding systems.(Citation: Wikipedia Binary-to-text Encoding) (Citation: Wikipedia Character Encoding) Some data encoding systems may also result in data compression, such as gzip.
+Adversaries may encode data to make the content of command and control traffic more difficult to detect. Command and control (C2) information can be encoded using a standard data encoding system. Use of data encoding may adhere to existing protocol specifications and includes use of ASCII, Unicode, Base64, MIME, or other binary-to-text and character encoding systems.([Wikipedia Binary-to-text Encoding](https://en.wikipedia.org/wiki/Binary-to-text_encoding)) ([Wikipedia Character Encoding](https://en.wikipedia.org/wiki/Character_encoding)) Some data encoding systems may also result in data compression, such as gzip.
 
 **Tactics:** [[kb/mitre/tactics/TA0011-command-and-control|TA0011 Command and Control]]  
 **Technique:** [[kb/mitre/techniques/T1132-data-encoding|T1132 Data Encoding]]
@@ -49,18 +67,22 @@ Adversaries may encode data to make the content of command and control traffic m
 
 - [[kb/mitre/tools/evilginx2_s9003|evilginx2 (S9003)]]
 - [[kb/mitre/tools/mythic_s0699|Mythic (S0699)]]
+- [[kb/mitre/tools/remcos_s0332|Remcos (S0332)]]
+- [[kb/mitre/tools/sliver_s0633|Sliver (S0633)]]
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0108 Detection Strategy for Data Encoding in C2 Channels](https://attack.mitre.org/detectionstrategies/DET0108)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0002-user-account-authentication|DC0002 User Account Authentication]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
+- [[kb/mitre/data-components/DC0082-network-connection-creation|DC0082 Network Connection Creation]]
+- [[kb/mitre/data-components/DC0085-network-traffic-content|DC0085 Network Traffic Content]]
 
 ## References
 
-- [mitre-attack T1132](https://attack.mitre.org/techniques/T1132)
-- [University of Birmingham C2](https://arxiv.org/ftp/arxiv/papers/1408/1408.1136.pdf)
 - [Wikipedia Binary-to-text Encoding](https://en.wikipedia.org/wiki/Binary-to-text_encoding)
 - [Wikipedia Character Encoding](https://en.wikipedia.org/wiki/Character_encoding)

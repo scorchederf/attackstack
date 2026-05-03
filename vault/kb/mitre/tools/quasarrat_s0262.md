@@ -13,6 +13,20 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0262"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0262"
+    url: "https://attack.mitre.org/software/S0262"
+  - source_name: "QuasarRAT"
+  - source_name: "xRAT"
+  - source_name: "Securelist APT10 March 2021"
+    url: "https://securelist.com/apt10-sophisticated-multi-layered-loader-ecipekac-discovered-in-a41apt-campaign/101519/"
+  - source_name: "TrendMicro Patchwork Dec 2017"
+    url: "https://documents.trendmicro.com/assets/tech-brief-untangling-the-patchwork-cyberespionage-group.pdf"
+  - source_name: "GitHub QuasarRAT"
+    url: "https://github.com/quasar/QuasarRAT"
+  - source_name: "Volexity Patchwork June 2018"
+    url: "https://www.volexity.com/blog/2018/06/07/patchwork-apt-group-targets-us-think-tanks/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -51,7 +65,7 @@ techniques:
   - "T1614"
 ---
 
-[QuasarRAT](https://attack.mitre.org/software/S0262) is an open-source, remote access tool that has been publicly available on GitHub since at least 2014. [QuasarRAT](https://attack.mitre.org/software/S0262) is developed in the C# language.(Citation: GitHub QuasarRAT)(Citation: Volexity Patchwork June 2018)
+[[kb/mitre/tools/quasarrat_s0262|QuasarRAT]] is an open-source, remote access tool that has been publicly available on GitHub since at least 2014. [[kb/mitre/tools/quasarrat_s0262|QuasarRAT]] is developed in the C# language.([GitHub QuasarRAT](https://github.com/quasar/QuasarRAT))([Volexity Patchwork June 2018](https://www.volexity.com/blog/2018/06/07/patchwork-apt-group-targets-us-think-tanks/))
 
 - [[ws/mitre/tools/quasarrat_s0262-note|Note does not exist, click to create]]
 
@@ -85,10 +99,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S0262](https://attack.mitre.org/software/S0262)
-- QuasarRAT
-- xRAT
-- [Securelist APT10 March 2021](https://securelist.com/apt10-sophisticated-multi-layered-loader-ecipekac-discovered-in-a41apt-campaign/101519/)
-- [TrendMicro Patchwork Dec 2017](https://documents.trendmicro.com/assets/tech-brief-untangling-the-patchwork-cyberespionage-group.pdf)
 - [GitHub QuasarRAT](https://github.com/quasar/QuasarRAT)
 - [Volexity Patchwork June 2018](https://www.volexity.com/blog/2018/06/07/patchwork-apt-group-targets-us-think-tanks/)

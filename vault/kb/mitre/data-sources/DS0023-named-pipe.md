@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0023"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0023"
+    url: "https://attack.mitre.org/datasources/DS0023"
+  - source_name: "Microsoft Named Pipes"
+    url: "https://docs.microsoft.com/en-us/windows/win32/ipc/named-pipes"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +27,7 @@ tags:
 data_components: []
 ---
 
-Mechanisms that allow inter-process communication locally or over the network. A named pipe is usually found as a file and processes attach to it(Citation: Microsoft Named Pipes)
+Mechanisms that allow inter-process communication locally or over the network. A named pipe is usually found as a file and processes attach to it([Microsoft Named Pipes](https://docs.microsoft.com/en-us/windows/win32/ipc/named-pipes))
 
 - [[ws/mitre/data-sources/DS0023-named-pipe-note|Note does not exist, click to create]]
 
@@ -31,5 +37,4 @@ Mechanisms that allow inter-process communication locally or over the network. A
 
 ## References
 
-- [mitre-attack DS0023](https://attack.mitre.org/datasources/DS0023)
 - [Microsoft Named Pipes](https://docs.microsoft.com/en-us/windows/win32/ipc/named-pipes)

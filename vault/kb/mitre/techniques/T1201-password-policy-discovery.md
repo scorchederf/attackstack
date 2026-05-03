@@ -16,6 +16,18 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1201"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1201"
+    url: "https://attack.mitre.org/techniques/T1201"
+  - source_name: "AWS GetPasswordPolicy"
+    url: "https://docs.aws.amazon.com/IAM/latest/APIReference/API_GetAccountPasswordPolicy.html"
+  - source_name: "Jamf User Password Policies"
+    url: "https://www.jamf.com/jamf-nation/discussions/18574/user-password-policies-on-non-ad-machines"
+  - source_name: "Superuser Linux Password Policies"
+    url: "https://superuser.com/questions/150675/how-to-display-password-policy-information-for-a-user-ubuntu"
+  - source_name: "US-CERT-TA18-106A"
+    url: "https://www.us-cert.gov/ncas/alerts/TA18-106A"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -42,19 +54,24 @@ platforms:
   - "Identity Provider"
   - "SaaS"
   - "Office Suite"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0013"
+  - "DC0032"
+  - "DC0064"
+  - "DC0071"
 tools:
   - "S0488"
   - "S0039"
   - "S0378"
 ---
 
-Adversaries may attempt to access detailed information about the password policy used within an enterprise network or cloud environment. Password policies are a way to enforce complex passwords that are difficult to guess or crack through [Brute Force](https://attack.mitre.org/techniques/T1110). This information may help the adversary to create a list of common passwords and launch dictionary and/or brute force attacks which adheres to the policy (e.g. if the minimum password length should be 8, then not trying passwords such as 'pass123'; not checking for more than 3-4 passwords per account if the lockout is set to 6 as to not lock out accounts).
+Adversaries may attempt to access detailed information about the password policy used within an enterprise network or cloud environment. Password policies are a way to enforce complex passwords that are difficult to guess or crack through [[kb/mitre/techniques/T1110-brute-force|Brute Force]]. This information may help the adversary to create a list of common passwords and launch dictionary and/or brute force attacks which adheres to the policy (e.g. if the minimum password length should be 8, then not trying passwords such as 'pass123'; not checking for more than 3-4 passwords per account if the lockout is set to 6 as to not lock out accounts).
 
-Password policies can be set and discovered on Windows, Linux, and macOS systems via various command shell utilities such as <code>net accounts (/domain)</code>, <code>Get-ADDefaultDomainPasswordPolicy</code>, <code>chage -l <username></code>, <code>cat /etc/pam.d/common-password</code>, and <code>pwpolicy getaccountpolicies</code> (Citation: Superuser Linux Password Policies) (Citation: Jamf User Password Policies). Adversaries may also leverage a [Network Device CLI](https://attack.mitre.org/techniques/T1059/008) on network devices to discover password policy information (e.g. <code>show aaa</code>, <code>show aaa common-criteria policy all</code>).(Citation: US-CERT-TA18-106A)
+Password policies can be set and discovered on Windows, Linux, and macOS systems via various command shell utilities such as `net accounts (/domain)`, `Get-ADDefaultDomainPasswordPolicy`, `chage -l <username>`, `cat /etc/pam.d/common-password`, and `pwpolicy getaccountpolicies` ([Superuser Linux Password Policies](https://superuser.com/questions/150675/how-to-display-password-policy-information-for-a-user-ubuntu)) ([Jamf User Password Policies](https://www.jamf.com/jamf-nation/discussions/18574/user-password-policies-on-non-ad-machines)). Adversaries may also leverage a [[kb/mitre/techniques/T1059.008-network-device-cli|Network Device CLI]] on network devices to discover password policy information (e.g. `show aaa`, `show aaa common-criteria policy all`).([US-CERT-TA18-106A](https://www.us-cert.gov/ncas/alerts/TA18-106A))
 
-Password policies can be discovered in cloud environments using available APIs such as <code>GetAccountPasswordPolicy</code> in AWS (Citation: AWS GetPasswordPolicy).
+Password policies can be discovered in cloud environments using available APIs such as `GetAccountPasswordPolicy` in AWS ([AWS GetPasswordPolicy](https://docs.aws.amazon.com/IAM/latest/APIReference/API_GetAccountPasswordPolicy.html)).
 
 **Tactics:** [[kb/mitre/tactics/TA0007-discovery|TA0007 Discovery]]  
 **Technique:** [[kb/mitre/techniques/T1201-password-policy-discovery|T1201 Password Policy Discovery]]
@@ -69,15 +86,17 @@ Password policies can be discovered in cloud environments using available APIs s
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0161 Password Policy Discovery – cross-platform behavior-chain analytics](https://attack.mitre.org/detectionstrategies/DET0161)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0013-user-account-metadata|DC0013 User Account Metadata]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
+- [[kb/mitre/data-components/DC0071-active-directory-object-access|DC0071 Active Directory Object Access]]
 
 ## References
 
-- [mitre-attack T1201](https://attack.mitre.org/techniques/T1201)
 - [AWS GetPasswordPolicy](https://docs.aws.amazon.com/IAM/latest/APIReference/API_GetAccountPasswordPolicy.html)
 - [Jamf User Password Policies](https://www.jamf.com/jamf-nation/discussions/18574/user-password-policies-on-non-ad-machines)
 - [Superuser Linux Password Policies](https://superuser.com/questions/150675/how-to-display-password-policy-information-for-a-user-ubuntu)

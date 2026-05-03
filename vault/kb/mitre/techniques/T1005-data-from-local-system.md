@@ -15,6 +15,16 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1005"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1005"
+    url: "https://attack.mitre.org/techniques/T1005"
+  - source_name: "show_run_config_cmd_cisco"
+    url: "https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/show_protocols_through_showmon.html#wp2760878733"
+  - source_name: "Mandiant APT41 Global Intrusion"
+    url: "https://www.mandiant.com/resources/apt41-initiates-global-intrusion-campaign-using-multiple-exploits"
+  - source_name: "US-CERT-TA18-106A"
+    url: "https://www.us-cert.gov/ncas/alerts/TA18-106A"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -35,8 +45,13 @@ platforms:
   - "macOS"
   - "Network Devices"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0039"
+  - "DC0055"
+  - "DC0064"
 tools:
   - "S1063"
   - "S0404"
@@ -54,7 +69,7 @@ tools:
 
 Adversaries may search local system sources, such as file systems, configuration files, local databases, virtual machine files, or process memory, to find files of interest and sensitive data prior to Exfiltration.
 
-Adversaries may do this using a [Command and Scripting Interpreter](https://attack.mitre.org/techniques/T1059), such as [cmd](https://attack.mitre.org/software/S0106) as well as a [Network Device CLI](https://attack.mitre.org/techniques/T1059/008), which have functionality to interact with the file system to gather information.(Citation: show_run_config_cmd_cisco) Adversaries may also use [Automated Collection](https://attack.mitre.org/techniques/T1119) on the local system.
+Adversaries may do this using a [[kb/mitre/techniques/T1059-command-and-scripting-interpreter|Command and Scripting Interpreter]], such as [[kb/mitre/tools/cmd_s0106|cmd]] as well as a [[kb/mitre/techniques/T1059.008-network-device-cli|Network Device CLI]], which have functionality to interact with the file system to gather information.([show_run_config_cmd_cisco](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/show_protocols_through_showmon.html#wp2760878733)) Adversaries may also use [[kb/mitre/techniques/T1119-automated-collection|Automated Collection]] on the local system.
 
 
 **Tactics:** [[kb/mitre/tactics/TA0009-collection|TA0009 Collection]]  
@@ -79,15 +94,15 @@ Adversaries may do this using a [Command and Scripting Interpreter](https://atta
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0380 Detection of Local Data Collection Prior to Exfiltration](https://attack.mitre.org/detectionstrategies/DET0380)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0039-file-creation|DC0039 File Creation]]
+- [[kb/mitre/data-components/DC0055-file-access|DC0055 File Access]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
 
 ## References
 
-- [mitre-attack T1005](https://attack.mitre.org/techniques/T1005)
 - [show_run_config_cmd_cisco](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/fundamentals/command/cf_command_ref/show_protocols_through_showmon.html#wp2760878733)
-- [Mandiant APT41 Global Intrusion ](https://www.mandiant.com/resources/apt41-initiates-global-intrusion-campaign-using-multiple-exploits)
-- [US-CERT-TA18-106A](https://www.us-cert.gov/ncas/alerts/TA18-106A)

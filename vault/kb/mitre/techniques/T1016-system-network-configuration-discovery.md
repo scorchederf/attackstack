@@ -13,6 +13,16 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1016"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1016"
+    url: "https://attack.mitre.org/techniques/T1016"
+  - source_name: "Mandiant APT41 Global Intrusion"
+    url: "https://www.mandiant.com/resources/apt41-initiates-global-intrusion-campaign-using-multiple-exploits"
+  - source_name: "Trellix Rnasomhouse 2024"
+    url: "https://www.trellix.com/en-au/blogs/research/ransomhouse-am-see/"
+  - source_name: "US-CERT-TA18-106A"
+    url: "https://www.us-cert.gov/ncas/alerts/TA18-106A"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -33,8 +43,11 @@ platforms:
   - "macOS"
   - "Network Devices"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0064"
 tools:
   - "S0552"
   - "S0099"
@@ -57,11 +70,11 @@ tools:
   - "S0633"
 ---
 
-Adversaries may look for details about the network configuration and settings, such as IP and/or MAC addresses, of systems they access or through information discovery of remote systems. Several operating system administration utilities exist that can be used to gather this information. Examples include [Arp](https://attack.mitre.org/software/S0099), [ipconfig](https://attack.mitre.org/software/S0100)/[ifconfig](https://attack.mitre.org/software/S0101), [nbtstat](https://attack.mitre.org/software/S0102), and [route](https://attack.mitre.org/software/S0103).
+Adversaries may look for details about the network configuration and settings, such as IP and/or MAC addresses, of systems they access or through information discovery of remote systems. Several operating system administration utilities exist that can be used to gather this information. Examples include [[kb/mitre/tools/arp_s0099|Arp]], [[kb/mitre/tools/ipconfig_s0100|ipconfig]]/[[kb/mitre/tools/ifconfig_s0101|ifconfig]], [[kb/mitre/tools/nbtstat_s0102|nbtstat]], and [[kb/mitre/tools/route_s0103|route]].
 
-Adversaries may also leverage a [Network Device CLI](https://attack.mitre.org/techniques/T1059/008) on network devices to gather information about configurations and settings, such as IP addresses of configured interfaces and static/dynamic routes (e.g. <code>show ip route</code>, <code>show ip interface</code>).(Citation: US-CERT-TA18-106A)(Citation: Mandiant APT41 Global Intrusion ) On ESXi, adversaries may leverage esxcli to gather network configuration information. For example, the command `esxcli network nic list` will retrieve the MAC address, while `esxcli network ip interface ipv4 get` will retrieve the local IPv4 address.(Citation: Trellix Rnasomhouse 2024)
+Adversaries may also leverage a [[kb/mitre/techniques/T1059.008-network-device-cli|Network Device CLI]] on network devices to gather information about configurations and settings, such as IP addresses of configured interfaces and static/dynamic routes (e.g. `show ip route`, `show ip interface`).([US-CERT-TA18-106A](https://www.us-cert.gov/ncas/alerts/TA18-106A))([Mandiant APT41 Global Intrusion](https://www.mandiant.com/resources/apt41-initiates-global-intrusion-campaign-using-multiple-exploits)) On ESXi, adversaries may leverage esxcli to gather network configuration information. For example, the command `esxcli network nic list` will retrieve the MAC address, while `esxcli network ip interface ipv4 get` will retrieve the local IPv4 address.([Trellix Rnasomhouse 2024](https://www.trellix.com/en-au/blogs/research/ransomhouse-am-see/))
 
-Adversaries may use the information from [System Network Configuration Discovery](https://attack.mitre.org/techniques/T1016) during automated discovery to shape follow-on behaviors, including determining certain access within the target network and what actions to do next. 
+Adversaries may use the information from [[kb/mitre/techniques/T1016-system-network-configuration-discovery|System Network Configuration Discovery]] during automated discovery to shape follow-on behaviors, including determining certain access within the target network and what actions to do next. 
 
 **Tactics:** [[kb/mitre/tactics/TA0007-discovery|TA0007 Discovery]]  
 **Technique:** [[kb/mitre/techniques/T1016-system-network-configuration-discovery|T1016 System Network Configuration Discovery]]
@@ -92,15 +105,15 @@ Adversaries may use the information from [System Network Configuration Discovery
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0195 Behavioral Detection of System Network Configuration Discovery](https://attack.mitre.org/detectionstrategies/DET0195)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
 
 ## References
 
-- [mitre-attack T1016](https://attack.mitre.org/techniques/T1016)
-- [Mandiant APT41 Global Intrusion ](https://www.mandiant.com/resources/apt41-initiates-global-intrusion-campaign-using-multiple-exploits)
+- [Mandiant APT41 Global Intrusion](https://www.mandiant.com/resources/apt41-initiates-global-intrusion-campaign-using-multiple-exploits)
 - [Trellix Rnasomhouse 2024](https://www.trellix.com/en-au/blogs/research/ransomhouse-am-see/)
 - [US-CERT-TA18-106A](https://www.us-cert.gov/ncas/alerts/TA18-106A)

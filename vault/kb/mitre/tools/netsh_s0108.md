@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0108"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0108"
+    url: "https://attack.mitre.org/software/S0108"
+  - source_name: "TechNet Netsh"
+    url: "https://technet.microsoft.com/library/bb490939.aspx"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,7 +35,7 @@ techniques:
   - "T1686"
 ---
 
-[netsh](https://attack.mitre.org/software/S0108) is a scripting utility used to interact with networking components on local or remote systems. (Citation: TechNet Netsh)
+[[kb/mitre/tools/netsh_s0108|netsh]] is a scripting utility used to interact with networking components on local or remote systems. ([TechNet Netsh](https://technet.microsoft.com/library/bb490939.aspx))
 
 - [[ws/mitre/tools/netsh_s0108-note|Note does not exist, click to create]]
 
@@ -42,5 +48,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0108](https://attack.mitre.org/software/S0108)
 - [TechNet Netsh](https://technet.microsoft.com/library/bb490939.aspx)

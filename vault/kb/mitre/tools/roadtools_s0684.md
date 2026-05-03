@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0684"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0684"
+    url: "https://attack.mitre.org/software/S0684"
+  - source_name: "ROADtools Github"
+    url: "https://github.com/dirkjanm/ROADtools"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -30,7 +36,7 @@ techniques:
   - "T1526"
 ---
 
-[ROADTools](https://attack.mitre.org/software/S0684) is a framework for enumerating Azure Active Directory environments. The tool is written in Python and publicly available on GitHub.(Citation: ROADtools Github)
+[[kb/mitre/tools/roadtools_s0684|ROADTools]] is a framework for enumerating Azure Active Directory environments. The tool is written in Python and publicly available on GitHub.([ROADtools Github](https://github.com/dirkjanm/ROADtools))
 
 - [[ws/mitre/tools/roadtools_s0684-note|Note does not exist, click to create]]
 
@@ -45,5 +51,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0684](https://attack.mitre.org/software/S0684)
 - [ROADtools Github](https://github.com/dirkjanm/ROADtools)

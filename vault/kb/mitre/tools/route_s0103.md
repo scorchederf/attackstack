@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0103"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0103"
+    url: "https://attack.mitre.org/software/S0103"
+  - source_name: "TechNet Route"
+    url: "https://technet.microsoft.com/en-us/library/bb490991.aspx"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ techniques:
   - "T1016"
 ---
 
-[route](https://attack.mitre.org/software/S0103) can be used to find or change information within the local system IP routing table. (Citation: TechNet Route)
+[[kb/mitre/tools/route_s0103|route]] can be used to find or change information within the local system IP routing table. ([TechNet Route](https://technet.microsoft.com/en-us/library/bb490991.aspx))
 
 - [[ws/mitre/tools/route_s0103-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0103](https://attack.mitre.org/software/S0103)
 - [TechNet Route](https://technet.microsoft.com/en-us/library/bb490991.aspx)

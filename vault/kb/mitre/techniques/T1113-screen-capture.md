@@ -12,6 +12,14 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1113"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1113"
+    url: "https://attack.mitre.org/techniques/T1113"
+  - source_name: "CopyFromScreen .NET"
+    url: "https://docs.microsoft.com/en-us/dotnet/api/system.drawing.graphics.copyfromscreen?view=netframework-4.8"
+  - source_name: "Antiquated Mac Malware"
+    url: "https://blog.malwarebytes.com/threat-analysis/2017/01/new-mac-backdoor-using-antiquated-code/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -28,8 +36,11 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0016"
+  - "DC0032"
 tools:
   - "S1087"
   - "S1063"
@@ -45,7 +56,7 @@ tools:
   - "S0633"
 ---
 
-Adversaries may attempt to take screen captures of the desktop to gather information over the course of an operation. Screen capturing functionality may be included as a feature of a remote access tool used in post-compromise operations. Taking a screenshot is also typically possible through native utilities or API calls, such as <code>CopyFromScreen</code>, <code>xwd</code>, or <code>screencapture</code>.(Citation: CopyFromScreen .NET)(Citation: Antiquated Mac Malware)
+Adversaries may attempt to take screen captures of the desktop to gather information over the course of an operation. Screen capturing functionality may be included as a feature of a remote access tool used in post-compromise operations. Taking a screenshot is also typically possible through native utilities or API calls, such as `CopyFromScreen`, `xwd`, or `screencapture`.([CopyFromScreen .NET](https://docs.microsoft.com/en-us/dotnet/api/system.drawing.graphics.copyfromscreen?view=netframework-4.8))([Antiquated Mac Malware](https://blog.malwarebytes.com/threat-analysis/2017/01/new-mac-backdoor-using-antiquated-code/))
 
 
 **Tactics:** [[kb/mitre/tactics/TA0009-collection|TA0009 Collection]]  
@@ -70,14 +81,14 @@ Adversaries may attempt to take screen captures of the desktop to gather informa
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0346 Detect Screen Capture via Commands and API Calls](https://attack.mitre.org/detectionstrategies/DET0346)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0016-module-load|DC0016 Module Load]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
 
 ## References
 
-- [mitre-attack T1113](https://attack.mitre.org/techniques/T1113)
 - [CopyFromScreen .NET](https://docs.microsoft.com/en-us/dotnet/api/system.drawing.graphics.copyfromscreen?view=netframework-4.8)
 - [Antiquated Mac Malware](https://blog.malwarebytes.com/threat-analysis/2017/01/new-mac-backdoor-using-antiquated-code/)

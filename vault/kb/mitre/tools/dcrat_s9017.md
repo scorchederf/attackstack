@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S9017"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S9017"
+    url: "https://attack.mitre.org/software/S9017"
+  - source_name: "Zscaler BlindEagle DEC 2025"
+    url: "https://www.zscaler.com/blogs/security-research/blindeagle-targets-colombian-government-agency-caminho-and-dcrat"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -28,7 +34,7 @@ techniques:
   - "T1685"
 ---
 
-[DCRAT](https://attack.mitre.org/software/S9017) is a variant of the open-source [AsyncRAT](https://attack.mitre.org/software/S1087) developed in C# with additional capabilities such as patching Microsoft’s Antimalware Scan Interface (AMSI).(Citation: Zscaler BlindEagle DEC 2025)
+[[kb/mitre/tools/dcrat_s9017|DCRAT]] is a variant of the open-source [[kb/mitre/tools/asyncrat_s1087|AsyncRAT]] developed in C# with additional capabilities such as patching Microsoft’s Antimalware Scan Interface (AMSI).([Zscaler BlindEagle DEC 2025](https://www.zscaler.com/blogs/security-research/blindeagle-targets-colombian-government-agency-caminho-and-dcrat))
 
 - [[ws/mitre/tools/dcrat_s9017-note|Note does not exist, click to create]]
 
@@ -41,5 +47,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S9017](https://attack.mitre.org/software/S9017)
 - [Zscaler BlindEagle DEC 2025](https://www.zscaler.com/blogs/security-research/blindeagle-targets-colombian-government-agency-caminho-and-dcrat)

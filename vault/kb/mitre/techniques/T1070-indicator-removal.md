@@ -15,6 +15,10 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1070"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1070"
+    url: "https://attack.mitre.org/techniques/T1070"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -39,12 +43,26 @@ platforms:
   - "Network Devices"
   - "Office Suite"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0012"
+  - "DC0038"
+  - "DC0040"
+  - "DC0059"
+  - "DC0061"
+  - "DC0063"
 tools:
+  - "S0106"
   - "S0527"
   - "S0695"
+  - "S0363"
+  - "S0434"
+  - "S0500"
+  - "S0039"
+  - "S1050"
   - "S0332"
+  - "S0195"
   - "S0692"
 ---
 
@@ -61,19 +79,31 @@ These actions may not prevent detection entirely but can delay recognition of ma
 
 ## Tools
 
+- [[kb/mitre/tools/cmd_s0106|cmd (S0106)]]
 - [[kb/mitre/tools/cspy_downloader_s0527|CSPY Downloader (S0527)]]
 - [[kb/mitre/tools/donut_s0695|Donut (S0695)]]
+- [[kb/mitre/tools/empire_s0363|Empire (S0363)]]
+- [[kb/mitre/tools/imminent_monitor_s0434|Imminent Monitor (S0434)]]
+- [[kb/mitre/tools/mcmd_s0500|MCMD (S0500)]]
+- [[kb/mitre/tools/net_s0039|Net (S0039)]]
+- [[kb/mitre/tools/pcshare_s1050|PcShare (S1050)]]
 - [[kb/mitre/tools/remcos_s0332|Remcos (S0332)]]
+- [[kb/mitre/tools/sdelete_s0195|SDelete (S0195)]]
 - [[kb/mitre/tools/silenttrinity_s0692|SILENTTRINITY (S0692)]]
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0184 Behavioral Detection of Indicator Removal Across Platforms](https://attack.mitre.org/detectionstrategies/DET0184)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0012-scheduled-job-modification|DC0012 Scheduled Job Modification]]
+- [[kb/mitre/data-components/DC0038-application-log-content|DC0038 Application Log Content]]
+- [[kb/mitre/data-components/DC0040-file-deletion|DC0040 File Deletion]]
+- [[kb/mitre/data-components/DC0059-file-metadata|DC0059 File Metadata]]
+- [[kb/mitre/data-components/DC0061-file-modification|DC0061 File Modification]]
+- [[kb/mitre/data-components/DC0063-windows-registry-key-modification|DC0063 Windows Registry Key Modification]]
 
 ## References
 
-- [mitre-attack T1070](https://attack.mitre.org/techniques/T1070)
+None.

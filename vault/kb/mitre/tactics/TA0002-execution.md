@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0002"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0002"
+    url: "https://attack.mitre.org/tactics/TA0002"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/execution"
 shortname: "execution"
-technique_count: "64"
+technique_count: 64
 techniques:
   - "T1047"
   - "T1053"
@@ -161,4 +165,4 @@ Execution consists of techniques that result in adversary-controlled code runnin
 
 ## References
 
-- [mitre-attack TA0002](https://attack.mitre.org/tactics/TA0002)
+None.

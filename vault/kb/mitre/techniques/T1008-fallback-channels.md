@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1008"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1008"
+    url: "https://attack.mitre.org/techniques/T1008"
+  - source_name: "University of Birmingham C2"
+    url: "https://arxiv.org/ftp/arxiv/papers/1408/1408.1136.pdf"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -30,8 +36,11 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0078"
+  - "DC0082"
 tools:
   - "S0699"
 ---
@@ -49,13 +58,13 @@ Adversaries may use fallback or alternate communication channels if the primary 
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0499 Behavioral Detection of Fallback or Alternate C2 Channels](https://attack.mitre.org/detectionstrategies/DET0499)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0078-network-traffic-flow|DC0078 Network Traffic Flow]]
+- [[kb/mitre/data-components/DC0082-network-connection-creation|DC0082 Network Connection Creation]]
 
 ## References
 
-- [mitre-attack T1008](https://attack.mitre.org/techniques/T1008)
 - [University of Birmingham C2](https://arxiv.org/ftp/arxiv/papers/1408/1408.1136.pdf)

@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S1155"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S1155"
+    url: "https://attack.mitre.org/software/S1155"
+  - source_name: "Github Covenant"
+    url: "https://github.com/cobbr/Covenant"
+  - source_name: "Microsoft HAFNIUM March 2020"
+    url: "https://www.microsoft.com/security/blog/2021/03/02/hafnium-targeting-exchange-servers/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -39,7 +47,7 @@ techniques:
   - "T1573.002"
 ---
 
-[Covenant](https://attack.mitre.org/software/S1155) is a multi-platform command and control framework written in .NET. While designed for penetration testing and security research, the tool has also been used by threat actors such as [HAFNIUM](https://attack.mitre.org/groups/G0125) during operations. [Covenant](https://attack.mitre.org/software/S1155) functions through a central listener managing multiple deployed "Grunts" that communicate back to the controller.(Citation: Github Covenant)(Citation: Microsoft HAFNIUM March 2020)
+[[kb/mitre/tools/covenant_s1155|Covenant]] is a multi-platform command and control framework written in .NET. While designed for penetration testing and security research, the tool has also been used by threat actors such as [HAFNIUM](https://attack.mitre.org/groups/G0125) during operations. [[kb/mitre/tools/covenant_s1155|Covenant]] functions through a central listener managing multiple deployed "Grunts" that communicate back to the controller.([Github Covenant](https://github.com/cobbr/Covenant))([Microsoft HAFNIUM March 2020](https://www.microsoft.com/security/blog/2021/03/02/hafnium-targeting-exchange-servers/))
 
 - [[ws/mitre/tools/covenant_s1155-note|Note does not exist, click to create]]
 
@@ -58,6 +66,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S1155](https://attack.mitre.org/software/S1155)
 - [Github Covenant](https://github.com/cobbr/Covenant)
 - [Microsoft HAFNIUM March 2020](https://www.microsoft.com/security/blog/2021/03/02/hafnium-targeting-exchange-servers/)

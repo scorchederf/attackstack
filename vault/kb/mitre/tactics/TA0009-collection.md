@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0009"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0009"
+    url: "https://attack.mitre.org/tactics/TA0009"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/collection"
 shortname: "collection"
-technique_count: "41"
+technique_count: 41
 techniques:
   - "T1005"
   - "T1025"
@@ -115,4 +119,4 @@ Collection consists of techniques adversaries may use to gather information and 
 
 ## References
 
-- [mitre-attack TA0009](https://attack.mitre.org/tactics/TA0009)
+None.

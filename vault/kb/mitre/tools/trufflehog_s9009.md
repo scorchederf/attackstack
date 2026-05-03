@@ -12,6 +12,16 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S9009"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S9009"
+    url: "https://attack.mitre.org/software/S9009"
+  - source_name: "Black Hills Information Security TruffleHog January 2024"
+    url: "https://www.blackhillsinfosec.com/rooting-for-secrets-with-trufflehog/"
+  - source_name: "Netskope Shai-Hulud November 2025"
+    url: "https://www.netskope.com/blog/shai-hulud-2-0-aggressive-automated-one-of-fastest-spreading-npm-supply-chain-attacks-ever-observed"
+  - source_name: "Github TruffleSecurity Trufflehog April 2025"
+    url: "https://github.com/trufflesecurity/trufflehog"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -47,7 +57,7 @@ techniques:
   - "T1619"
 ---
 
-[TruffleHog](https://attack.mitre.org/software/S9009) is an open-source secrets-discovery tool that is used to search for credentials, API keys, and encryption keys across a variety of data sources and environments.(Citation: Black Hills Information Security TruffleHog January 2024)(Citation: Github TruffleSecurity Trufflehog April 2025) [TruffleHog](https://attack.mitre.org/software/S9009) has the ability to discover credentials and secrets stored in code repositories, git history, CI/CD pipelines, among other common storage locations to include filesystems and cloud storage buckets.(Citation: Black Hills Information Security TruffleHog January 2024)(Citation: Netskope Shai-Hulud November 2025)(Citation: Github TruffleSecurity Trufflehog April 2025) [TruffleHog](https://attack.mitre.org/software/S9009) was first released by its author in 2016.(Citation: Github TruffleSecurity Trufflehog April 2025)
+[[kb/mitre/tools/trufflehog_s9009|TruffleHog]] is an open-source secrets-discovery tool that is used to search for credentials, API keys, and encryption keys across a variety of data sources and environments.([Black Hills Information Security TruffleHog January 2024](https://www.blackhillsinfosec.com/rooting-for-secrets-with-trufflehog/))([Github TruffleSecurity Trufflehog April 2025](https://github.com/trufflesecurity/trufflehog)) [[kb/mitre/tools/trufflehog_s9009|TruffleHog]] has the ability to discover credentials and secrets stored in code repositories, git history, CI/CD pipelines, among other common storage locations to include filesystems and cloud storage buckets.([Black Hills Information Security TruffleHog January 2024](https://www.blackhillsinfosec.com/rooting-for-secrets-with-trufflehog/))([Netskope Shai-Hulud November 2025](https://www.netskope.com/blog/shai-hulud-2-0-aggressive-automated-one-of-fastest-spreading-npm-supply-chain-attacks-ever-observed))([Github TruffleSecurity Trufflehog April 2025](https://github.com/trufflesecurity/trufflehog)) [[kb/mitre/tools/trufflehog_s9009|TruffleHog]] was first released by its author in 2016.([Github TruffleSecurity Trufflehog April 2025](https://github.com/trufflesecurity/trufflehog))
 
 - [[ws/mitre/tools/trufflehog_s9009-note|Note does not exist, click to create]]
 
@@ -72,7 +82,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S9009](https://attack.mitre.org/software/S9009)
 - [Black Hills Information Security TruffleHog January 2024](https://www.blackhillsinfosec.com/rooting-for-secrets-with-trufflehog/)
 - [Netskope Shai-Hulud November 2025](https://www.netskope.com/blog/shai-hulud-2-0-aggressive-automated-one-of-fastest-spreading-npm-supply-chain-attacks-ever-observed)
 - [Github TruffleSecurity Trufflehog April 2025](https://github.com/trufflesecurity/trufflehog)

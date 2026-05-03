@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0116"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0116"
+    url: "https://attack.mitre.org/software/S0116"
+  - source_name: "Github UACMe"
+    url: "https://github.com/hfiref0x/UACME"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ techniques:
   - "T1548.002"
 ---
 
-[UACMe](https://attack.mitre.org/software/S0116) is an open source assessment tool that contains many methods for bypassing Windows User Account Control on multiple versions of the operating system. (Citation: Github UACMe)
+[[kb/mitre/tools/uacme_s0116|UACMe]] is an open source assessment tool that contains many methods for bypassing Windows User Account Control on multiple versions of the operating system. ([Github UACMe](https://github.com/hfiref0x/UACME))
 
 - [[ws/mitre/tools/uacme_s0116-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0116](https://attack.mitre.org/software/S0116)
 - [Github UACMe](https://github.com/hfiref0x/UACME)

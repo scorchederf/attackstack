@@ -14,6 +14,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0645"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0645"
+    url: "https://attack.mitre.org/software/S0645"
+  - source_name: "Wevtutil Microsoft Documentation"
+    url: "https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/wevtutil"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,7 +35,7 @@ techniques:
   - "T1685.005"
 ---
 
-[Wevtutil](https://attack.mitre.org/software/S0645) is a Windows command-line utility that enables administrators to retrieve information about event logs and publishers.(Citation: Wevtutil Microsoft Documentation)
+[[kb/mitre/tools/wevtutil_s0645|Wevtutil]] is a Windows command-line utility that enables administrators to retrieve information about event logs and publishers.([Wevtutil Microsoft Documentation](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/wevtutil))
 
 - [[ws/mitre/tools/wevtutil_s0645-note|Note does not exist, click to create]]
 
@@ -41,5 +47,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0645](https://attack.mitre.org/software/S0645)
 - [Wevtutil Microsoft Documentation](https://docs.microsoft.com/en-us/windows-server/administration/windows-commands/wevtutil)

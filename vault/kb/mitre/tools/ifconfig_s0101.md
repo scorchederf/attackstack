@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0101"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0101"
+    url: "https://attack.mitre.org/software/S0101"
+  - source_name: "Wikipedia Ifconfig"
+    url: "https://en.wikipedia.org/wiki/Ifconfig"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ techniques:
   - "T1016"
 ---
 
-[ifconfig](https://attack.mitre.org/software/S0101) is a Unix-based utility used to gather information about and interact with the TCP/IP settings on a system. (Citation: Wikipedia Ifconfig)
+[[kb/mitre/tools/ifconfig_s0101|ifconfig]] is a Unix-based utility used to gather information about and interact with the TCP/IP settings on a system. ([Wikipedia Ifconfig](https://en.wikipedia.org/wiki/Ifconfig))
 
 - [[ws/mitre/tools/ifconfig_s0101-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0101](https://attack.mitre.org/software/S0101)
 - [Wikipedia Ifconfig](https://en.wikipedia.org/wiki/Ifconfig)

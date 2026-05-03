@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0025"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0025"
+    url: "https://attack.mitre.org/datasources/DS0025"
+  - source_name: "Amazon AWS"
+    url: "https://aws.amazon.com"
+  - source_name: "Azure Products"
+    url: "https://azure.microsoft.com/en-us/products/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +29,7 @@ tags:
 data_components: []
 ---
 
-Infrastructure, platforms, or software that are hosted on-premise or by third-party providers, made available to users through network connections and/or APIs(Citation: Amazon AWS)(Citation: Azure Products)
+Infrastructure, platforms, or software that are hosted on-premise or by third-party providers, made available to users through network connections and/or APIs([Amazon AWS](https://aws.amazon.com))([Azure Products](https://azure.microsoft.com/en-us/products/))
 
 - [[ws/mitre/data-sources/DS0025-cloud-service-note|Note does not exist, click to create]]
 
@@ -31,6 +39,5 @@ Infrastructure, platforms, or software that are hosted on-premise or by third-pa
 
 ## References
 
-- [mitre-attack DS0025](https://attack.mitre.org/datasources/DS0025)
 - [Amazon AWS](https://aws.amazon.com)
 - [Azure Products](https://azure.microsoft.com/en-us/products/)

@@ -12,6 +12,10 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0037"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0037"
+    url: "https://attack.mitre.org/datasources/DS0037"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -30,4 +34,4 @@ A digital document, which highlights information such as the owner's identity, u
 
 ## References
 
-- [mitre-attack DS0037](https://attack.mitre.org/datasources/DS0037)
+None.

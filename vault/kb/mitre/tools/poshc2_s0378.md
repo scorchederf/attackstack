@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0378"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0378"
+    url: "https://attack.mitre.org/software/S0378"
+  - source_name: "GitHub PoshC2"
+    url: "https://github.com/nettitude/PoshC2_Python"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -60,7 +66,7 @@ techniques:
   - "T1569.002"
 ---
 
-[PoshC2](https://attack.mitre.org/software/S0378) is an open source remote administration and post-exploitation framework that is publicly available on GitHub. The server-side components of the tool are primarily written in Python, while the implants are written in [PowerShell](https://attack.mitre.org/techniques/T1059/001). Although [PoshC2](https://attack.mitre.org/software/S0378) is primarily focused on Windows implantation, it does contain a basic Python dropper for Linux/macOS.(Citation: GitHub PoshC2)
+[[kb/mitre/tools/poshc2_s0378|PoshC2]] is an open source remote administration and post-exploitation framework that is publicly available on GitHub. The server-side components of the tool are primarily written in Python, while the implants are written in [[kb/mitre/techniques/T1059.001-powershell|PowerShell]]. Although [[kb/mitre/tools/poshc2_s0378|PoshC2]] is primarily focused on Windows implantation, it does contain a basic Python dropper for Linux/macOS.([GitHub PoshC2](https://github.com/nettitude/PoshC2_Python))
 
 - [[ws/mitre/tools/poshc2_s0378-note|Note does not exist, click to create]]
 
@@ -101,5 +107,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0378](https://attack.mitre.org/software/S0378)
 - [GitHub PoshC2](https://github.com/nettitude/PoshC2_Python)

@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0006"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0006"
+    url: "https://attack.mitre.org/tactics/TA0006"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/credential-access"
 shortname: "credential-access"
-technique_count: "67"
+technique_count: 67
 techniques:
   - "T1003"
   - "T1003.001"
@@ -167,4 +171,4 @@ Credential Access consists of techniques for stealing credentials like account n
 
 ## References
 
-- [mitre-attack TA0006](https://attack.mitre.org/tactics/TA0006)
+None.

@@ -12,6 +12,14 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0030"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0030"
+    url: "https://attack.mitre.org/datasources/DS0030"
+  - source_name: "Google VM"
+    url: "https://cloud.google.com/compute/docs/instances"
+  - source_name: "Amazon VM"
+    url: "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-a-virtual-machine/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -20,7 +28,7 @@ tags:
 data_components: []
 ---
 
-A virtual server environment which runs workloads, hosted on-premise or by third-party cloud providers(Citation: Amazon VM)(Citation: Google VM)
+A virtual server environment which runs workloads, hosted on-premise or by third-party cloud providers([Amazon VM](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-a-virtual-machine/))([Google VM](https://cloud.google.com/compute/docs/instances))
 
 - [[ws/mitre/data-sources/DS0030-instance-note|Note does not exist, click to create]]
 
@@ -30,6 +38,5 @@ A virtual server environment which runs workloads, hosted on-premise or by third
 
 ## References
 
-- [mitre-attack DS0030](https://attack.mitre.org/datasources/DS0030)
 - [Google VM](https://cloud.google.com/compute/docs/instances)
 - [Amazon VM](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-a-virtual-machine/)

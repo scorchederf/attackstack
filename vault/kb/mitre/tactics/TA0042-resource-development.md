@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0042"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0042"
+    url: "https://attack.mitre.org/tactics/TA0042"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/resource-development"
 shortname: "resource-development"
-technique_count: "50"
+technique_count: 50
 techniques:
   - "T1583"
   - "T1583.001"
@@ -133,4 +137,4 @@ Resource Development consists of techniques that involve adversaries creating, p
 
 ## References
 
-- [mitre-attack TA0042](https://attack.mitre.org/tactics/TA0042)
+None.

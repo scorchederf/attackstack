@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0179"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0179"
+    url: "https://attack.mitre.org/software/S0179"
+  - source_name: "MimiPenguin GitHub May 2017"
+    url: "https://github.com/huntergregal/mimipenguin"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -26,7 +32,7 @@ techniques:
   - "T1003.007"
 ---
 
-[MimiPenguin](https://attack.mitre.org/software/S0179) is a credential dumper, similar to [Mimikatz](https://attack.mitre.org/software/S0002), designed specifically for Linux platforms. (Citation: MimiPenguin GitHub May 2017)
+[[kb/mitre/tools/mimipenguin_s0179|MimiPenguin]] is a credential dumper, similar to [[kb/mitre/tools/mimikatz_s0002|Mimikatz]], designed specifically for Linux platforms. ([MimiPenguin GitHub May 2017](https://github.com/huntergregal/mimipenguin))
 
 - [[ws/mitre/tools/mimipenguin_s0179-note|Note does not exist, click to create]]
 
@@ -36,5 +42,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0179](https://attack.mitre.org/software/S0179)
 - [MimiPenguin GitHub May 2017](https://github.com/huntergregal/mimipenguin)

@@ -15,6 +15,10 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1055"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1055"
+    url: "https://attack.mitre.org/techniques/T1055"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -33,15 +37,27 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0016"
+  - "DC0020"
+  - "DC0021"
+  - "DC0032"
+  - "DC0034"
+  - "DC0035"
+  - "DC0055"
 tools:
+  - "S1063"
   - "S0695"
   - "S0363"
   - "S0040"
   - "S0581"
+  - "S0250"
   - "S1050"
   - "S0378"
+  - "S0194"
+  - "S0192"
   - "S0332"
   - "S0692"
   - "S0633"
@@ -60,24 +76,34 @@ More sophisticated samples may perform multiple process injections to segment mo
 
 ## Tools
 
+- [[kb/mitre/tools/brute_ratel_c4_s1063|Brute Ratel C4 (S1063)]]
 - [[kb/mitre/tools/donut_s0695|Donut (S0695)]]
 - [[kb/mitre/tools/empire_s0363|Empire (S0363)]]
 - [[kb/mitre/tools/htran_s0040|HTRAN (S0040)]]
 - [[kb/mitre/tools/ironnetinjector_s0581|IronNetInjector (S0581)]]
+- [[kb/mitre/tools/koadic_s0250|Koadic (S0250)]]
 - [[kb/mitre/tools/pcshare_s1050|PcShare (S1050)]]
 - [[kb/mitre/tools/poshc2_s0378|PoshC2 (S0378)]]
+- [[kb/mitre/tools/powersploit_s0194|PowerSploit (S0194)]]
+- [[kb/mitre/tools/pupy_s0192|Pupy (S0192)]]
 - [[kb/mitre/tools/remcos_s0332|Remcos (S0332)]]
 - [[kb/mitre/tools/silenttrinity_s0692|SILENTTRINITY (S0692)]]
 - [[kb/mitre/tools/sliver_s0633|Sliver (S0633)]]
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0508 Behavioral Detection of Process Injection Across Platforms](https://attack.mitre.org/detectionstrategies/DET0508)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0016-module-load|DC0016 Module Load]]
+- [[kb/mitre/data-components/DC0020-process-modification|DC0020 Process Modification]]
+- [[kb/mitre/data-components/DC0021-os-api-execution|DC0021 OS API Execution]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0034-process-metadata|DC0034 Process Metadata]]
+- [[kb/mitre/data-components/DC0035-process-access|DC0035 Process Access]]
+- [[kb/mitre/data-components/DC0055-file-access|DC0055 File Access]]
 
 ## References
 
-- [mitre-attack T1055](https://attack.mitre.org/techniques/T1055)
+None.

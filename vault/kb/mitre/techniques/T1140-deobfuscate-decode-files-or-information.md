@@ -15,6 +15,18 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1140"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1140"
+    url: "https://attack.mitre.org/techniques/T1140"
+  - source_name: "Volexity PowerDuke November 2016"
+    url: "https://www.volexity.com/blog/2016/11/09/powerduke-post-election-spear-phishing-campaigns-targeting-think-tanks-and-ngos/"
+  - source_name: "Sentinel One Tainted Love 2023"
+    url: "https://www.sentinelone.com/labs/operation-tainted-love-chinese-apts-target-telcos-in-new-attacks/"
+  - source_name: "Malwarebytes Targeted Attack against Saudi Arabia"
+    url: "https://blog.malwarebytes.com/cybercrime/social-engineering-cybercrime/2017/03/new-targeted-attack-saudi-arabia-government/"
+  - source_name: "Carbon Black Obfuscation Sept 2016"
+    url: "https://www.carbonblack.com/2016/09/23/security-advisory-variants-well-known-adware-families-discovered-include-sophisticated-obfuscation-techniques-previously-associated-nation-state-attacks/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -33,8 +45,13 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0035"
+  - "DC0039"
+  - "DC0064"
 tools:
   - "S1063"
   - "S0160"
@@ -44,11 +61,11 @@ tools:
   - "S1050"
 ---
 
-Adversaries may use [Obfuscated Files or Information](https://attack.mitre.org/techniques/T1027) to hide artifacts of an intrusion from analysis. They may require separate mechanisms to decode or deobfuscate that information depending on how they intend to use it. Methods for doing that include built-in functionality of malware or by using utilities present on the system.
+Adversaries may use [[kb/mitre/techniques/T1027-obfuscated-files-or-information|Obfuscated Files or Information]] to hide artifacts of an intrusion from analysis. They may require separate mechanisms to decode or deobfuscate that information depending on how they intend to use it. Methods for doing that include built-in functionality of malware or by using utilities present on the system.
 
-One such example is the use of [certutil](https://attack.mitre.org/software/S0160) to decode a remote access tool portable executable file that has been hidden inside a certificate file.(Citation: Malwarebytes Targeted Attack against Saudi Arabia) Another example is using the Windows <code>copy /b</code> or <code>type</code> command to reassemble binary fragments into a malicious payload.(Citation: Carbon Black Obfuscation Sept 2016)(Citation: Sentinel One Tainted Love 2023)
+One such example is the use of [[kb/mitre/tools/certutil_s0160|certutil]] to decode a remote access tool portable executable file that has been hidden inside a certificate file.([Malwarebytes Targeted Attack against Saudi Arabia](https://blog.malwarebytes.com/cybercrime/social-engineering-cybercrime/2017/03/new-targeted-attack-saudi-arabia-government/)) Another example is using the Windows `copy /b` or `type` command to reassemble binary fragments into a malicious payload.([Carbon Black Obfuscation Sept 2016](https://www.carbonblack.com/2016/09/23/security-advisory-variants-well-known-adware-families-discovered-include-sophisticated-obfuscation-techniques-previously-associated-nation-state-attacks/))([Sentinel One Tainted Love 2023](https://www.sentinelone.com/labs/operation-tainted-love-chinese-apts-target-telcos-in-new-attacks/))
 
-Sometimes a user's action may be required to open it for deobfuscation or decryption as part of [User Execution](https://attack.mitre.org/techniques/T1204). The user may also be required to input a password to open a password protected compressed/encrypted file that was provided by the adversary.(Citation: Volexity PowerDuke November 2016)
+Sometimes a user's action may be required to open it for deobfuscation or decryption as part of [[kb/mitre/techniques/T1204-user-execution|User Execution]]. The user may also be required to input a password to open a password protected compressed/encrypted file that was provided by the adversary.([Volexity PowerDuke November 2016](https://www.volexity.com/blog/2016/11/09/powerduke-post-election-spear-phishing-campaigns-targeting-think-tanks-and-ngos/))
 
 **Tactics:** [[kb/mitre/tactics/TA0005-stealth|TA0005 Stealth]]  
 **Technique:** [[kb/mitre/techniques/T1140-deobfuscate-decode-files-or-information|T1140 Deobfuscate/Decode Files or Information]]
@@ -66,15 +83,17 @@ Sometimes a user's action may be required to open it for deobfuscation or decryp
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0275 Detect Adversary Deobfuscation or Decoding of Files and Payloads](https://attack.mitre.org/detectionstrategies/DET0275)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0035-process-access|DC0035 Process Access]]
+- [[kb/mitre/data-components/DC0039-file-creation|DC0039 File Creation]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
 
 ## References
 
-- [mitre-attack T1140](https://attack.mitre.org/techniques/T1140)
 - [Volexity PowerDuke November 2016](https://www.volexity.com/blog/2016/11/09/powerduke-post-election-spear-phishing-campaigns-targeting-think-tanks-and-ngos/)
 - [Sentinel One Tainted Love 2023](https://www.sentinelone.com/labs/operation-tainted-love-chinese-apts-target-telcos-in-new-attacks/)
 - [Malwarebytes Targeted Attack against Saudi Arabia](https://blog.malwarebytes.com/cybercrime/social-engineering-cybercrime/2017/03/new-targeted-attack-saudi-arabia-government/)

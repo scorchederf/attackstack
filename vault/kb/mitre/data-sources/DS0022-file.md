@@ -14,6 +14,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0022"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0022"
+    url: "https://attack.mitre.org/datasources/DS0022"
+  - source_name: "Microsoft File Mgmt"
+    url: "https://docs.microsoft.com/en-us/windows/win32/fileio/file-management"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ tags:
 data_components: []
 ---
 
-A computer resource object, managed by the I/O system, for storing data (such as images, text, videos, computer programs, or any wide variety of other media).(Citation: Microsoft File Mgmt)
+A computer resource object, managed by the I/O system, for storing data (such as images, text, videos, computer programs, or any wide variety of other media).([Microsoft File Mgmt](https://docs.microsoft.com/en-us/windows/win32/fileio/file-management))
 
 - [[ws/mitre/data-sources/DS0022-file-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ A computer resource object, managed by the I/O system, for storing data (such as
 
 ## References
 
-- [mitre-attack DS0022](https://attack.mitre.org/datasources/DS0022)
 - [Microsoft File Mgmt](https://docs.microsoft.com/en-us/windows/win32/fileio/file-management)

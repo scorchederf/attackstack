@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0018"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0018"
+    url: "https://attack.mitre.org/datasources/DS0018"
+  - source_name: "AWS Sec Groups VPC"
+    url: "https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +27,7 @@ tags:
 data_components: []
 ---
 
-A network security system, running locally on an endpoint or remotely as a service (ex: cloud environment), that monitors and controls incoming/outgoing network traffic based on predefined rules(Citation: AWS Sec Groups VPC)
+A network security system, running locally on an endpoint or remotely as a service (ex: cloud environment), that monitors and controls incoming/outgoing network traffic based on predefined rules([AWS Sec Groups VPC](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html))
 
 - [[ws/mitre/data-sources/DS0018-firewall-note|Note does not exist, click to create]]
 
@@ -31,5 +37,4 @@ A network security system, running locally on an endpoint or remotely as a servi
 
 ## References
 
-- [mitre-attack DS0018](https://attack.mitre.org/datasources/DS0018)
 - [AWS Sec Groups VPC](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_SecurityGroups.html)

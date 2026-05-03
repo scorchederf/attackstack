@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0231"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0231"
+    url: "https://attack.mitre.org/software/S0231"
+  - source_name: "GitHub Invoke-PSImage"
+    url: "https://github.com/peewpw/Invoke-PSImage"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -24,7 +30,7 @@ techniques:
   - "T1027.009"
 ---
 
-[Invoke-PSImage](https://attack.mitre.org/software/S0231) takes a PowerShell script and embeds the bytes of the script into the pixels of a PNG image. It generates a one liner for executing either from a file of from the web. Example of usage is embedding the PowerShell code from the Invoke-Mimikatz module and embed it into an image file. By calling the image file from a macro for example, the macro will download the picture and execute the PowerShell code, which in this case will dump the passwords. (Citation: GitHub Invoke-PSImage)
+[[kb/mitre/tools/invoke_psimage_s0231|Invoke-PSImage]] takes a PowerShell script and embeds the bytes of the script into the pixels of a PNG image. It generates a one liner for executing either from a file of from the web. Example of usage is embedding the PowerShell code from the Invoke-Mimikatz module and embed it into an image file. By calling the image file from a macro for example, the macro will download the picture and execute the PowerShell code, which in this case will dump the passwords. ([GitHub Invoke-PSImage](https://github.com/peewpw/Invoke-PSImage))
 
 - [[ws/mitre/tools/invoke_psimage_s0231-note|Note does not exist, click to create]]
 
@@ -35,5 +41,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0231](https://attack.mitre.org/software/S0231)
 - [GitHub Invoke-PSImage](https://github.com/peewpw/Invoke-PSImage)

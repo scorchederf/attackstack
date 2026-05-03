@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0683"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0683"
+    url: "https://attack.mitre.org/software/S0683"
+  - source_name: "Peirates GitHub"
+    url: "https://github.com/inguardians/peirates"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -36,7 +42,7 @@ techniques:
   - "T1619"
 ---
 
-[Peirates](https://attack.mitre.org/software/S0683) is a post-exploitation Kubernetes exploitation framework with a focus on gathering service account tokens for lateral movement and privilege escalation. The tool is written in GoLang and publicly available on GitHub.(Citation: Peirates GitHub)
+[[kb/mitre/tools/peirates_s0683|Peirates]] is a post-exploitation Kubernetes exploitation framework with a focus on gathering service account tokens for lateral movement and privilege escalation. The tool is written in GoLang and publicly available on GitHub.([Peirates GitHub](https://github.com/inguardians/peirates))
 
 - [[ws/mitre/tools/peirates_s0683-note|Note does not exist, click to create]]
 
@@ -57,5 +63,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0683](https://attack.mitre.org/software/S0683)
 - [Peirates GitHub](https://github.com/inguardians/peirates)

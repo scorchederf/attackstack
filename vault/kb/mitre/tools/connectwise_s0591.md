@@ -12,6 +12,15 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0591"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0591"
+    url: "https://attack.mitre.org/software/S0591"
+  - source_name: "ScreenConnect"
+  - source_name: "Anomali Static Kitten February 2021"
+    url: "https://www.anomali.com/blog/probable-iranian-cyber-actors-static-kitten-conducting-cyberespionage-campaign-targeting-uae-and-kuwait-government-agencies"
+  - source_name: "Trend Micro Muddy Water March 2021"
+    url: "https://www.trendmicro.com/en_us/research/21/c/earth-vetala---muddywater-continues-to-target-organizations-in-t.html"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -28,7 +37,7 @@ techniques:
   - "T1125"
 ---
 
-[ConnectWise](https://attack.mitre.org/software/S0591) is a legitimate remote administration tool that has been used since at least 2016 by threat actors including [MuddyWater](https://attack.mitre.org/groups/G0069) and [GOLD SOUTHFIELD](https://attack.mitre.org/groups/G0115) to connect to and conduct lateral movement in target environments.(Citation: Anomali Static Kitten February 2021)(Citation: Trend Micro Muddy Water March 2021)
+[[kb/mitre/tools/connectwise_s0591|ConnectWise]] is a legitimate remote administration tool that has been used since at least 2016 by threat actors including [MuddyWater](https://attack.mitre.org/groups/G0069) and [GOLD SOUTHFIELD](https://attack.mitre.org/groups/G0115) to connect to and conduct lateral movement in target environments.([Anomali Static Kitten February 2021](https://www.anomali.com/blog/probable-iranian-cyber-actors-static-kitten-conducting-cyberespionage-campaign-targeting-uae-and-kuwait-government-agencies))([Trend Micro Muddy Water March 2021](https://www.trendmicro.com/en_us/research/21/c/earth-vetala---muddywater-continues-to-target-organizations-in-t.html))
 
 - [[ws/mitre/tools/connectwise_s0591-note|Note does not exist, click to create]]
 
@@ -40,7 +49,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S0591](https://attack.mitre.org/software/S0591)
-- ScreenConnect
 - [Anomali Static Kitten February 2021](https://www.anomali.com/blog/probable-iranian-cyber-actors-static-kitten-conducting-cyberespionage-campaign-targeting-uae-and-kuwait-government-agencies)
 - [Trend Micro Muddy Water March 2021](https://www.trendmicro.com/en_us/research/21/c/earth-vetala---muddywater-continues-to-target-organizations-in-t.html)

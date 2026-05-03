@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0359"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0359"
+    url: "https://attack.mitre.org/software/S0359"
+  - source_name: "Nltest Manual"
+    url: "https://ss64.com/nt/nltest.html"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -27,7 +33,7 @@ techniques:
   - "T1482"
 ---
 
-[Nltest](https://attack.mitre.org/software/S0359) is a Windows command-line utility used to list domain controllers and enumerate domain trusts.(Citation: Nltest Manual)
+[[kb/mitre/tools/nltest_s0359|Nltest]] is a Windows command-line utility used to list domain controllers and enumerate domain trusts.([Nltest Manual](https://ss64.com/nt/nltest.html))
 
 - [[ws/mitre/tools/nltest_s0359-note|Note does not exist, click to create]]
 
@@ -39,5 +45,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0359](https://attack.mitre.org/software/S0359)
 - [Nltest Manual](https://ss64.com/nt/nltest.html)

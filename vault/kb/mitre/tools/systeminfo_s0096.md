@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0096"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0096"
+    url: "https://attack.mitre.org/software/S0096"
+  - source_name: "TechNet Systeminfo"
+    url: "https://technet.microsoft.com/en-us/library/bb491007.aspx"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -23,7 +29,7 @@ techniques:
   - "T1082"
 ---
 
-[Systeminfo](https://attack.mitre.org/software/S0096) is a Windows utility that can be used to gather detailed information about a computer. (Citation: TechNet Systeminfo)
+[[kb/mitre/tools/systeminfo_s0096|Systeminfo]] is a Windows utility that can be used to gather detailed information about a computer. ([TechNet Systeminfo](https://technet.microsoft.com/en-us/library/bb491007.aspx))
 
 - [[ws/mitre/tools/systeminfo_s0096-note|Note does not exist, click to create]]
 
@@ -33,5 +39,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0096](https://attack.mitre.org/software/S0096)
 - [TechNet Systeminfo](https://technet.microsoft.com/en-us/library/bb491007.aspx)

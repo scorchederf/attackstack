@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1012"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1012"
+    url: "https://attack.mitre.org/techniques/T1012"
+  - source_name: "Wikipedia Windows Registry"
+    url: "https://en.wikipedia.org/wiki/Windows_Registry"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -24,8 +30,12 @@ tactics:
   - "TA0007"
 platforms:
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0063"
+  - "DC0064"
 tools:
   - "S1050"
   - "S0194"
@@ -36,7 +46,7 @@ tools:
 
 Adversaries may interact with the Windows Registry to gather information about the system, configuration, and installed software.
 
-The Registry contains a significant amount of information about the operating system, configuration, software, and security.(Citation: Wikipedia Windows Registry) Information can easily be queried using the [Reg](https://attack.mitre.org/software/S0075) utility, though other means to access the Registry exist. Some of the information may help adversaries to further their operation within a network. Adversaries may use the information from [Query Registry](https://attack.mitre.org/techniques/T1012) during automated discovery to shape follow-on behaviors, including whether or not the adversary fully infects the target and/or attempts specific actions.
+The Registry contains a significant amount of information about the operating system, configuration, software, and security.([Wikipedia Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry)) Information can easily be queried using the [[kb/mitre/tools/reg_s0075|Reg]] utility, though other means to access the Registry exist. Some of the information may help adversaries to further their operation within a network. Adversaries may use the information from [[kb/mitre/techniques/T1012-query-registry|Query Registry]] during automated discovery to shape follow-on behaviors, including whether or not the adversary fully infects the target and/or attempts specific actions.
 
 **Tactics:** [[kb/mitre/tactics/TA0007-discovery|TA0007 Discovery]]  
 **Technique:** [[kb/mitre/techniques/T1012-query-registry|T1012 Query Registry]]
@@ -53,13 +63,14 @@ The Registry contains a significant amount of information about the operating sy
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0209 Detection of Registry Query for Environmental Discovery](https://attack.mitre.org/detectionstrategies/DET0209)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0063-windows-registry-key-modification|DC0063 Windows Registry Key Modification]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
 
 ## References
 
-- [mitre-attack T1012](https://attack.mitre.org/techniques/T1012)
 - [Wikipedia Windows Registry](https://en.wikipedia.org/wiki/Windows_Registry)

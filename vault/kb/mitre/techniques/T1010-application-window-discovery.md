@@ -12,6 +12,14 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1010"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1010"
+    url: "https://attack.mitre.org/techniques/T1010"
+  - source_name: "ESET Grandoreiro April 2020"
+    url: "https://www.welivesecurity.com/2020/04/28/grandoreiro-how-engorged-can-exe-get/"
+  - source_name: "Prevailion DarkWatchman 2021"
+    url: "https://web.archive.org/web/20220629230035/https://www.prevailion.com/darkwatchman-new-fileless-techniques/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -28,17 +36,22 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0021"
+  - "DC0032"
+  - "DC0035"
+  - "DC0064"
 tools:
   - "S0262"
   - "S0332"
   - "S0692"
 ---
 
-Adversaries may attempt to get a listing of open application windows. Window listings could convey information about how the system is used.(Citation: Prevailion DarkWatchman 2021) For example, information about application windows could be used identify potential data to collect as well as identifying security tooling ([Security Software Discovery](https://attack.mitre.org/techniques/T1518/001)) to evade.(Citation: ESET Grandoreiro April 2020)
+Adversaries may attempt to get a listing of open application windows. Window listings could convey information about how the system is used.([Prevailion DarkWatchman 2021](https://web.archive.org/web/20220629230035/https://www.prevailion.com/darkwatchman-new-fileless-techniques/)) For example, information about application windows could be used identify potential data to collect as well as identifying security tooling ([[kb/mitre/techniques/T1518.001-security-software-discovery|Security Software Discovery]]) to evade.([ESET Grandoreiro April 2020](https://www.welivesecurity.com/2020/04/28/grandoreiro-how-engorged-can-exe-get/))
 
-Adversaries typically abuse system features for this type of enumeration. For example, they may gather information through native system features such as [Command and Scripting Interpreter](https://attack.mitre.org/techniques/T1059) commands and [Native API](https://attack.mitre.org/techniques/T1106) functions.
+Adversaries typically abuse system features for this type of enumeration. For example, they may gather information through native system features such as [[kb/mitre/techniques/T1059-command-and-scripting-interpreter|Command and Scripting Interpreter]] commands and [[kb/mitre/techniques/T1106-native-api|Native API]] functions.
 
 **Tactics:** [[kb/mitre/tactics/TA0007-discovery|TA0007 Discovery]]  
 **Technique:** [[kb/mitre/techniques/T1010-application-window-discovery|T1010 Application Window Discovery]]
@@ -53,14 +66,16 @@ Adversaries typically abuse system features for this type of enumeration. For ex
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0097 Detection of Application Window Enumeration via API or Scripting](https://attack.mitre.org/detectionstrategies/DET0097)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0021-os-api-execution|DC0021 OS API Execution]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0035-process-access|DC0035 Process Access]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
 
 ## References
 
-- [mitre-attack T1010](https://attack.mitre.org/techniques/T1010)
 - [ESET Grandoreiro April 2020](https://www.welivesecurity.com/2020/04/28/grandoreiro-how-engorged-can-exe-get/)
 - [Prevailion DarkWatchman 2021](https://web.archive.org/web/20220629230035/https://www.prevailion.com/darkwatchman-new-fileless-techniques/)

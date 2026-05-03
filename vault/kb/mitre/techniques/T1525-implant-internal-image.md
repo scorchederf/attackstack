@@ -15,6 +15,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1525"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1525"
+    url: "https://attack.mitre.org/techniques/T1525"
+  - source_name: "Rhino Labs Cloud Image Backdoor Technique Sept 2019"
+    url: "https://rhinosecuritylabs.com/aws/cloud-container-attack-tool/"
+  - source_name: "Rhino Labs Cloud Backdoor September 2019"
+    url: "https://github.com/RhinoSecurityLabs/ccat"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,14 +37,18 @@ tactics:
 platforms:
   - "IaaS"
   - "Containers"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0015"
+  - "DC0036"
+  - "DC0080"
 tools: []
 ---
 
-Adversaries may implant cloud or container images with malicious code to establish persistence after gaining access to an environment. Amazon Web Services (AWS) Amazon Machine Images (AMIs), Google Cloud Platform (GCP) Images, and Azure Images as well as popular container runtimes such as Docker can be implanted or backdoored. Unlike [Upload Malware](https://attack.mitre.org/techniques/T1608/001), this technique focuses on adversaries implanting an image in a registry within a victim’s environment. Depending on how the infrastructure is provisioned, this could provide persistent access if the infrastructure provisioning tool is instructed to always use the latest image.(Citation: Rhino Labs Cloud Image Backdoor Technique Sept 2019)
+Adversaries may implant cloud or container images with malicious code to establish persistence after gaining access to an environment. Amazon Web Services (AWS) Amazon Machine Images (AMIs), Google Cloud Platform (GCP) Images, and Azure Images as well as popular container runtimes such as Docker can be implanted or backdoored. Unlike [[kb/mitre/techniques/T1608.001-upload-malware|Upload Malware]], this technique focuses on adversaries implanting an image in a registry within a victim’s environment. Depending on how the infrastructure is provisioned, this could provide persistent access if the infrastructure provisioning tool is instructed to always use the latest image.([Rhino Labs Cloud Image Backdoor Technique Sept 2019](https://rhinosecuritylabs.com/aws/cloud-container-attack-tool/))
 
-A tool has been developed to facilitate planting backdoors in cloud container images.(Citation: Rhino Labs Cloud Backdoor September 2019) If an adversary has access to a compromised AWS instance, and permissions to list the available container images, they may implant a backdoor such as a [Web Shell](https://attack.mitre.org/techniques/T1505/003).(Citation: Rhino Labs Cloud Image Backdoor Technique Sept 2019)
+A tool has been developed to facilitate planting backdoors in cloud container images.([Rhino Labs Cloud Backdoor September 2019](https://github.com/RhinoSecurityLabs/ccat)) If an adversary has access to a compromised AWS instance, and permissions to list the available container images, they may implant a backdoor such as a [[kb/mitre/techniques/T1505.003-web-shell|Web Shell]].([Rhino Labs Cloud Image Backdoor Technique Sept 2019](https://rhinosecuritylabs.com/aws/cloud-container-attack-tool/))
 
 **Tactics:** [[kb/mitre/tactics/TA0003-persistence|TA0003 Persistence]]  
 **Technique:** [[kb/mitre/techniques/T1525-implant-internal-image|T1525 Implant Internal Image]]
@@ -49,14 +61,15 @@ None.
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0334 Detection Strategy for T1525 – Implant Internal Image](https://attack.mitre.org/detectionstrategies/DET0334)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0015-image-creation|DC0015 Image Creation]]
+- [[kb/mitre/data-components/DC0036-image-modification|DC0036 Image Modification]]
+- [[kb/mitre/data-components/DC0080-instance-start|DC0080 Instance Start]]
 
 ## References
 
-- [mitre-attack T1525](https://attack.mitre.org/techniques/T1525)
 - [Rhino Labs Cloud Image Backdoor Technique Sept 2019](https://rhinosecuritylabs.com/aws/cloud-container-attack-tool/)
 - [Rhino Labs Cloud Backdoor September 2019](https://github.com/RhinoSecurityLabs/ccat)

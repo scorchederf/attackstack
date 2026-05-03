@@ -13,6 +13,16 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1594"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1594"
+    url: "https://attack.mitre.org/techniques/T1594"
+  - source_name: "Perez Sitemap XML 2023"
+    url: "https://medium.com/@adimenia/how-attackers-can-misuse-sitemaps-to-enumerate-users-and-discover-sensitive-information-361a5065857a"
+  - source_name: "Comparitech Leak"
+    url: "https://www.comparitech.com/blog/vpn-privacy/350-million-customer-records-exposed-online/"
+  - source_name: "Register Robots TXT 2015"
+    url: "https://www.theregister.com/2015/05/19/robotstxt/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -25,16 +35,18 @@ tactics:
   - "TA0043"
 platforms:
   - "PRE"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0038"
 tools: []
 ---
 
-Adversaries may search websites owned by the victim for information that can be used during targeting. Victim-owned websites may contain a variety of details, including names of departments/divisions, physical locations, and data about key employees such as names, roles, and contact info (ex: [Email Addresses](https://attack.mitre.org/techniques/T1589/002)). These sites may also have details highlighting business operations and relationships.(Citation: Comparitech Leak)
+Adversaries may search websites owned by the victim for information that can be used during targeting. Victim-owned websites may contain a variety of details, including names of departments/divisions, physical locations, and data about key employees such as names, roles, and contact info (ex: [[kb/mitre/techniques/T1589.002-email-addresses|Email Addresses]]). These sites may also have details highlighting business operations and relationships.([Comparitech Leak](https://www.comparitech.com/blog/vpn-privacy/350-million-customer-records-exposed-online/))
 
-Adversaries may search victim-owned websites to gather actionable information. Information from these sources may reveal opportunities for other forms of reconnaissance (ex: [Phishing for Information](https://attack.mitre.org/techniques/T1598) or [Search Open Technical Databases](https://attack.mitre.org/techniques/T1596)), establishing operational resources (ex: [Establish Accounts](https://attack.mitre.org/techniques/T1585) or [Compromise Accounts](https://attack.mitre.org/techniques/T1586)), and/or initial access (ex: [Trusted Relationship](https://attack.mitre.org/techniques/T1199) or [Phishing](https://attack.mitre.org/techniques/T1566)).
+Adversaries may search victim-owned websites to gather actionable information. Information from these sources may reveal opportunities for other forms of reconnaissance (ex: [[kb/mitre/techniques/T1598-phishing-for-information|Phishing for Information]] or [[kb/mitre/techniques/T1596-search-open-technical-databases|Search Open Technical Databases]]), establishing operational resources (ex: [[kb/mitre/techniques/T1585-establish-accounts|Establish Accounts]] or [[kb/mitre/techniques/T1586-compromise-accounts|Compromise Accounts]]), and/or initial access (ex: [[kb/mitre/techniques/T1199-trusted-relationship|Trusted Relationship]] or [[kb/mitre/techniques/T1566-phishing|Phishing]]).
 
-In addition to manually browsing the website, adversaries may attempt to identify hidden directories or files that could contain additional sensitive information or vulnerable functionality. They may do this through automated activities such as [Wordlist Scanning](https://attack.mitre.org/techniques/T1595/003), as well as by leveraging files such as sitemap.xml and robots.txt.(Citation: Perez Sitemap XML 2023)(Citation: Register Robots TXT 2015) 
+In addition to manually browsing the website, adversaries may attempt to identify hidden directories or files that could contain additional sensitive information or vulnerable functionality. They may do this through automated activities such as [[kb/mitre/techniques/T1595.003-wordlist-scanning|Wordlist Scanning]], as well as by leveraging files such as sitemap.xml and robots.txt.([Perez Sitemap XML 2023](https://medium.com/@adimenia/how-attackers-can-misuse-sitemaps-to-enumerate-users-and-discover-sensitive-information-361a5065857a))([Register Robots TXT 2015](https://www.theregister.com/2015/05/19/robotstxt/)) 
 
 **Tactics:** [[kb/mitre/tactics/TA0043-reconnaissance|TA0043 Reconnaissance]]  
 **Technique:** [[kb/mitre/techniques/T1594-search-victim-owned-websites|T1594 Search Victim-Owned Websites]]
@@ -47,15 +59,14 @@ None.
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0810 Detection of Search Victim-Owned Websites](https://attack.mitre.org/detectionstrategies/DET0810)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0038-application-log-content|DC0038 Application Log Content]]
 
 ## References
 
-- [mitre-attack T1594](https://attack.mitre.org/techniques/T1594)
 - [Perez Sitemap XML 2023](https://medium.com/@adimenia/how-attackers-can-misuse-sitemaps-to-enumerate-users-and-discover-sensitive-information-361a5065857a)
 - [Comparitech Leak](https://www.comparitech.com/blog/vpn-privacy/350-million-customer-records-exposed-online/)
 - [Register Robots TXT 2015](https://www.theregister.com/2015/05/19/robotstxt/)

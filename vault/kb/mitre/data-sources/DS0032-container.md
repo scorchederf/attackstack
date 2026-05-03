@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0032"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0032"
+    url: "https://attack.mitre.org/datasources/DS0032"
+  - source_name: "Docker Docs Container"
+    url: "https://docs.docker.com/engine/api/v1.41/#tag/Container"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +27,7 @@ tags:
 data_components: []
 ---
 
-A standard unit of virtualized software that packages up code and all its dependencies so the application runs quickly and reliably from one computing environment to another(Citation: Docker Docs Container)
+A standard unit of virtualized software that packages up code and all its dependencies so the application runs quickly and reliably from one computing environment to another([Docker Docs Container](https://docs.docker.com/engine/api/v1.41/#tag/Container))
 
 - [[ws/mitre/data-sources/DS0032-container-note|Note does not exist, click to create]]
 
@@ -31,5 +37,4 @@ A standard unit of virtualized software that packages up code and all its depend
 
 ## References
 
-- [mitre-attack DS0032](https://attack.mitre.org/datasources/DS0032)
 - [Docker Docs Container](https://docs.docker.com/engine/api/v1.41/#tag/Container)

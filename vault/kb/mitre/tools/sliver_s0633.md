@@ -15,6 +15,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0633"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0633"
+    url: "https://attack.mitre.org/software/S0633"
+  - source_name: "Cybereason Sliver Undated"
+    url: "https://www.cybereason.com/blog/sliver-c2-leveraged-by-many-threat-actors"
+  - source_name: "Bishop Fox Sliver Framework August 2019"
+    url: "https://labs.bishopfox.com/tech-blog/sliver"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -54,7 +62,7 @@ techniques:
   - "T1573.002"
 ---
 
-[Sliver](https://attack.mitre.org/software/S0633) is an open source, cross-platform, red team command and control (C2) framework written in Golang. [Sliver](https://attack.mitre.org/software/S0633) includes its own package manager, "armory," for staging and downloading additional tools and payloads to the primary C2 framework.(Citation: Bishop Fox Sliver Framework August 2019)(Citation: Cybereason Sliver Undated)
+[[kb/mitre/tools/sliver_s0633|Sliver]] is an open source, cross-platform, red team command and control (C2) framework written in Golang. [[kb/mitre/tools/sliver_s0633|Sliver]] includes its own package manager, "armory," for staging and downloading additional tools and payloads to the primary C2 framework.([Bishop Fox Sliver Framework August 2019](https://labs.bishopfox.com/tech-blog/sliver))([Cybereason Sliver Undated](https://www.cybereason.com/blog/sliver-c2-leveraged-by-many-threat-actors))
 
 - [[ws/mitre/tools/sliver_s0633-note|Note does not exist, click to create]]
 
@@ -86,6 +94,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S0633](https://attack.mitre.org/software/S0633)
 - [Cybereason Sliver Undated](https://www.cybereason.com/blog/sliver-c2-leveraged-by-many-threat-actors)
 - [Bishop Fox Sliver Framework August 2019](https://labs.bishopfox.com/tech-blog/sliver)

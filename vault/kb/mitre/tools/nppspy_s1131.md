@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S1131"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S1131"
+    url: "https://attack.mitre.org/software/S1131"
+  - source_name: "Huntress NPPSPY 2022"
+    url: "https://www.huntress.com/blog/cleartext-shenanigans-gifting-user-passwords-to-adversaries-with-nppspy"
+  - source_name: "Polak NPPSPY 2004"
+    url: "https://www.blackhat.com/presentations/win-usa-04/bh-win-04-polak/bh-win-04-polak2.pdf"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -32,7 +40,7 @@ techniques:
   - "T1684.001"
 ---
 
-NPPSPY is an implementation of a theoretical mechanism first presented in 2004 for capturing credentials submitted to a Windows system via a rogue Network Provider API item. NPPSPY captures credentials following submission and writes them to a file on the victim system for follow-on exfiltration.(Citation: Huntress NPPSPY 2022)(Citation: Polak NPPSPY 2004)
+NPPSPY is an implementation of a theoretical mechanism first presented in 2004 for capturing credentials submitted to a Windows system via a rogue Network Provider API item. NPPSPY captures credentials following submission and writes them to a file on the victim system for follow-on exfiltration.([Huntress NPPSPY 2022](https://www.huntress.com/blog/cleartext-shenanigans-gifting-user-passwords-to-adversaries-with-nppspy))([Polak NPPSPY 2004](https://www.blackhat.com/presentations/win-usa-04/bh-win-04-polak/bh-win-04-polak2.pdf))
 
 - [[ws/mitre/tools/nppspy_s1131-note|Note does not exist, click to create]]
 
@@ -48,6 +56,5 @@ NPPSPY is an implementation of a theoretical mechanism first presented in 2004 f
 
 ## References
 
-- [mitre-attack S1131](https://attack.mitre.org/software/S1131)
 - [Huntress NPPSPY 2022](https://www.huntress.com/blog/cleartext-shenanigans-gifting-user-passwords-to-adversaries-with-nppspy)
 - [Polak NPPSPY 2004](https://www.blackhat.com/presentations/win-usa-04/bh-win-04-polak/bh-win-04-polak2.pdf)

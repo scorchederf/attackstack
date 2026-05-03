@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S9002"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S9002"
+    url: "https://attack.mitre.org/software/S9002"
+  - source_name: "Microsoft_diskpart_Feb2023"
+    url: "https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/diskpart"
+  - source_name: "Trendmicro_RansomHub_Dec2024"
+    url: "https://www.trendmicro.com/vinfo/us/security/news/ransomware-spotlight/ransomware-spotlight-ransomhub"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -30,9 +38,9 @@ techniques:
   - "T1561.002"
 ---
 
-[Diskpart](https://attack.mitre.org/software/S9002) is a Windows command-line utility that is used to manage the computer’s drives, which includes disks, partitions, volumes and virtual hard disks.(Citation: Microsoft_diskpart_Feb2023)  
+[[kb/mitre/tools/diskpart_s9002|Diskpart]] is a Windows command-line utility that is used to manage the computer’s drives, which includes disks, partitions, volumes and virtual hard disks.([Microsoft_diskpart_Feb2023](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/diskpart))  
 
-Adversaries may abuse [Diskpart](https://attack.mitre.org/software/S9002) to perform discovery and destructive actions on a system’s storage. For example, adversaries have been observed using [Diskpart](https://attack.mitre.org/software/S9002) to conduct [Discovery](https://attack.mitre.org/tactics/TA0007) techniques to enumerate disks and volumes to gather information about the host environment, and to execute commands such as `clean all` to remove partition information and overwrite data across disks, resulting in data destruction.(Citation: Trendmicro_RansomHub_Dec2024)
+Adversaries may abuse [[kb/mitre/tools/diskpart_s9002|Diskpart]] to perform discovery and destructive actions on a system’s storage. For example, adversaries have been observed using [[kb/mitre/tools/diskpart_s9002|Diskpart]] to conduct [[kb/mitre/tactics/TA0007-discovery|Discovery]] techniques to enumerate disks and volumes to gather information about the host environment, and to execute commands such as `clean all` to remove partition information and overwrite data across disks, resulting in data destruction.([Trendmicro_RansomHub_Dec2024](https://www.trendmicro.com/vinfo/us/security/news/ransomware-spotlight/ransomware-spotlight-ransomhub))
 
 - [[ws/mitre/tools/diskpart_s9002-note|Note does not exist, click to create]]
 
@@ -46,6 +54,5 @@ Adversaries may abuse [Diskpart](https://attack.mitre.org/software/S9002) to per
 
 ## References
 
-- [mitre-attack S9002](https://attack.mitre.org/software/S9002)
 - [Microsoft_diskpart_Feb2023](https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/diskpart)
 - [Trendmicro_RansomHub_Dec2024](https://www.trendmicro.com/vinfo/us/security/news/ransomware-spotlight/ransomware-spotlight-ransomhub)

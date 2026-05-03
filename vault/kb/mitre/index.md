@@ -1,6 +1,5 @@
 # MITRE ATT&CK Enterprise
 
-- [[kb/mitre/all|All MITRE Items]]
 - [[kb/mitre/tactics/index|Tactics]]
 - [[kb/mitre/techniques/index|Techniques]]
 - [[kb/mitre/tools/index|Tools]]

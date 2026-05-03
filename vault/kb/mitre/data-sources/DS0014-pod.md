@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0014"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0014"
+    url: "https://attack.mitre.org/datasources/DS0014"
+  - source_name: "Kube Kubectl"
+    url: "https://kubernetes.io/docs/reference/kubectl/kubectl/"
+  - source_name: "Kube Pod"
+    url: "https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.19/#pod-v1-core"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +29,7 @@ tags:
 data_components: []
 ---
 
-A single unit of shared resources within a cluster, comprised of one or more containers(Citation: Kube Kubectl)(Citation: Kube Pod)
+A single unit of shared resources within a cluster, comprised of one or more containers([Kube Kubectl](https://kubernetes.io/docs/reference/kubectl/kubectl/))([Kube Pod](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.19/#pod-v1-core))
 
 - [[ws/mitre/data-sources/DS0014-pod-note|Note does not exist, click to create]]
 
@@ -31,6 +39,5 @@ A single unit of shared resources within a cluster, comprised of one or more con
 
 ## References
 
-- [mitre-attack DS0014](https://attack.mitre.org/datasources/DS0014)
 - [Kube Kubectl](https://kubernetes.io/docs/reference/kubectl/kubectl/)
 - [Kube Pod](https://kubernetes.io/docs/reference/generated/kubernetes-api/v1.19/#pod-v1-core)

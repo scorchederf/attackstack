@@ -13,6 +13,10 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1052"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1052"
+    url: "https://attack.mitre.org/techniques/T1052"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,8 +33,14 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0039"
+  - "DC0042"
+  - "DC0055"
+  - "DC0064"
 tools: []
 ---
 
@@ -47,12 +57,16 @@ None.
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0123 Detection of Data Exfiltration via Removable Media](https://attack.mitre.org/detectionstrategies/DET0123)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0039-file-creation|DC0039 File Creation]]
+- [[kb/mitre/data-components/DC0042-drive-creation|DC0042 Drive Creation]]
+- [[kb/mitre/data-components/DC0055-file-access|DC0055 File Access]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
 
 ## References
 
-- [mitre-attack T1052](https://attack.mitre.org/techniques/T1052)
+None.

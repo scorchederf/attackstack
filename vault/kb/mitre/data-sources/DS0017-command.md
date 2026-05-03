@@ -16,6 +16,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0017"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0017"
+    url: "https://attack.mitre.org/datasources/DS0017"
+  - source_name: "Confluence Linux Command  Line"
+    url: "https://confluence.atlassian.com/confkb/how-to-enable-command-line-audit-logging-in-linux-956166545.html"
+  - source_name: "Audit OSX"
+    url: "https://www.scip.ch/en/?labs.20150108"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -24,7 +32,7 @@ tags:
 data_components: []
 ---
 
-A directive given to a computer program, acting as an interpreter of some kind, in order to perform a specific task(Citation: Confluence Linux Command  Line)(Citation: Audit OSX)
+A directive given to a computer program, acting as an interpreter of some kind, in order to perform a specific task([Confluence Linux Command  Line](https://confluence.atlassian.com/confkb/how-to-enable-command-line-audit-logging-in-linux-956166545.html))([Audit OSX](https://www.scip.ch/en/?labs.20150108))
 
 - [[ws/mitre/data-sources/DS0017-command-note|Note does not exist, click to create]]
 
@@ -34,6 +42,5 @@ A directive given to a computer program, acting as an interpreter of some kind, 
 
 ## References
 
-- [mitre-attack DS0017](https://attack.mitre.org/datasources/DS0017)
 - [Confluence Linux Command  Line](https://confluence.atlassian.com/confkb/how-to-enable-command-line-audit-logging-in-linux-956166545.html)
 - [Audit OSX](https://www.scip.ch/en/?labs.20150108)

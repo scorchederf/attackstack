@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0002"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0002"
+    url: "https://attack.mitre.org/software/S0002"
+  - source_name: "Deply Mimikatz"
+    url: "https://github.com/gentilkiwi/mimikatz"
+  - source_name: "Adsecurity Mimikatz Guide"
+    url: "https://adsecurity.org/?page_id=1821"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -42,7 +50,7 @@ techniques:
   - "T1649"
 ---
 
-[Mimikatz](https://attack.mitre.org/software/S0002) is a credential dumper capable of obtaining plaintext Windows account logins and passwords, along with many other features that make it useful for testing the security of networks. (Citation: Deply Mimikatz) (Citation: Adsecurity Mimikatz Guide)
+[[kb/mitre/tools/mimikatz_s0002|Mimikatz]] is a credential dumper capable of obtaining plaintext Windows account logins and passwords, along with many other features that make it useful for testing the security of networks. ([Deply Mimikatz](https://github.com/gentilkiwi/mimikatz)) ([Adsecurity Mimikatz Guide](https://adsecurity.org/?page_id=1821))
 
 - [[ws/mitre/tools/mimikatz_s0002-note|Note does not exist, click to create]]
 
@@ -68,6 +76,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S0002](https://attack.mitre.org/software/S0002)
 - [Deply Mimikatz](https://github.com/gentilkiwi/mimikatz)
 - [Adsecurity Mimikatz Guide](https://adsecurity.org/?page_id=1821)

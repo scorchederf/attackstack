@@ -12,6 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0332"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0332"
+    url: "https://attack.mitre.org/software/S0332"
+  - source_name: "Remcos"
+  - source_name: "Fortinet Remcos Feb 2017"
+    url: "https://www.fortinet.com/blog/threat-research/remcos-a-new-rat-in-the-wild-2.html"
+  - source_name: "Talos Remcos Aug 2018"
+    url: "https://blog.talosintelligence.com/2018/08/picking-apart-remcos.html"
+  - source_name: "Riskiq Remcos Jan 2018"
+    url: "https://web.archive.org/web/20180124082756/https://www.riskiq.com/blog/labs/spear-phishing-turkish-defense-contractors/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -62,7 +73,7 @@ techniques:
   - "T1614"
 ---
 
-[Remcos](https://attack.mitre.org/software/S0332) is a closed-source tool that is marketed as a remote control and surveillance software by a company called Breaking Security. [Remcos](https://attack.mitre.org/software/S0332) has been observed being used in malware campaigns.(Citation: Riskiq Remcos Jan 2018)(Citation: Talos Remcos Aug 2018)
+[[kb/mitre/tools/remcos_s0332|Remcos]] is a closed-source tool that is marketed as a remote control and surveillance software by a company called Breaking Security. [[kb/mitre/tools/remcos_s0332|Remcos]] has been observed being used in malware campaigns.([Riskiq Remcos Jan 2018](https://web.archive.org/web/20180124082756/https://www.riskiq.com/blog/labs/spear-phishing-turkish-defense-contractors/))([Talos Remcos Aug 2018](https://blog.talosintelligence.com/2018/08/picking-apart-remcos.html))
 
 - [[ws/mitre/tools/remcos_s0332-note|Note does not exist, click to create]]
 
@@ -109,8 +120,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S0332](https://attack.mitre.org/software/S0332)
-- Remcos
-- [Fortinet Remcos Feb 2017](https://www.fortinet.com/blog/threat-research/remcos-a-new-rat-in-the-wild-2.html)
 - [Talos Remcos Aug 2018](https://blog.talosintelligence.com/2018/08/picking-apart-remcos.html)
 - [Riskiq Remcos Jan 2018](https://web.archive.org/web/20180124082756/https://www.riskiq.com/blog/labs/spear-phishing-turkish-defense-contractors/)

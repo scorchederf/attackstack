@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0005"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0005"
+    url: "https://attack.mitre.org/tactics/TA0005"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/stealth"
 shortname: "stealth"
-technique_count: "148"
+technique_count: 148
 techniques:
   - "T1006"
   - "T1014"
@@ -329,4 +333,4 @@ Stealth consists of techniques that reduce the likelihood of detection by blendi
 
 ## References
 
-- [mitre-attack TA0005](https://attack.mitre.org/tactics/TA0005)
+None.

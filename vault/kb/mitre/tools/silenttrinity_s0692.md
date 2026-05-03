@@ -13,6 +13,15 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0692"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0692"
+    url: "https://attack.mitre.org/software/S0692"
+  - source_name: "SILENTTRINITY"
+  - source_name: "Security Affairs SILENTTRINITY July 2019"
+    url: "https://securityaffairs.co/wordpress/88021/apt/croatia-government-silenttrinity-malware.html"
+  - source_name: "GitHub SILENTTRINITY March 2022"
+    url: "https://github.com/byt3bl33d3r/SILENTTRINITY"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -78,7 +87,7 @@ techniques:
   - "T1690"
 ---
 
-[SILENTTRINITY](https://attack.mitre.org/software/S0692) is an open source remote administration and post-exploitation framework primarily written in Python that includes stagers written in Powershell, C, and Boo. [SILENTTRINITY](https://attack.mitre.org/software/S0692) was used in a 2019 campaign against Croatian government agencies by unidentified cyber actors.(Citation: GitHub SILENTTRINITY March 2022)(Citation: Security Affairs SILENTTRINITY July 2019)
+[[kb/mitre/tools/silenttrinity_s0692|SILENTTRINITY]] is an open source remote administration and post-exploitation framework primarily written in Python that includes stagers written in Powershell, C, and Boo. [[kb/mitre/tools/silenttrinity_s0692|SILENTTRINITY]] was used in a 2019 campaign against Croatian government agencies by unidentified cyber actors.([GitHub SILENTTRINITY March 2022](https://github.com/byt3bl33d3r/SILENTTRINITY))([Security Affairs SILENTTRINITY July 2019](https://securityaffairs.co/wordpress/88021/apt/croatia-government-silenttrinity-malware.html))
 
 - [[ws/mitre/tools/silenttrinity_s0692-note|Note does not exist, click to create]]
 
@@ -140,7 +149,5 @@ techniques:
 
 ## References
 
-- [mitre-attack S0692](https://attack.mitre.org/software/S0692)
-- SILENTTRINITY
 - [Security Affairs SILENTTRINITY July 2019](https://securityaffairs.co/wordpress/88021/apt/croatia-government-silenttrinity-malware.html)
 - [GitHub SILENTTRINITY March 2022](https://github.com/byt3bl33d3r/SILENTTRINITY)

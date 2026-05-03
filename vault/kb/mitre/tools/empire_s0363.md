@@ -12,6 +12,18 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0363"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0363"
+    url: "https://attack.mitre.org/software/S0363"
+  - source_name: "EmPyre"
+  - source_name: "PowerShell Empire"
+  - source_name: "Github PowerShell Empire"
+    url: "https://github.com/PowerShellEmpire/Empire"
+  - source_name: "GitHub ATTACK Empire"
+    url: "https://github.com/dstepanic/attck_empire"
+  - source_name: "NCSC Joint Report Public Tools"
+    url: "https://www.ncsc.gov.uk/report/joint-report-on-publicly-available-hacking-tools"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -103,7 +115,7 @@ techniques:
   - "T1615"
 ---
 
-[Empire](https://attack.mitre.org/software/S0363) is an open-source, cross-platform remote administration and post-exploitation framework that is publicly available on GitHub. While the tool itself is primarily written in Python, the post-exploitation agents are written in pure [PowerShell](https://attack.mitre.org/techniques/T1059/001) for Windows and Python for Linux/macOS. [Empire](https://attack.mitre.org/software/S0363) was one of five tools singled out by a joint report on public hacking tools being widely used by adversaries.(Citation: NCSC Joint Report Public Tools)(Citation: Github PowerShell Empire)(Citation: GitHub ATTACK Empire)
+[[kb/mitre/tools/empire_s0363|Empire]] is an open-source, cross-platform remote administration and post-exploitation framework that is publicly available on GitHub. While the tool itself is primarily written in Python, the post-exploitation agents are written in pure [[kb/mitre/techniques/T1059.001-powershell|PowerShell]] for Windows and Python for Linux/macOS. [[kb/mitre/tools/empire_s0363|Empire]] was one of five tools singled out by a joint report on public hacking tools being widely used by adversaries.([NCSC Joint Report Public Tools](https://www.ncsc.gov.uk/report/joint-report-on-publicly-available-hacking-tools))([Github PowerShell Empire](https://github.com/PowerShellEmpire/Empire))([GitHub ATTACK Empire](https://github.com/dstepanic/attck_empire))
 
 - [[ws/mitre/tools/empire_s0363-note|Note does not exist, click to create]]
 
@@ -185,9 +197,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S0363](https://attack.mitre.org/software/S0363)
-- EmPyre
-- PowerShell Empire
 - [Github PowerShell Empire](https://github.com/PowerShellEmpire/Empire)
 - [GitHub ATTACK Empire](https://github.com/dstepanic/attck_empire)
 - [NCSC Joint Report Public Tools](https://www.ncsc.gov.uk/report/joint-report-on-publicly-available-hacking-tools)

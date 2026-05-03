@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0190"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0190"
+    url: "https://attack.mitre.org/software/S0190"
+  - source_name: "Microsoft BITSAdmin"
+    url: "https://msdn.microsoft.com/library/aa362813.aspx"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,7 +35,7 @@ techniques:
   - "T1570"
 ---
 
-[BITSAdmin](https://attack.mitre.org/software/S0190) is a command line tool used to create and manage [BITS Jobs](https://attack.mitre.org/techniques/T1197). (Citation: Microsoft BITSAdmin)
+[[kb/mitre/tools/bitsadmin_s0190|BITSAdmin]] is a command line tool used to create and manage [[kb/mitre/techniques/T1197-bits-jobs|BITS Jobs]]. ([Microsoft BITSAdmin](https://msdn.microsoft.com/library/aa362813.aspx))
 
 - [[ws/mitre/tools/bitsadmin_s0190-note|Note does not exist, click to create]]
 
@@ -42,5 +48,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0190](https://attack.mitre.org/software/S0190)
 - [Microsoft BITSAdmin](https://msdn.microsoft.com/library/aa362813.aspx)

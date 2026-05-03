@@ -14,6 +14,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0019"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0019"
+    url: "https://attack.mitre.org/datasources/DS0019"
+  - source_name: "Microsoft Services"
+    url: "https://docs.microsoft.com/en-us/dotnet/framework/windows-services/introduction-to-windows-service-applications"
+  - source_name: "Linux Services Run Levels"
+    url: "https://www.linux.com/news/introduction-services-runlevels-and-rcd-scripts/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +30,7 @@ tags:
 data_components: []
 ---
 
-A computer process that is configured to execute continuously in the background and perform system tasks, in some cases before any user has logged in(Citation: Microsoft Services)(Citation: Linux Services Run Levels)
+A computer process that is configured to execute continuously in the background and perform system tasks, in some cases before any user has logged in([Microsoft Services](https://docs.microsoft.com/en-us/dotnet/framework/windows-services/introduction-to-windows-service-applications))([Linux Services Run Levels](https://www.linux.com/news/introduction-services-runlevels-and-rcd-scripts/))
 
 - [[ws/mitre/data-sources/DS0019-service-note|Note does not exist, click to create]]
 
@@ -32,6 +40,5 @@ A computer process that is configured to execute continuously in the background 
 
 ## References
 
-- [mitre-attack DS0019](https://attack.mitre.org/datasources/DS0019)
 - [Microsoft Services](https://docs.microsoft.com/en-us/dotnet/framework/windows-services/introduction-to-windows-service-applications)
 - [Linux Services Run Levels](https://www.linux.com/news/introduction-services-runlevels-and-rcd-scripts/)

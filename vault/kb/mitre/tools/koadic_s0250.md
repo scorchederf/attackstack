@@ -12,6 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0250"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0250"
+    url: "https://attack.mitre.org/software/S0250"
+  - source_name: "Koadic"
+  - source_name: "MalwareBytes LazyScripter Feb 2021"
+    url: "https://web.archive.org/web/20211003035156/https://www.malwarebytes.com/resources/files/2021/02/lazyscripter.pdf"
+  - source_name: "Palo Alto Sofacy 06-2018"
+    url: "https://researchcenter.paloaltonetworks.com/2018/06/unit42-sofacy-groups-parallel-attacks/"
+  - source_name: "Github Koadic"
+    url: "https://github.com/offsecginger/koadic"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -51,7 +62,7 @@ techniques:
   - "T1573.002"
 ---
 
-[Koadic](https://attack.mitre.org/software/S0250) is a Windows post-exploitation framework and penetration testing tool that is publicly available on GitHub. [Koadic](https://attack.mitre.org/software/S0250) has several options for staging payloads and creating implants, and performs most of its operations using Windows Script Host.(Citation: Github Koadic)(Citation: Palo Alto Sofacy 06-2018)(Citation: MalwareBytes LazyScripter Feb 2021)
+[[kb/mitre/tools/koadic_s0250|Koadic]] is a Windows post-exploitation framework and penetration testing tool that is publicly available on GitHub. [[kb/mitre/tools/koadic_s0250|Koadic]] has several options for staging payloads and creating implants, and performs most of its operations using Windows Script Host.([Github Koadic](https://github.com/offsecginger/koadic))([Palo Alto Sofacy 06-2018](https://researchcenter.paloaltonetworks.com/2018/06/unit42-sofacy-groups-parallel-attacks/))([MalwareBytes LazyScripter Feb 2021](https://web.archive.org/web/20211003035156/https://www.malwarebytes.com/resources/files/2021/02/lazyscripter.pdf))
 
 - [[ws/mitre/tools/koadic_s0250-note|Note does not exist, click to create]]
 
@@ -87,8 +98,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S0250](https://attack.mitre.org/software/S0250)
-- Koadic
 - [MalwareBytes LazyScripter Feb 2021](https://web.archive.org/web/20211003035156/https://www.malwarebytes.com/resources/files/2021/02/lazyscripter.pdf)
 - [Palo Alto Sofacy 06-2018](https://researchcenter.paloaltonetworks.com/2018/06/unit42-sofacy-groups-parallel-attacks/)
 - [Github Koadic](https://github.com/offsecginger/koadic)

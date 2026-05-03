@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0123"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0123"
+    url: "https://attack.mitre.org/software/S0123"
+  - source_name: "xCmd"
+    url: "https://ashwinrayaprolu.wordpress.com/2011/04/12/xcmd-an-alternative-to-psexec/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ techniques:
   - "T1569.002"
 ---
 
-[xCmd](https://attack.mitre.org/software/S0123) is an open source tool that is similar to [PsExec](https://attack.mitre.org/software/S0029) and allows the user to execute applications on remote systems. (Citation: xCmd)
+[[kb/mitre/tools/xcmd_s0123|xCmd]] is an open source tool that is similar to [[kb/mitre/tools/psexec_s0029|PsExec]] and allows the user to execute applications on remote systems. ([xCmd](https://ashwinrayaprolu.wordpress.com/2011/04/12/xcmd-an-alternative-to-psexec/))
 
 - [[ws/mitre/tools/xcmd_s0123-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0123](https://attack.mitre.org/software/S0123)
 - [xCmd](https://ashwinrayaprolu.wordpress.com/2011/04/12/xcmd-an-alternative-to-psexec/)

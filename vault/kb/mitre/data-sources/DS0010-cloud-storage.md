@@ -13,6 +13,16 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0010"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0010"
+    url: "https://attack.mitre.org/datasources/DS0010"
+  - source_name: "Amazon S3"
+    url: "https://aws.amazon.com/s3/"
+  - source_name: "Google Cloud Storage"
+    url: "https://cloud.google.com/storage"
+  - source_name: "Azure Blob Storage"
+    url: "https://azure.microsoft.com/en-us/products/storage/blobs/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -21,7 +31,7 @@ tags:
 data_components: []
 ---
 
-Data object storage infrastructure hosted on-premise or by third-party providers, made available to users through network connections and/or APIs(Citation: Amazon S3)(Citation: Azure Blob Storage)(Citation: Google Cloud Storage)
+Data object storage infrastructure hosted on-premise or by third-party providers, made available to users through network connections and/or APIs([Amazon S3](https://aws.amazon.com/s3/))([Azure Blob Storage](https://azure.microsoft.com/en-us/products/storage/blobs/))([Google Cloud Storage](https://cloud.google.com/storage))
 
 - [[ws/mitre/data-sources/DS0010-cloud-storage-note|Note does not exist, click to create]]
 
@@ -31,7 +41,6 @@ Data object storage infrastructure hosted on-premise or by third-party providers
 
 ## References
 
-- [mitre-attack DS0010](https://attack.mitre.org/datasources/DS0010)
 - [Amazon S3](https://aws.amazon.com/s3/)
 - [Google Cloud Storage](https://cloud.google.com/storage)
 - [Azure Blob Storage](https://azure.microsoft.com/en-us/products/storage/blobs/)

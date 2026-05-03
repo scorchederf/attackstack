@@ -13,6 +13,16 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0695"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0695"
+    url: "https://attack.mitre.org/software/S0695"
+  - source_name: "NCC Group WastedLocker June 2020"
+    url: "https://research.nccgroup.com/2020/06/23/wastedlocker-a-new-ransomware-variant-developed-by-the-evil-corp-group/"
+  - source_name: "Introducing Donut"
+    url: "https://thewover.github.io/Introducing-Donut/"
+  - source_name: "Donut Github"
+    url: "https://github.com/TheWover/donut"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -41,7 +51,7 @@ techniques:
   - "T1685"
 ---
 
-[Donut](https://attack.mitre.org/software/S0695) is an open source framework used to generate position-independent shellcode.(Citation: Donut Github)(Citation: Introducing Donut) [Donut](https://attack.mitre.org/software/S0695) generated code has been used by multiple threat actors to inject and load malicious payloads into memory.(Citation: NCC Group WastedLocker June 2020)
+[[kb/mitre/tools/donut_s0695|Donut]] is an open source framework used to generate position-independent shellcode.([Donut Github](https://github.com/TheWover/donut))([Introducing Donut](https://thewover.github.io/Introducing-Donut/)) [[kb/mitre/tools/donut_s0695|Donut]] generated code has been used by multiple threat actors to inject and load malicious payloads into memory.([NCC Group WastedLocker June 2020](https://research.nccgroup.com/2020/06/23/wastedlocker-a-new-ransomware-variant-developed-by-the-evil-corp-group/))
 
 - [[ws/mitre/tools/donut_s0695-note|Note does not exist, click to create]]
 
@@ -66,7 +76,6 @@ techniques:
 
 ## References
 
-- [mitre-attack S0695](https://attack.mitre.org/software/S0695)
 - [NCC Group WastedLocker June 2020](https://research.nccgroup.com/2020/06/23/wastedlocker-a-new-ransomware-variant-developed-by-the-evil-corp-group/)
 - [Introducing Donut](https://thewover.github.io/Introducing-Donut/)
 - [Donut Github](https://github.com/TheWover/donut)

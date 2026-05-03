@@ -12,13 +12,17 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/tactics/TA0043"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "TA0043"
+    url: "https://attack.mitre.org/tactics/TA0043"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
   - "mitre/tactic"
   - "tactic/reconnaissance"
 shortname: "reconnaissance"
-technique_count: "46"
+technique_count: 46
 techniques:
   - "T1589"
   - "T1589.001"
@@ -125,4 +129,4 @@ Reconnaissance consists of techniques that involve adversaries actively or passi
 
 ## References
 
-- [mitre-attack TA0043](https://attack.mitre.org/tactics/TA0043)
+None.

@@ -12,6 +12,13 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0195"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0195"
+    url: "https://attack.mitre.org/software/S0195"
+  - source_name: "SDelete"
+  - source_name: "Microsoft SDelete July 2016"
+    url: "https://docs.microsoft.com/en-us/sysinternals/downloads/sdelete"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -26,7 +33,7 @@ techniques:
   - "T1485"
 ---
 
-[SDelete](https://attack.mitre.org/software/S0195) is an application that securely deletes data in a way that makes it unrecoverable. It is part of the Microsoft Sysinternals suite of tools. (Citation: Microsoft SDelete July 2016)
+[[kb/mitre/tools/sdelete_s0195|SDelete]] is an application that securely deletes data in a way that makes it unrecoverable. It is part of the Microsoft Sysinternals suite of tools. ([Microsoft SDelete July 2016](https://docs.microsoft.com/en-us/sysinternals/downloads/sdelete))
 
 - [[ws/mitre/tools/sdelete_s0195-note|Note does not exist, click to create]]
 
@@ -37,6 +44,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0195](https://attack.mitre.org/software/S0195)
-- SDelete
 - [Microsoft SDelete July 2016](https://docs.microsoft.com/en-us/sysinternals/downloads/sdelete)

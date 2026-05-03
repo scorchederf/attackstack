@@ -12,6 +12,12 @@ contributors: []
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/software/S0005"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "S0005"
+    url: "https://attack.mitre.org/software/S0005"
+  - source_name: "Amplia WCE"
+    url: "https://web.archive.org/web/20240904163410/https://www.ampliasecurity.com/research/wcefaq.html"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -26,7 +32,7 @@ techniques:
   - "T1003.001"
 ---
 
-[Windows Credential Editor](https://attack.mitre.org/software/S0005) is a password dumping tool. (Citation: Amplia WCE)
+[[kb/mitre/tools/windows_credential_editor_s0005|Windows Credential Editor]] is a password dumping tool. ([Amplia WCE](https://web.archive.org/web/20240904163410/https://www.ampliasecurity.com/research/wcefaq.html))
 
 - [[ws/mitre/tools/windows_credential_editor_s0005-note|Note does not exist, click to create]]
 
@@ -36,5 +42,4 @@ techniques:
 
 ## References
 
-- [mitre-attack S0005](https://attack.mitre.org/software/S0005)
 - [Amplia WCE](https://web.archive.org/web/20240904163410/https://www.ampliasecurity.com/research/wcefaq.html)

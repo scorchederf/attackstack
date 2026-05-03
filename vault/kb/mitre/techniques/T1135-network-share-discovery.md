@@ -13,6 +13,14 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1135"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1135"
+    url: "https://attack.mitre.org/techniques/T1135"
+  - source_name: "TechNet Shared Folder"
+    url: "https://technet.microsoft.com/library/cc770880.aspx"
+  - source_name: "Wikipedia Shared Resource"
+    url: "https://en.wikipedia.org/wiki/Shared_resource"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -29,8 +37,15 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0021"
+  - "DC0032"
+  - "DC0048"
+  - "DC0064"
+  - "DC0078"
+  - "DC0082"
 tools:
   - "S0488"
   - "S0363"
@@ -42,7 +57,7 @@ tools:
 
 Adversaries may look for folders and drives shared on remote systems as a means of identifying sources of information to gather as a precursor for Collection and to identify potential systems of interest for Lateral Movement. Networks often contain shared network drives and folders that enable users to access file directories on various systems across a network. 
 
-File sharing over a Windows network occurs over the SMB protocol. (Citation: Wikipedia Shared Resource) (Citation: TechNet Shared Folder) [Net](https://attack.mitre.org/software/S0039) can be used to query a remote system for available shared drives using the <code>net view \\\\remotesystem</code> command. It can also be used to query shared drives on the local system using <code>net share</code>. For macOS, the <code>sharing -l</code> command lists all shared points used for smb services.
+File sharing over a Windows network occurs over the SMB protocol. ([Wikipedia Shared Resource](https://en.wikipedia.org/wiki/Shared_resource)) ([TechNet Shared Folder](https://technet.microsoft.com/library/cc770880.aspx)) [[kb/mitre/tools/net_s0039|Net]] can be used to query a remote system for available shared drives using the `net view \\\\remotesystem` command. It can also be used to query shared drives on the local system using `net share`. For macOS, the `sharing -l` command lists all shared points used for smb services.
 
 **Tactics:** [[kb/mitre/tactics/TA0007-discovery|TA0007 Discovery]]  
 **Technique:** [[kb/mitre/techniques/T1135-network-share-discovery|T1135 Network Share Discovery]]
@@ -60,14 +75,18 @@ File sharing over a Windows network occurs over the SMB protocol. (Citation: Wik
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0182 Behavior-chain detection for T1135 Network Share Discovery across Windows, Linux, and macOS](https://attack.mitre.org/detectionstrategies/DET0182)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0021-os-api-execution|DC0021 OS API Execution]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0048-named-pipe-metadata|DC0048 Named Pipe Metadata]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
+- [[kb/mitre/data-components/DC0078-network-traffic-flow|DC0078 Network Traffic Flow]]
+- [[kb/mitre/data-components/DC0082-network-connection-creation|DC0082 Network Connection Creation]]
 
 ## References
 
-- [mitre-attack T1135](https://attack.mitre.org/techniques/T1135)
 - [TechNet Shared Folder](https://technet.microsoft.com/library/cc770880.aspx)
 - [Wikipedia Shared Resource](https://en.wikipedia.org/wiki/Shared_resource)

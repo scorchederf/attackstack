@@ -14,6 +14,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/datasources/DS0016"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "DS0016"
+    url: "https://attack.mitre.org/datasources/DS0016"
+  - source_name: "Sysmon EID 9"
+    url: "https://docs.microsoft.com/sysinternals/downloads/sysmon#event-id-9-rawaccessread"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -22,7 +28,7 @@ tags:
 data_components: []
 ---
 
-A non-volatile data storage device (hard drive, floppy disk, USB flash drive) with at least one formatted partition, typically mounted to the file system and/or assigned a drive letter(Citation: Sysmon EID 9)
+A non-volatile data storage device (hard drive, floppy disk, USB flash drive) with at least one formatted partition, typically mounted to the file system and/or assigned a drive letter([Sysmon EID 9](https://docs.microsoft.com/sysinternals/downloads/sysmon#event-id-9-rawaccessread))
 
 - [[ws/mitre/data-sources/DS0016-drive-note|Note does not exist, click to create]]
 
@@ -32,5 +38,4 @@ A non-volatile data storage device (hard drive, floppy disk, USB flash drive) wi
 
 ## References
 
-- [mitre-attack DS0016](https://attack.mitre.org/datasources/DS0016)
 - [Sysmon EID 9](https://docs.microsoft.com/sysinternals/downloads/sysmon#event-id-9-rawaccessread)

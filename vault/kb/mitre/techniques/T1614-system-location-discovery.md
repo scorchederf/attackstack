@@ -17,6 +17,22 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1614"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1614"
+    url: "https://attack.mitre.org/techniques/T1614"
+  - source_name: "Bleepingcomputer RAT malware 2020"
+    url: "https://www.bleepingcomputer.com/news/security/new-rat-malware-gets-commands-via-discord-has-ransomware-feature/"
+  - source_name: "AWS Instance Identity Documents"
+    url: "https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-identity-documents.html"
+  - source_name: "Securelist Trasparent Tribe 2020"
+    url: "https://securelist.com/transparent-tribe-part-1/98127/"
+  - source_name: "FBI Ragnar Locker 2020"
+    url: "https://s3.documentcloud.org/documents/20413525/fbi-flash-indicators-of-compromise-ragnar-locker-ransomware-11192020-bc.pdf"
+  - source_name: "Microsoft Azure Instance Metadata 2021"
+    url: "https://docs.microsoft.com/en-us/azure/virtual-machines/windows/instance-metadata-service?tabs=windows"
+  - source_name: "Sophos Geolocation 2016"
+    url: "https://news.sophos.com/en-us/2016/05/03/location-based-ransomware-threat-research/"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -35,19 +51,24 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0021"
+  - "DC0032"
+  - "DC0064"
+  - "DC0085"
 tools:
   - "S0262"
   - "S0332"
 ---
 
 
-Adversaries may gather information in an attempt to calculate the geographical location of a victim host. Adversaries may use the information from [System Location Discovery](https://attack.mitre.org/techniques/T1614) during automated discovery to shape follow-on behaviors, including whether or not the adversary fully infects the target and/or attempts specific actions.
+Adversaries may gather information in an attempt to calculate the geographical location of a victim host. Adversaries may use the information from [[kb/mitre/techniques/T1614-system-location-discovery|System Location Discovery]] during automated discovery to shape follow-on behaviors, including whether or not the adversary fully infects the target and/or attempts specific actions.
 
-Adversaries may attempt to infer the location of a system using various system checks, such as time zone, keyboard layout, and/or language settings.(Citation: FBI Ragnar Locker 2020)(Citation: Sophos Geolocation 2016)(Citation: Bleepingcomputer RAT malware 2020) Windows API functions such as <code>GetLocaleInfoW</code> can also be used to determine the locale of the host.(Citation: FBI Ragnar Locker 2020) In cloud environments, an instance's availability zone may also be discovered by accessing the instance metadata service from the instance.(Citation: AWS Instance Identity Documents)(Citation: Microsoft Azure Instance Metadata 2021)
+Adversaries may attempt to infer the location of a system using various system checks, such as time zone, keyboard layout, and/or language settings.([FBI Ragnar Locker 2020](https://s3.documentcloud.org/documents/20413525/fbi-flash-indicators-of-compromise-ragnar-locker-ransomware-11192020-bc.pdf))([Sophos Geolocation 2016](https://news.sophos.com/en-us/2016/05/03/location-based-ransomware-threat-research/))([Bleepingcomputer RAT malware 2020](https://www.bleepingcomputer.com/news/security/new-rat-malware-gets-commands-via-discord-has-ransomware-feature/)) Windows API functions such as `GetLocaleInfoW` can also be used to determine the locale of the host.([FBI Ragnar Locker 2020](https://s3.documentcloud.org/documents/20413525/fbi-flash-indicators-of-compromise-ragnar-locker-ransomware-11192020-bc.pdf)) In cloud environments, an instance's availability zone may also be discovered by accessing the instance metadata service from the instance.([AWS Instance Identity Documents](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-identity-documents.html))([Microsoft Azure Instance Metadata 2021](https://docs.microsoft.com/en-us/azure/virtual-machines/windows/instance-metadata-service?tabs=windows))
 
-Adversaries may also attempt to infer the location of a victim host using IP addressing, such as via online geolocation IP-lookup services.(Citation: Securelist Trasparent Tribe 2020)(Citation: Sophos Geolocation 2016)
+Adversaries may also attempt to infer the location of a victim host using IP addressing, such as via online geolocation IP-lookup services.([Securelist Trasparent Tribe 2020](https://securelist.com/transparent-tribe-part-1/98127/))([Sophos Geolocation 2016](https://news.sophos.com/en-us/2016/05/03/location-based-ransomware-threat-research/))
 
 **Tactics:** [[kb/mitre/tactics/TA0007-discovery|TA0007 Discovery]]  
 **Technique:** [[kb/mitre/techniques/T1614-system-location-discovery|T1614 System Location Discovery]]
@@ -61,15 +82,17 @@ Adversaries may also attempt to infer the location of a victim host using IP add
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0043 Detection Strategy for System Location Discovery](https://attack.mitre.org/detectionstrategies/DET0043)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0021-os-api-execution|DC0021 OS API Execution]]
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0064-command-execution|DC0064 Command Execution]]
+- [[kb/mitre/data-components/DC0085-network-traffic-content|DC0085 Network Traffic Content]]
 
 ## References
 
-- [mitre-attack T1614](https://attack.mitre.org/techniques/T1614)
 - [Bleepingcomputer RAT malware 2020](https://www.bleepingcomputer.com/news/security/new-rat-malware-gets-commands-via-discord-has-ransomware-feature/)
 - [AWS Instance Identity Documents](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/instance-identity-documents.html)
 - [Securelist Trasparent Tribe 2020](https://securelist.com/transparent-tribe-part-1/98127/)

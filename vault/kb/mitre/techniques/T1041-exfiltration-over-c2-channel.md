@@ -13,6 +13,12 @@ contributors:
 source: "MITRE ATT&CK Enterprise"
 source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
 mitre_url: "https://attack.mitre.org/techniques/T1041"
+external_references:
+  - source_name: "mitre-attack"
+    external_id: "T1041"
+    url: "https://attack.mitre.org/techniques/T1041"
+  - source_name: "University of Birmingham C2"
+    url: "https://arxiv.org/ftp/arxiv/papers/1408/1408.1136.pdf"
 generated_by: "attackstack build.py"
 tags:
   - "mitre/attack"
@@ -31,8 +37,14 @@ platforms:
   - "Linux"
   - "macOS"
   - "Windows"
+x_mitre_impact_type: []
 data_sources: []
-data_components: []
+data_components:
+  - "DC0032"
+  - "DC0055"
+  - "DC0078"
+  - "DC0082"
+  - "DC0085"
 tools:
   - "S0363"
   - "S0434"
@@ -62,13 +74,16 @@ Adversaries may steal data by exfiltrating it over an existing command and contr
 
 ## Detection
 
-No MITRE detection guidance provided.
+- [DET0348 Detection Strategy for Exfiltration Over C2 Channel](https://attack.mitre.org/detectionstrategies/DET0348)
 
 ## Data Components
 
-None.
+- [[kb/mitre/data-components/DC0032-process-creation|DC0032 Process Creation]]
+- [[kb/mitre/data-components/DC0055-file-access|DC0055 File Access]]
+- [[kb/mitre/data-components/DC0078-network-traffic-flow|DC0078 Network Traffic Flow]]
+- [[kb/mitre/data-components/DC0082-network-connection-creation|DC0082 Network Connection Creation]]
+- [[kb/mitre/data-components/DC0085-network-traffic-content|DC0085 Network Traffic Content]]
 
 ## References
 
-- [mitre-attack T1041](https://attack.mitre.org/techniques/T1041)
 - [University of Birmingham C2](https://arxiv.org/ftp/arxiv/papers/1408/1408.1136.pdf)
