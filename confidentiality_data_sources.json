@@ -1,0 +1,125 @@
+{
+  "source": "MITRE ATT&CK Enterprise",
+  "source_file": ".cache/enterprise-attack.json",
+  "mapping_note": "ATT&CK does not provide a native CIA-triad field for data sources. This confidentiality mapping is an analytical inference based on the kinds of events each data source can observe.",
+  "triad_dimension": "Confidentiality",
+  "recommended_data_sources": [
+    {
+      "mitre_id": "DS0022",
+      "name": "File",
+      "priority": "high",
+      "why_relevant": [
+        "Captures file access, creation, modification, and deletion activity relevant to unauthorized data access and staging.",
+        "Useful for detecting collection of sensitive local data before exfiltration."
+      ]
+    },
+    {
+      "mitre_id": "DS0010",
+      "name": "Cloud Storage",
+      "priority": "high",
+      "why_relevant": [
+        "Captures access to hosted object storage where sensitive data may be browsed, copied, or exfiltrated.",
+        "Useful for identifying suspicious reads, downloads, and object access patterns in cloud environments."
+      ]
+    },
+    {
+      "mitre_id": "DS0029",
+      "name": "Network Traffic",
+      "priority": "high",
+      "why_relevant": [
+        "Captures network flows and content relevant to data movement out of the environment.",
+        "Useful for identifying exfiltration channels, abnormal transfer volumes, and unexpected destinations."
+      ]
+    },
+    {
+      "mitre_id": "DS0033",
+      "name": "Network Share",
+      "priority": "high",
+      "why_relevant": [
+        "Captures access to shared storage resources that often contain business-sensitive data.",
+        "Useful for detecting broad data access, remote collection, and lateral data staging."
+      ]
+    },
+    {
+      "mitre_id": "DS0006",
+      "name": "Web Credential",
+      "priority": "high",
+      "why_relevant": [
+        "Captures authentication material such as cookies and tokens used to access protected data and applications.",
+        "Useful for identifying theft or misuse of session material tied to confidential resources."
+      ]
+    },
+    {
+      "mitre_id": "DS0002",
+      "name": "User Account",
+      "priority": "high",
+      "why_relevant": [
+        "Captures account usage and account state changes associated with unauthorized access to confidential data.",
+        "Useful for identifying compromised identities used to access sensitive systems and repositories."
+      ]
+    },
+    {
+      "mitre_id": "DS0034",
+      "name": "Volume",
+      "priority": "medium",
+      "why_relevant": [
+        "Captures access to mounted or block-backed storage that may contain confidential data sets.",
+        "Useful for cloud and virtualized storage access monitoring."
+      ]
+    },
+    {
+      "mitre_id": "DS0016",
+      "name": "Drive",
+      "priority": "medium",
+      "why_relevant": [
+        "Captures access to attached storage devices where confidential data may be collected or copied.",
+        "Useful for removable-media and local-disk data access monitoring."
+      ]
+    },
+    {
+      "mitre_id": "DS0025",
+      "name": "Cloud Service",
+      "priority": "medium",
+      "why_relevant": [
+        "Captures service-level activity around cloud-hosted resources and APIs that may expose confidential data.",
+        "Useful for spotting suspicious access across SaaS, IaaS, and identity platforms."
+      ]
+    },
+    {
+      "mitre_id": "DS0026",
+      "name": "Active Directory",
+      "priority": "medium",
+      "why_relevant": [
+        "Captures access to directory-backed identity and permission structures related to protected data.",
+        "Useful for detecting enumeration and abuse that enables access to confidential resources."
+      ]
+    },
+    {
+      "mitre_id": "DS0015",
+      "name": "Application Log",
+      "priority": "medium",
+      "why_relevant": [
+        "Captures application-specific access events that may show reads, exports, downloads, or searches against sensitive data.",
+        "Useful when the confidentiality-relevant activity is visible only at the application layer."
+      ]
+    },
+    {
+      "mitre_id": "DS0017",
+      "name": "Command",
+      "priority": "medium",
+      "why_relevant": [
+        "Captures command execution that may enumerate, archive, or transfer confidential data.",
+        "Useful for connecting user or process activity to data access and exfiltration behavior."
+      ]
+    },
+    {
+      "mitre_id": "DS0009",
+      "name": "Process",
+      "priority": "medium",
+      "why_relevant": [
+        "Captures process execution associated with data collection, archiving, credential theft, and exfiltration tooling.",
+        "Useful for linking executable behavior to confidentiality-impacting techniques."
+      ]
+    }
+  ]
+}
