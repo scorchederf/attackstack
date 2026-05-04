@@ -1,0 +1,536 @@
+---
+aliases:
+  - "DC0040"
+  - "File Deletion"
+canonical_id: "mitre:data_component:DC0040"
+contains_code: false
+contains_offensive_content: false
+content_safety: "documentation_only"
+contributors: []
+execution_allowed: false
+external_images_cached: false
+external_references:
+  -
+    external_id: "DC0040"
+    source_name: "mitre-attack"
+    url: "https://attack.mitre.org/datacomponents/DC0040"
+generated: true
+generated_at: "2026-05-04T08:12:46.337127+00:00"
+generated_by: "attackstack"
+generator_version: "0.1.0"
+html_sanitized: true
+kb_path: "kb/mitre/data-components/DC0040-file-deletion.md"
+mitre_analytic_refs: []
+mitre_created: "2021-10-20T15:05:19.273Z"
+mitre_data_components: []
+mitre_deprecated: false
+mitre_domain: "enterprise-attack"
+mitre_id: "DC0040"
+mitre_log_source_references: []
+mitre_log_sources:
+  -
+    channel: "None"
+    name: "File"
+  -
+    channel: "unlink/unlinkat on service binaries or data targets"
+    name: "auditd:SYSCALL"
+  -
+    channel: "file deletion"
+    name: "auditd:SYSCALL"
+  -
+    channel: "file_events"
+    name: "macos:osquery"
+  -
+    channel: "shell history"
+    name: "esxi:shell"
+  -
+    channel: "EventCode=23"
+    name: "WinEventLog:Sysmon"
+  -
+    channel: "PATH"
+    name: "auditd:SYSCALL"
+  -
+    channel: "/var/log/shell.log"
+    name: "esxi:shell"
+  -
+    channel: "delete action"
+    name: "esxi:hostd"
+  -
+    channel: "unlink, unlinkat, openat, write"
+    name: "auditd:SYSCALL"
+  -
+    channel: "exec rm -rf|dd if=/dev|srm|file unlink"
+    name: "macos:unifiedlog"
+  -
+    channel: "unlink, unlinkat, rmdir"
+    name: "auditd:SYSCALL"
+  -
+    channel: "unlink, rename, open"
+    name: "auditd:SYSCALL"
+  -
+    channel: "EventCode=23"
+    name: "linux:Sysmon"
+  -
+    channel: "unlink, fs_delete"
+    name: "fs:fsusage"
+  -
+    channel: "container file operations"
+    name: "docker:daemon"
+  -
+    channel: "rm, clearlogs, logrotate"
+    name: "esxi:hostd"
+  -
+    channel: "Datastore file operations"
+    name: "esxi:hostd"
+  -
+    channel: "CREATE, DELETE, WRITE: Stored data manipulation attempts by unauthorized processes"
+    name: "macos:osquery"
+  -
+    channel: "unlink/unlinkat"
+    name: "auditd:SYSCALL"
+  -
+    channel: "Windows Backup Catalog deletion or catalog corruption"
+    name: "WinEventLog:Microsoft-Windows-Backup"
+  -
+    channel: "/etc/fstab, /etc/systemd/*"
+    name: "auditd:CONFIG_CHANGE"
+  -
+    channel: "application deletes, alters, renames, relocates, or suppresses local artifacts relevant to detection, including files, hidden media, compromise markers, or app-local evidence, before later continued execution or transfer"
+    name: "MobileEDR:telemetry"
+  -
+    channel: "application deletes package files, cleanup artifacts, or app-local state immediately before disappearance from installed inventory or runtime"
+    name: "MobileEDR:telemetry"
+  -
+    channel: "application deletes, truncates, or removes user, operational, or evidence-bearing files after prior access or staging and before later continued execution or communication"
+    name: "MobileEDR:telemetry"
+mitre_mitigations: []
+mitre_modified: "2026-04-23T18:19:16.114Z"
+mitre_mutable_elements: []
+mitre_platforms: []
+mitre_revoked: false
+mitre_stix_id: "x-mitre-data-component--e905dad2-00d6-477c-97e8-800427abd0e8"
+mitre_tactic_ids: []
+mitre_tactics: []
+mitre_type: "x-mitre-data-component"
+mitre_url: "https://attack.mitre.org/datacomponents/DC0040"
+mitre_version: ""
+module: "mitre"
+object_type: "data_component"
+related_canonical_ids:
+  - "mitre:analytic:AN0062"
+  - "mitre:analytic:AN0114"
+  - "mitre:analytic:AN0115"
+  - "mitre:analytic:AN0116"
+  - "mitre:analytic:AN0392"
+  - "mitre:analytic:AN0393"
+  - "mitre:analytic:AN0395"
+  - "mitre:analytic:AN0411"
+  - "mitre:analytic:AN0412"
+  - "mitre:analytic:AN0413"
+  - "mitre:analytic:AN0416"
+  - "mitre:analytic:AN0467"
+  - "mitre:analytic:AN0469"
+  - "mitre:analytic:AN0470"
+  - "mitre:analytic:AN0520"
+  - "mitre:analytic:AN0521"
+  - "mitre:analytic:AN0522"
+  - "mitre:analytic:AN0523"
+  - "mitre:analytic:AN0524"
+  - "mitre:analytic:AN0555"
+  - "mitre:analytic:AN0557"
+  - "mitre:analytic:AN0737"
+  - "mitre:analytic:AN0738"
+  - "mitre:analytic:AN0739"
+  - "mitre:analytic:AN0933"
+  - "mitre:analytic:AN0934"
+  - "mitre:analytic:AN1216"
+  - "mitre:analytic:AN1438"
+  - "mitre:analytic:AN1472"
+  - "mitre:data_component:DC0040"
+related_mitre_ids:
+  - "DC0040"
+related_pages: []
+relationships: []
+source_name: "MITRE ATT&CK Enterprise"
+source_retrieved_at: "2026-05-04T08:12:44.163959+00:00"
+source_sha256: "df520ea0775a57db7bff760145b02fed89290802913e056b7ed5970b02f3626a"
+source_url: "https://attack.mitre.org/datacomponents/DC0040"
+source_version: ""
+tags:
+  - "attackstack"
+  - "kb"
+  - "mitre"
+  - "data_component"
+title: "File Deletion"
+unsafe_content_notes: []
+unsafe_content_removed: false
+version: "3.0"
+ws_path: "ws/mitre/data-components/DC0040-file-deletion.md"
+---
+
+<!-- GENERATED BY ATTACKSTACK. DO NOT EDIT THIS FILE DIRECTLY. USE ws/ NOTES INSTEAD. -->
+
+> [!info]+ Description
+> Refers to events where files are removed from a system or storage device. These events can indicate legitimate housekeeping activities or malicious actions such as attackers attempting to cover their tracks. Monitoring file deletions helps organizations identify unauthorized or suspicious activities.
+
+![[ws/mitre/data-components/DC0040-file-deletion]]
+
+> [!example]- analytics
+> - MITRE ATT&CK Analytics
+>   - [[kb/mitre/analytics/AN0062-analytic-0062|AN0062 - Adversary executes systemctl or service stop targeting high-value services (e.g., mysql, sshd), possibly followed by rm or shred against data stores. Behavioral chain: sudo/su u...]]
+>     - Log Sources
+>       - auditd:SYSCALL - execve of systemctl or service stop
+>       - auditd:SYSCALL - unlink/unlinkat on service binaries or data targets
+>       - linux:syslog - service stopped messages
+>     - Mutable Elements
+>       - TimeWindow - Window between service stop and suspicious file deletion
+>       - ExecUser - Username or UID executing service stop command
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0041-service-metadata|Service Metadata]]
+>   - [[kb/mitre/analytics/AN0114-analytic-0114|AN0114 - Detects removal of persistence artifacts such as crontab entries, systemd service units, and malicious user accounts through commands like `crontab -r`, `rm /etc/systemd/system/...]]
+>     - Log Sources
+>       - auditd:SYSCALL - execve
+>       - auditd:SYSCALL - file deletion
+>     - Mutable Elements
+>       - ServicePathMatch - Targets suspicious or orphaned unit files in /etc/systemd/system/
+>       - CronUserScope - Focus on crontab activity from root or uncommon users
+>       - UserDeletionActivity - Looks for userdel or passwd deletion
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0115-analytic-0115|AN0115 - Detects deletion of launch agents (~/Library/LaunchAgents/) and launch daemons (/Library/LaunchDaemons/), especially after suspicious process execution or when tied to known per...]]
+>     - Log Sources
+>       - macos:unifiedlog - log stream
+>       - macos:osquery - file_events
+>     - Mutable Elements
+>       - LaunchDaemonPath - Common plist file paths for persistence: ~/Library/LaunchAgents/*.plist
+>       - CorrelatedProcessImage - Ties deletion to parent process (e.g., suspicious AppleScript runner)
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0064-command-execution|Command Execution]]
+>   - [[kb/mitre/analytics/AN0116-analytic-0116|AN0116 - Detects adversary removal of persistence implants (e.g., rc.local entries or crontab injections) via CLI (`rm`, `sed`, `crontab -r`) and deletion of startup or management scripts.]]
+>     - Log Sources
+>       - esxi:vmkernel - /var/log/vmkernel.log
+>       - esxi:shell - shell history
+>     - Mutable Elements
+>       - ScriptRemovalPath - e.g., /etc/rc.local, /etc/init.d/custom.sh
+>       - StartupEntryClearance - Wipe or truncate of persistence locations
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0064-command-execution|Command Execution]]
+>   - [[kb/mitre/analytics/AN0392-analytic-0392|AN0392 - Detects adversary behavior deleting artifacts (e.g., dropped payloads, evidence files) using native or external utilities (e.g., del, erase, SDelete). Detects deletion events co...]]
+>     - Log Sources
+>       - WinEventLog:Sysmon - EventCode=23
+>       - WinEventLog:Security - EventCode=4663, 4670, 4656
+>       - WinEventLog:PowerShell - EventCode=4103, 4104, 4105, 4106
+>     - Mutable Elements
+>       - TimeWindow - Defines correlation window after suspicious binary execution or login session.
+>       - FilePathPattern - Focuses on deletion of temp files, malware staging dirs, or known indicators.
+>       - UserContext - Privilege level or impersonated user deleting sensitive files.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0055-file-access|File Access]]
+>       - [[kb/mitre/data-components/DC0064-command-execution|Command Execution]]
+>   - [[kb/mitre/analytics/AN0393-analytic-0393|AN0393 - Detects deletion of suspicious files (e.g., payloads, temp exes, scripts) via `rm`, `unlink`, or secure deletion tools like `shred`, especially when performed by unexpected user...]]
+>     - Log Sources
+>       - auditd:SYSCALL - PATH
+>       - auditd:SYSCALL - execve
+>     - Mutable Elements
+>       - PathRegex - Pattern matching known attacker staging directories or hidden file paths.
+>       - TimeWindow - Deletion shortly after process execution or privilege escalation.
+>       - SecureDeletionTool - Uncommon presence or use of `shred`, `wipe`, or `srm`.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0395-analytic-0395|AN0395 - Detects manual or scripted removal of logs, artifacts, or malware droppings via `rm` or PowerCLI in ESXi shell. Focus on deletions from /tmp/, /var/core/, or /scratch.]]
+>     - Log Sources
+>       - esxi:shell - /var/log/shell.log
+>     - Mutable Elements
+>       - LogFilePath - Match deletion actions in system-critical locations or malware drop zones.
+>       - TimeWindow - Typically follows suspicious admin login or unexpected shell session.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0411-analytic-0411|AN0411 - Adversary spawns command-line tools (e.g., del, cipher /w, SDelete) or scripts to recursively delete or overwrite user/system files. This may be correlated with abnormal file IO...]]
+>     - Log Sources
+>       - WinEventLog:Sysmon - EventCode=1
+>       - WinEventLog:Sysmon - EventCode=11
+>       - WinEventLog:Sysmon - EventCode=23
+>     - Mutable Elements
+>       - TargetFilename - Filter file deletion activity to sensitive locations (e.g., %System32%, Documents, DB paths).
+>       - ProcessCommandLine - Tune for aggressive overwrite flags (e.g., /w, /q, /s) or temp file overwrites.
+>       - VolumeThreshold - Threshold of unique file deletions or modifications within time window.
+>       - TimeWindow - Correlate rapid file delete/overwrite behavior from same process/user.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>       - [[kb/mitre/data-components/DC0039-file-creation|File Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0412-analytic-0412|AN0412 - Massive recursive deletions or overwrites via `rm -rf`, `shred`, `dd`, or wiper binaries. May include unlink syscalls, deletion of known config/data paths, or sequential overwri...]]
+>     - Log Sources
+>       - auditd:SYSCALL - unlink, unlinkat, openat, write
+>       - auditd:SYSCALL - execve
+>     - Mutable Elements
+>       - ExecutablePath - Focus on binaries like shred, dd, wipe, custom wipers, or bash execution chains.
+>       - DeletedPathPattern - Tune for critical mount points or home/data directories.
+>       - SyscallBurstRate - Rate of unlink/unlinkat syscalls to indicate mass deletion in a short period.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0413-analytic-0413|AN0413 - Destruction via `rm -rf`, overwrite with `dd` or `srm`, often executed by script in /tmp or /private/tmp, may also involve file overwrite to political or decoy image data.]]
+>     - Log Sources
+>       - macos:unifiedlog - exec rm -rf|dd if=/dev|srm|file unlink
+>       - macos:unifiedlog - process.*exit.*code
+>     - Mutable Elements
+>       - CommandPattern - Focus on high-risk patterns in temporary directories or key system paths.
+>       - EntropyChangeRate - Optional anomaly detection on overwritten files with high-entropy payloads.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0033-process-termination|Process Termination]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0416-analytic-0416|AN0416 - Container process executes destructive file operations inside volume mounts or host paths. Includes `rm -rf /mnt/volumes/`, container breakout followed by host deletion attempts.]]
+>     - Log Sources
+>       - auditd:SYSCALL - unlink, unlinkat, rmdir
+>       - docker:events - container exec rm|container stop --force
+>     - Mutable Elements
+>       - MountPoint - Identify when deletions occur inside persistent or shared volume paths.
+>       - ContainerImage - Correlate destructive behavior with unknown or untrusted container sources.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0064-command-execution|Command Execution]]
+>   - [[kb/mitre/analytics/AN0467-analytic-0467|AN0467 - Detects adversary behavior clearing command history via `history -c`, deletion or modification of ~/.bash_history, or manipulation of the HISTFILE environment variable post-login.]]
+>     - Log Sources
+>       - auditd:SYSCALL - execve
+>       - auditd:SYSCALL - PATH
+>     - Mutable Elements
+>       - TimeWindow - Detect shell history clearing shortly after login or command execution.
+>       - UserContext - Elevated shell sessions (e.g., root or sudo) without command history may be more suspicious.
+>       - HistoryFilePath - Bash/Zsh history file paths (e.g., ~/.bash_history, ~/.zsh_history).
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0469-analytic-0469|AN0469 - Detects PowerShell `Clear-History` invocation or deletion of `ConsoleHost_history.txt` to erase past PowerShell session history.]]
+>     - Log Sources
+>       - WinEventLog:PowerShell - EventCode=4103, 4104, 4105, 4106
+>       - WinEventLog:Sysmon - EventCode=23
+>       - WinEventLog:Security - EventCode=4663, 4670, 4656
+>     - Mutable Elements
+>       - HistoryFilePath - Path to PSReadLine file, typically in APPDATA.
+>       - UserContext - User account or role performing deletion (e.g., low-priv user deleting history).
+>       - CommandPattern - Support detection of `Clear-History` and variations.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0061-file-modification|File Modification]]
+>       - [[kb/mitre/data-components/DC0064-command-execution|Command Execution]]
+>   - [[kb/mitre/analytics/AN0470-analytic-0470|AN0470 - Detects modification or truncation of `/var/log/shell.log` used to persist ESXi shell command history. Especially suspicious shortly after login or config changes.]]
+>     - Log Sources
+>       - esxi:shell - /var/log/shell.log
+>     - Mutable Elements
+>       - LogFilePath - Path to shell command history on ESXi.
+>       - TimeWindow - Time range post-login or privileged escalation.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0520-analytic-0520|AN0520 - Monitors sequences involving deletion/modification of logs, registry keys, scheduled tasks, or prefetch files following suspicious process activity or elevated access escalation.]]
+>     - Log Sources
+>       - WinEventLog:Sysmon - EventCode=23
+>       - WinEventLog:Security - EventCode=1102
+>       - WinEventLog:Sysmon - EventCode=13, 14
+>     - Mutable Elements
+>       - TimeWindow - Correlate indicator removal within X mins after persistence/setup activities
+>       - TargetFilePathPattern - Customize detection to log file paths or common registry hives
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0038-application-log-content|Application Log Content]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0063-windows-registry-key-modification|Windows Registry Key Modification]]
+>   - [[kb/mitre/analytics/AN0521-analytic-0521|AN0521 - Detects deletion or overwriting of bash history, syslog, audit logs, and .ssh metadata following privilege elevation or suspicious process spawning.]]
+>     - Log Sources
+>       - auditd:SYSCALL - unlink, rename, open
+>       - linux:cli - cleared or truncated .bash_history
+>     - Mutable Elements
+>       - MonitoredPaths - Adjust based on syslog/auditd file paths (/var/log/messages, /var/log/audit/audit.log)
+>       - UserContext - Scope to root/sudo usage or anomalous user behavior
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0038-application-log-content|Application Log Content]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0522-analytic-0522|AN0522 - Detects clearing of unified logs, deletion of plist files tied to persistence, and manipulation of Terminal history after initial execution.]]
+>     - Log Sources
+>       - macos:unifiedlog - log stream cleared or truncated
+>       - fs:fsusage - unlink, fs_delete
+>       - macos:osquery - File modifications in ~/Library/Preferences/
+>     - Mutable Elements
+>       - PlistTargetPaths - Define which plist paths relate to LaunchAgents or LaunchDaemons
+>       - ExecutionChainDepth - Allow tuning for multi-process persistence chains
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0038-application-log-content|Application Log Content]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0061-file-modification|File Modification]]
+>   - [[kb/mitre/analytics/AN0523-analytic-0523|AN0523 - Monitors tampering with audit logs, volumes, or mounted storage often used for side-channel logging (e.g., /var/log inside containers) post-compromise.]]
+>     - Log Sources
+>       - docker:daemon - container file operations
+>       - ebpf:syscalls - Unexpected container volume unmount + file deletion
+>     - Mutable Elements
+>       - LogMountPaths - Tune based on how logs are exported (bind-mount, overlay)
+>       - ContainerLabelScope - Limit detection to suspicious containers or runtime classes
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0059-file-metadata|File Metadata]]
+>   - [[kb/mitre/analytics/AN0524-analytic-0524|AN0524 - Tracks suspicious use of ESXi shell commands or PowerCLI to delete logs, rotate system files, or tamper with hostd/vpxa history.]]
+>     - Log Sources
+>       - esxi:hostd - rm, clearlogs, logrotate
+>     - Mutable Elements
+>       - LogSourceType - Tune per vCenter, vSphere, ESXi CLI telemetry collection
+>       - LogPathPattern - Target specific high-value log paths (e.g., /var/log/hostd.log)
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0555-analytic-0555|AN0555 - Identify unauthorized creation, deletion, or modification of business-critical stored data such as Office documents, database files, and log archives. Detect anomalous processes...]]
+>     - Log Sources
+>       - WinEventLog:Sysmon - EventCode=11
+>       - WinEventLog:Sysmon - EventCode=23
+>       - WinEventLog:Sysmon - EventCode=15
+>       - WinEventLog:Security - EventCode=4663, 4670, 4656
+>     - Mutable Elements
+>       - MonitoredDirectories - Paths to sensitive stored data files such as database directories or email archives.
+>       - AuthorizedProcesses - List of legitimate processes expected to create, delete, or modify stored data.
+>       - TimeWindow - Threshold for correlating multiple suspicious file operations within a short period.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0039-file-creation|File Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0059-file-metadata|File Metadata]]
+>       - [[kb/mitre/data-components/DC0061-file-modification|File Modification]]
+>   - [[kb/mitre/analytics/AN0557-analytic-0557|AN0557 - Monitor sensitive data files such as plist-based storage, mail archives, or Office files for unexpected modifications. Detect anomalous processes modifying stored data outside e...]]
+>     - Log Sources
+>       - macos:unifiedlog - Unexpected creation or modification of stored data files in protected directories
+>       - macos:osquery - CREATE, DELETE, WRITE: Stored data manipulation attempts by unauthorized processes
+>     - Mutable Elements
+>       - FileIntegrityBaseline - Baseline hash values or metadata for stored data files to detect manipulation.
+>       - AllowedEditors - Whitelisted applications permitted to update stored data (e.g., Outlook, MySQL).
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0061-file-modification|File Modification]]
+>   - [[kb/mitre/analytics/AN0737-analytic-0737|AN0737 - Detects mailbox manipulation or deletion via PowerShell (e.g., Remove-MailboxExportRequest), file deletion from Outlook data stores (Unistore.db), or tampering with quarantined...]]
+>     - Log Sources
+>       - WinEventLog:PowerShell - EventCode=4103, 4104, 4105, 4106
+>       - WinEventLog:Sysmon - EventCode=23
+>       - WinEventLog:Security - EventCode=4663, 4670, 4656
+>       - m365:exchange - Transport Rule Modification
+>     - Mutable Elements
+>       - MailstorePath - Outlook files in AppData\Local\Comms\Unistore\data
+>       - TransportRuleNames - Target suspicious rule changes (e.g., header removal)
+>       - PowerShellCommandMatch - Regex match on `Remove-MailboxExportRequest` and similar Exchange cmdlets
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0038-application-log-content|Application Log Content]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0061-file-modification|File Modification]]
+>       - [[kb/mitre/data-components/DC0064-command-execution|Command Execution]]
+>   - [[kb/mitre/analytics/AN0738-analytic-0738|AN0738 - Detects the use of mail utilities like `mail` or `mailx` to delete mailbox content, or file-level deletion of inbox files from `/var/spool/mail/` or `/var/mail/` following suspi...]]
+>     - Log Sources
+>       - auditd:SYSCALL - execve
+>       - auditd:SYSCALL - unlink/unlinkat
+>     - Mutable Elements
+>       - MailFolderPath - Common inbox file locations like /var/spool/mail/, /var/mail/
+>       - CommandPattern - Usage of mailx or echo piped to mail followed by deletion
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN0739-analytic-0739|AN0739 - Detects removal of Apple Mail artifacts via AppleScript or direct deletion of mailbox content in ~/Library/Mail/, especially when preceded by Remote Login or C2-related API access.]]
+>     - Log Sources
+>       - macos:unifiedlog - log stream
+>       - macos:osquery - file_events
+>     - Mutable Elements
+>       - ScriptCommandMatch - AppleScript references to Mail.app and delete commands
+>       - LibraryPathMatch - Files within ~/Library/Mail/V*/ folders
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0064-command-execution|Command Execution]]
+>   - [[kb/mitre/analytics/AN0933-analytic-0933|AN0933 - Process chains that use native utilities (vssadmin, wbadmin, diskshadow, bcdedit, REAgentC, wmic) with arguments to delete shadow copies, disable recovery, or remove backup cata...]]
+>     - Log Sources
+>       - WinEventLog:Sysmon - EventCode=1
+>       - WinEventLog:Microsoft-Windows-Backup - Windows Backup Catalog deletion or catalog corruption
+>       - WinEventLog:System - Service stopped or RecoveryDisabled set via REAgentC
+>       - WinEventLog:Sysmon - EventCode=13, 14
+>     - Mutable Elements
+>       - TimeWindow - Used to track rapid recovery feature changes over short intervals
+>       - CommandLinePattern - Can be tuned to catch variations in destructive flags (/all, /quiet, -delete)
+>       - ParentProcessContext - Tune based on common parent-child chains (e.g., powershell → diskshadow)
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0041-service-metadata|Service Metadata]]
+>       - [[kb/mitre/data-components/DC0063-windows-registry-key-modification|Windows Registry Key Modification]]
+>   - [[kb/mitre/analytics/AN0934-analytic-0934|AN0934 - Shell utilities or scripts deleting `/etc/systemd/system/rescue.target`, `/etc/fstab` backups, or `/boot/efi` partitions; chattr used to block snapshot auto-recovery]]
+>     - Log Sources
+>       - auditd:SYSCALL - chattr, rm, shred, dd run on recovery directories or partitions
+>       - auditd:CONFIG_CHANGE - /etc/fstab, /etc/systemd/*
+>     - Mutable Elements
+>       - WatchedFilePaths - Modify to include specific OS backup configs or LVM snapshots
+>       - ShellProcessUser - Restrict detection to root or sudo users
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>       - [[kb/mitre/data-components/DC0064-command-execution|Command Execution]]
+>   - [[kb/mitre/analytics/AN1216-analytic-1216|AN1216 - Detects the relocation of malicious executables via copy/move actions across suspicious folders (e.g., from Downloads to System32), followed by deletion of the original source o...]]
+>     - Log Sources
+>       - WinEventLog:Sysmon - EventCode=11
+>       - WinEventLog:Sysmon - EventCode=23
+>     - Mutable Elements
+>       - SuspiciousTargetPathRegex - Patterns like \Windows\*, \System32\*, or temp+execution directories
+>       - TimeWindow - Correlate copy+rename+delete chains within 5-minute window
+>       - FileExtensionFilter - Limit to .exe, .dll, .js, .bat unless context suggests otherwise
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0039-file-creation|File Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN1438-analytic-1438|AN1438 - Detects log-clearing behavior by correlating suspicious command execution targeting log files under /var/log/, anomalous deletions or truncations of system logs, and unusual chi...]]
+>     - Log Sources
+>       - auditd:SYSCALL - execve
+>       - auditd:SYSCALL - PATH
+>     - Mutable Elements
+>       - TimeWindow - The time window used to correlate log file interaction and suspicious command execution.
+>       - LogFilePathPattern - Regex pattern used to match monitored log file paths (e.g., /var/log/auth.log).
+>       - UserContext - User or group (e.g., root) that should trigger higher severity detection.
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+>   - [[kb/mitre/analytics/AN1472-analytic-1472|AN1472 - Detects behavioral sequence where an adversary gains elevated privileges and clears event logs using native binaries (e.g., wevtutil), PowerShell, or direct file deletion of .ev...]]
+>     - Log Sources
+>       - WinEventLog:Security - EventCode=1102
+>       - WinEventLog:Sysmon - EventCode=1
+>       - WinEventLog:Sysmon - EventCode=23
+>     - Mutable Elements
+>       - TimeWindow - Time range between log-clearing command and 1102 event; tunable to reduce false positives
+>       - UserContext - Filter by admin/elevated users; allow tuning to detect abuse of high-privilege accounts
+>       - CommandLinePattern - Match common variations of log-clearing commands like `Remove-EventLog`, `wevtutil cl`
+>       - TargetLogName - Scope detection to Security, System, Application, or custom logs based on environment
+>     - Data Components
+>       - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>       - [[kb/mitre/data-components/DC0038-application-log-content|Application Log Content]]
+>       - [[kb/mitre/data-components/DC0040-file-deletion|File Deletion]]
+
+> [!cite]- metadata
+> **Source:** MITRE ATT&CK Enterprise
+> **Log Sources:**
+> - File - None
+> - auditd:SYSCALL - unlink/unlinkat on service binaries or data targets
+> - auditd:SYSCALL - file deletion
+> - macos:osquery - file_events
+> - esxi:shell - shell history
+> - WinEventLog:Sysmon - EventCode=23
+> - auditd:SYSCALL - PATH
+> - esxi:shell - /var/log/shell.log
+> - esxi:hostd - delete action
+> - auditd:SYSCALL - unlink, unlinkat, openat, write
+> - macos:unifiedlog - exec rm -rf|dd if=/dev|srm|file unlink
+> - auditd:SYSCALL - unlink, unlinkat, rmdir
+> - auditd:SYSCALL - unlink, rename, open
+> - linux:Sysmon - EventCode=23
+> - fs:fsusage - unlink, fs_delete
+> - docker:daemon - container file operations
+> - esxi:hostd - rm, clearlogs, logrotate
+> - esxi:hostd - Datastore file operations
+> - macos:osquery - CREATE, DELETE, WRITE: Stored data manipulation attempts by unauthorized processes
+> - auditd:SYSCALL - unlink/unlinkat
+> - WinEventLog:Microsoft-Windows-Backup - Windows Backup Catalog deletion or catalog corruption
+> - auditd:CONFIG_CHANGE - /etc/fstab, /etc/systemd/*
+> - MobileEDR:telemetry - application deletes, alters, renames, relocates, or suppresses local artifacts relevant to detection, including files, hidden media, compromise markers, or app-local evidence, before later continued execution or transfer
+> - MobileEDR:telemetry - application deletes package files, cleanup artifacts, or app-local state immediately before disappearance from installed inventory or runtime
+> - MobileEDR:telemetry - application deletes, truncates, or removes user, operational, or evidence-bearing files after prior access or staging and before later continued execution or communication
+>
+> **References:**
+> - https://attack.mitre.org/datacomponents/DC0040

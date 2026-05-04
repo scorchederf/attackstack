@@ -1,0 +1,240 @@
+---
+aliases:
+  - "Steal Application Access Token"
+  - "T1528"
+canonical_id: "mitre:technique:T1528"
+contains_code: false
+contains_offensive_content: false
+content_safety: "documentation_only"
+contributors:
+  - "Suzy Schapperle - Microsoft Azure Red Team"
+  - "Shailesh Tiwary (Indian Army)"
+  - "Mark Wee"
+  - "Jeff Sakowicz, Microsoft Identity Developer Platform Services (IDPM Services)"
+  - "Saisha Agrawal, Microsoft Threat Intelligent Center (MSTIC)"
+  - "Ram Pliskin, Microsoft Azure Security Center"
+  - "Jack Burns, HubSpot"
+  - "Arun Seelagan, CISA"
+  - "Eliraz Levi, Hunters Security"
+  - "Alon Klayman, Hunters Security"
+execution_allowed: false
+external_images_cached: false
+external_references:
+  -
+    external_id: "T1528"
+    source_name: "mitre-attack"
+    url: "https://attack.mitre.org/techniques/T1528"
+  -
+    external_id: ""
+    source_name: "Amnesty OAuth Phishing Attacks, August 2019"
+    url: "https://www.amnesty.org/en/latest/research/2019/08/evolving-phishing-attacks-targeting-journalists-and-human-rights-defenders-from-the-middle-east-and-north-africa/"
+  -
+    external_id: ""
+    source_name: "SpecterOps Managed Identity 2022"
+    url: "https://posts.specterops.io/managed-identity-attack-paths-part-1-automation-accounts-82667d17187a?gi=6a9daedade1c"
+  -
+    external_id: ""
+    source_name: "Auth0 Understanding Refresh Tokens"
+    url: "https://auth0.com/learn/refresh-tokens"
+  -
+    external_id: ""
+    source_name: "Auth0 - Why You Should Always Use Access Tokens to Secure APIs Sept 2019"
+    url: "https://auth0.com/blog/why-should-use-accesstokens-to-secure-an-api/"
+  -
+    external_id: ""
+    source_name: "Cider Security Top 10 CICD Security Risks"
+    url: "https://web.archive.org/web/20220316130828/https://www.cidersecurity.io/top-10-cicd-security-risks/"
+  -
+    external_id: ""
+    source_name: "Trend Micro Pawn Storm OAuth 2017"
+    url: "https://blog.trendmicro.com/trendlabs-security-intelligence/pawn-storm-abuses-open-authentication-advanced-social-engineering-attacks"
+  -
+    external_id: ""
+    source_name: "Kubernetes Service Accounts"
+    url: "https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/"
+  -
+    external_id: ""
+    source_name: "Entra Managed Identities 2025"
+    url: "https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-use-vm-token"
+  -
+    external_id: ""
+    source_name: "Microsoft - Azure AD Identity Tokens - Aug 2019"
+    url: "https://docs.microsoft.com/en-us/azure/active-directory/develop/access-tokens"
+  -
+    external_id: ""
+    source_name: "Microsoft - Azure AD App Registration - May 2019"
+    url: "https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app"
+  -
+    external_id: ""
+    source_name: "Microsoft - OAuth Code Authorization flow - June 2019"
+    url: "https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow"
+  -
+    external_id: ""
+    source_name: "Microsoft Identity Platform Protocols May 2019"
+    url: "https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-protocols"
+generated: true
+generated_at: "2026-05-04T08:12:46.337127+00:00"
+generated_by: "attackstack"
+generator_version: "0.1.0"
+html_sanitized: true
+kb_path: "kb/mitre/techniques/T1528-steal-application-access-token.md"
+mitre_analytic_refs: []
+mitre_created: "2019-09-04T15:54:25.684Z"
+mitre_data_components: []
+mitre_deprecated: false
+mitre_domain: "enterprise-attack"
+mitre_id: "T1528"
+mitre_log_source_references: []
+mitre_log_sources: []
+mitre_mitigations: []
+mitre_modified: "2025-10-24T17:49:04.660Z"
+mitre_mutable_elements: []
+mitre_platforms:
+  - "Containers"
+  - "IaaS"
+  - "Identity Provider"
+  - "Office Suite"
+  - "SaaS"
+mitre_revoked: false
+mitre_stix_id: "attack-pattern--890c9858-598c-401d-a4d5-c67ebcdd703a"
+mitre_tactic_ids:
+  - "TA0006"
+mitre_tactics:
+  - "credential-access"
+mitre_type: "attack-pattern"
+mitre_url: "https://attack.mitre.org/techniques/T1528"
+mitre_version: ""
+module: "mitre"
+object_type: "technique"
+related_canonical_ids:
+  - "mitre:detection_strategy:DET0515"
+  - "mitre:mitigation:M1017"
+  - "mitre:mitigation:M1018"
+  - "mitre:mitigation:M1021"
+  - "mitre:mitigation:M1047"
+  - "mitre:technique:T1528"
+  - "mitre:tool:S0677"
+  - "mitre:tool:S0683"
+  - "mitre:tool:S9009"
+related_mitre_ids:
+  - "T1528"
+related_pages: []
+relationships: []
+source_name: "MITRE ATT&CK Enterprise"
+source_retrieved_at: "2026-05-04T08:12:44.163959+00:00"
+source_sha256: "df520ea0775a57db7bff760145b02fed89290802913e056b7ed5970b02f3626a"
+source_url: "https://attack.mitre.org/techniques/T1528"
+source_version: ""
+tags:
+  - "attackstack"
+  - "kb"
+  - "mitre"
+  - "technique"
+title: "Steal Application Access Token"
+unsafe_content_notes: []
+unsafe_content_removed: false
+version: "1.5"
+ws_path: "ws/mitre/techniques/T1528-steal-application-access-token.md"
+---
+
+<!-- GENERATED BY ATTACKSTACK. DO NOT EDIT THIS FILE DIRECTLY. USE ws/ NOTES INSTEAD. -->
+
+> [!info]+ Description
+> Adversaries can steal application access tokens as a means of acquiring credentials to access remote systems and resources.
+>
+> Application access tokens are used to make authorized API requests on behalf of a user or service and are commonly used as a way to access resources in cloud and container-based applications and software-as-a-service (SaaS).([Auth0 - Why You Should Always Use Access Tokens to Secure APIs Sept 2019](https://auth0.com/blog/why-should-use-accesstokens-to-secure-an-api/))  Adversaries who steal account API tokens in cloud and containerized environments may be able to access data and perform actions with the permissions of these accounts, which can lead to privilege escalation and further compromise of the environment.
+>
+> For example, in Kubernetes environments, processes running inside a container may communicate with the Kubernetes API server using service account tokens. If a container is compromised, an adversary may be able to steal the container’s token and thereby gain access to Kubernetes API commands.([Kubernetes Service Accounts](https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/))  
+>
+> Similarly, instances within continuous-development / continuous-integration (CI/CD) pipelines will often use API tokens to authenticate to other services for testing and deployment.([Cider Security Top 10 CICD Security Risks](https://web.archive.org/web/20220316130828/https://www.cidersecurity.io/top-10-cicd-security-risks/)) If these pipelines are compromised, adversaries may be able to steal these tokens and leverage their privileges. 
+>
+> In Azure, an adversary who compromises a resource with an attached Managed Identity, such as an Azure VM, can request short-lived tokens through the Azure Instance Metadata Service (IMDS). These tokens can then facilitate unauthorized actions or further access to other Azure services, bypassing typical credential-based authentication.([Entra Managed Identities 2025](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-use-vm-token))([SpecterOps Managed Identity 2022](https://posts.specterops.io/managed-identity-attack-paths-part-1-automation-accounts-82667d17187a?gi=6a9daedade1c))
+>
+> Token theft can also occur through social engineering, in which case user action may be required to grant access. OAuth is one commonly implemented framework that issues tokens to users for access to systems. An application desiring access to cloud-based services or protected APIs can gain entry using OAuth 2.0 through a variety of authorization protocols. An example commonly-used sequence is Microsoft's Authorization Code Grant flow.([Microsoft Identity Platform Protocols May 2019](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-protocols))([Microsoft - OAuth Code Authorization flow - June 2019](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow)) An OAuth access token enables a third-party application to interact with resources containing user data in the ways requested by the application without obtaining user credentials. 
+>  
+> Adversaries can leverage OAuth authorization by constructing a malicious application designed to be granted access to resources with the target user's OAuth token.([Amnesty OAuth Phishing Attacks, August 2019](https://www.amnesty.org/en/latest/research/2019/08/evolving-phishing-attacks-targeting-journalists-and-human-rights-defenders-from-the-middle-east-and-north-africa/))([Trend Micro Pawn Storm OAuth 2017](https://blog.trendmicro.com/trendlabs-security-intelligence/pawn-storm-abuses-open-authentication-advanced-social-engineering-attacks)) The adversary will need to complete registration of their application with the authorization server, for example Microsoft Identity Platform using Azure Portal, the Visual Studio IDE, the command-line interface, PowerShell, or REST API calls.([Microsoft - Azure AD App Registration - May 2019](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)) Then, they can send a [[kb/mitre/techniques/T1566.002-spearphishing-link|Spearphishing Link]] to the target user to entice them to grant access to the application. Once the OAuth access token is granted, the application can gain potentially long-term access to features of the user account through [[kb/mitre/techniques/T1550.001-application-access-token|Application Access Token]].([Microsoft - Azure AD Identity Tokens - Aug 2019](https://docs.microsoft.com/en-us/azure/active-directory/develop/access-tokens))
+>
+> Application access tokens may function within a limited lifetime, limiting how long an adversary can utilize the stolen token. However, in some cases, adversaries can also steal application refresh tokens([Auth0 Understanding Refresh Tokens](https://auth0.com/learn/refresh-tokens)), allowing them to obtain new access tokens without prompting the user.
+
+![[ws/mitre/techniques/T1528-steal-application-access-token]]
+
+> [!danger]- attack
+> - MITRE ATT&CK Tools
+>   - [[kb/mitre/tools/aadinternals_s0677|AADInternals]]
+>   - [[kb/mitre/tools/peirates_s0683|Peirates]]
+>   - [[kb/mitre/tools/trufflehog_s9009|TruffleHog]]
+
+> [!info]- defend
+> - MITRE ATT&CK Mitigations
+>   - [[kb/mitre/mitigations/M1017-user-training|User Training]]
+>   - [[kb/mitre/mitigations/M1018-user-account-management|User Account Management]]
+>   - [[kb/mitre/mitigations/M1021-restrict-web-based-content|Restrict Web-Based Content]]
+>   - [[kb/mitre/mitigations/M1047-audit|Audit]]
+
+> [!example]- detect
+> - MITRE ATT&CK Detection Strategies
+>   - [[kb/mitre/detection-strategies/DET0515-detection-strategy-for-t1528-steal-application-access-token|Detection Strategy for T1528 - Steal Application Access Token]]
+>     - [[kb/mitre/analytics/AN1423-analytic-1423|AN1423 - Access and retrieval of container service account tokens followed by unauthorized API requests using those tokens to interact with the Kubernetes API server or internal services.]]
+>       - Log Sources
+>         - kubernetes:audit - GET or LIST requests to /var/run/secrets/kubernetes.io/serviceaccount/ followed by access to the Kubernetes API server
+>       - Mutable Elements
+>         - TimeWindow - Adjust based on how quickly tokens are expected to be used post-access
+>         - UserContext - Tuning for known service accounts that legitimately access the API
+>       - Data Components
+>         - [[kb/mitre/data-components/DC0055-file-access|File Access]]
+>     - [[kb/mitre/analytics/AN1424-analytic-1424|AN1424 - Token retrieval from instance metadata endpoints such as AWS IMDS or Azure IMDS, followed by API usage using the obtained token from non-standard applications.]]
+>       - Log Sources
+>         - AWS:CloudTrail - GetInstanceIdentityDocument or IMDSv2 token requests
+>         - AWS:CloudTrail - Use of temporary credentials issued from IMDS access
+>       - Mutable Elements
+>         - UserAgent - May need tuning for known automation tools versus unexpected curl usage
+>         - TimeWindow - Correlate retrieval and use of token within expected timeout window
+>       - Data Components
+>         - [[kb/mitre/data-components/DC0069-cloud-service-modification|Cloud Service Modification]]
+>         - [[kb/mitre/data-components/DC0083-cloud-service-enumeration|Cloud Service Enumeration]]
+>     - [[kb/mitre/analytics/AN1425-analytic-1425|AN1425 - Unusual OAuth app registration followed by user-granted OAuth tokens and subsequent high-privilege resource access via those tokens.]]
+>       - Log Sources
+>         - azure:audit - App registrations or consent grants by abnormal users or at unusual times
+>       - Mutable Elements
+>         - ConsentScope - Tunable based on risky or privileged scopes in the environment
+>         - AppUserRatio - Threshold of how many users have authorized a given app
+>       - Data Components
+>         - [[kb/mitre/data-components/DC0038-application-log-content|Application Log Content]]
+>     - [[kb/mitre/analytics/AN1426-analytic-1426|AN1426 - Use of OAuth tokens by third-party apps to access user mail, calendar, or SharePoint resources where the token was granted recently or via spearphishing.]]
+>       - Log Sources
+>         - m365:unified - App-only or delegated access patterns where client_id != known enterprise apps
+>       - Mutable Elements
+>         - ClientAppIDAllowList - Defenders may allow known app IDs, flag unknowns
+>         - AccessVolumeThreshold - Rate of resource access by a newly consented app
+>       - Data Components
+>         - [[kb/mitre/data-components/DC0025-cloud-storage-access|Cloud Storage Access]]
+>     - [[kb/mitre/analytics/AN1427-analytic-1427|AN1427 - Programmatic access to user content via stolen access tokens in platforms like Slack, GitHub, Google Workspace — especially from new IPs, apps, or excessive resource access.]]
+>       - Log Sources
+>         - saas:googleworkspace - Access via OAuth credentials with unusual scopes or from anomalous IPs
+>         - saas:slack - OAuth token use by unknown app client_id accessing private channels or files
+>       - Mutable Elements
+>         - GeoVelocity - Flag when token use appears across geographically distant logins
+>         - OAuthScopeSensitivity - Weight certain scopes (admin, file.read) as higher risk
+>       - Data Components
+>         - [[kb/mitre/data-components/DC0002-user-account-authentication|User Account Authentication]]
+>         - [[kb/mitre/data-components/DC0038-application-log-content|Application Log Content]]
+
+> [!cite]- metadata
+> **Source:** MITRE ATT&CK Enterprise
+> **Technique:** [[kb/mitre/techniques/T1528-steal-application-access-token|Steal Application Access Token]]
+> **Tactics:**
+> - [[kb/mitre/tactics/TA0006-credential-access|credential-access]]
+>
+> **References:**
+> - [Amnesty OAuth Phishing Attacks, August 2019](https://www.amnesty.org/en/latest/research/2019/08/evolving-phishing-attacks-targeting-journalists-and-human-rights-defenders-from-the-middle-east-and-north-africa/)
+> - [SpecterOps Managed Identity 2022](https://posts.specterops.io/managed-identity-attack-paths-part-1-automation-accounts-82667d17187a?gi=6a9daedade1c)
+> - [Auth0 Understanding Refresh Tokens](https://auth0.com/learn/refresh-tokens)
+> - [Auth0 - Why You Should Always Use Access Tokens to Secure APIs Sept 2019](https://auth0.com/blog/why-should-use-accesstokens-to-secure-an-api/)
+> - [Cider Security Top 10 CICD Security Risks](https://web.archive.org/web/20220316130828/https://www.cidersecurity.io/top-10-cicd-security-risks/)
+> - [Trend Micro Pawn Storm OAuth 2017](https://blog.trendmicro.com/trendlabs-security-intelligence/pawn-storm-abuses-open-authentication-advanced-social-engineering-attacks)
+> - [Kubernetes Service Accounts](https://kubernetes.io/docs/tasks/configure-pod-container/configure-service-account/)
+> - [Entra Managed Identities 2025](https://learn.microsoft.com/en-us/entra/identity/managed-identities-azure-resources/how-to-use-vm-token)
+> - [Microsoft - Azure AD Identity Tokens - Aug 2019](https://docs.microsoft.com/en-us/azure/active-directory/develop/access-tokens)
+> - [Microsoft - Azure AD App Registration - May 2019](https://docs.microsoft.com/en-us/azure/active-directory/develop/quickstart-register-app)
+> - [Microsoft - OAuth Code Authorization flow - June 2019](https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-oauth2-auth-code-flow)
+> - [Microsoft Identity Platform Protocols May 2019](https://docs.microsoft.com/en-us/azure/active-directory/develop/active-directory-v2-protocols)

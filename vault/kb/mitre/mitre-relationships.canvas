@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"mitre-root","type":"file","file":"kb/mitre/index.md","x":-280,"y":-520,"width":320,"height":120},
+		{"id":"tactics","type":"file","file":"kb/mitre/tactics/index.md","x":-280,"y":-320,"width":320,"height":120},
+		{"id":"techniques","type":"file","file":"kb/mitre/techniques/index.md","x":-280,"y":-120,"width":320,"height":120},
+		{"id":"technique-page","type":"text","text":"# Technique Page\n\nThe primary drill-down page for detection coverage.\n\nContains the detect section with detection strategies, analytics, log sources, mutable elements, and data components.","x":120,"y":-120,"width":360,"height":180},
+		{"id":"detection-strategies","type":"file","file":"kb/mitre/detection-strategies/index.md","x":600,"y":-240,"width":360,"height":140},
+		{"id":"detection-strategy-page","type":"text","text":"# Detection Strategy Page\n\nExplains what behavior is being detected.\n\nLinks to the analytics that implement the strategy.","x":1040,"y":-240,"width":340,"height":150},
+		{"id":"analytics","type":"file","file":"kb/mitre/analytics/index.md","x":600,"y":20,"width":360,"height":140},
+		{"id":"analytic-page","type":"text","text":"# Analytic Page\n\nConcrete detection implementation detail.\n\nContains log sources, mutable elements, and related data components.","x":1040,"y":20,"width":340,"height":150},
+		{"id":"data-components","type":"file","file":"kb/mitre/data-components/index.md","x":600,"y":280,"width":360,"height":140},
+		{"id":"data-component-page","type":"text","text":"# Data Component Page\n\nShows which analytics use this telemetry.\n\nUse this to understand detection coverage for a telemetry domain.","x":1040,"y":280,"width":340,"height":150},
+		{"id":"tools","type":"file","file":"kb/mitre/tools/index.md","x":-720,"y":-180,"width":320,"height":120},
+		{"id":"mitigations","type":"file","file":"kb/mitre/mitigations/index.md","x":-720,"y":20,"width":320,"height":120},
+		{"id":"click-path","type":"text","text":"# Click-Through Model\n\nDetection Strategies index -> Technique page -> detect section -> Detection Strategy -> Analytics -> Data Components\n\nAnalytics index -> Detection Strategy page -> Analytics details\n\nData Components index -> Data Component page -> related analytics","x":-280,"y":220,"width":560,"height":230}
+	],
+	"edges":[
+		{"id":"edge-root-tactics","fromNode":"mitre-root","fromSide":"bottom","toNode":"tactics","toSide":"top","label":"section"},
+		{"id":"edge-tactics-techniques","fromNode":"tactics","fromSide":"bottom","toNode":"techniques","toSide":"top","label":"organize"},
+		{"id":"edge-techniques-page","fromNode":"techniques","fromSide":"right","toNode":"technique-page","toSide":"left","label":"click through"},
+		{"id":"edge-technique-detection-strategies","fromNode":"technique-page","fromSide":"right","toNode":"detection-strategies","toSide":"left","label":"detect section"},
+		{"id":"edge-detection-strategy-page","fromNode":"detection-strategies","fromSide":"right","toNode":"detection-strategy-page","toSide":"left","label":"strategy detail"},
+		{"id":"edge-strategy-analytics","fromNode":"detection-strategy-page","fromSide":"bottom","toNode":"analytics","toSide":"right","label":"implemented by"},
+		{"id":"edge-analytics-page","fromNode":"analytics","fromSide":"right","toNode":"analytic-page","toSide":"left","label":"analytic detail"},
+		{"id":"edge-analytic-data-components","fromNode":"analytic-page","fromSide":"bottom","toNode":"data-components","toSide":"right","label":"uses telemetry"},
+		{"id":"edge-data-component-page","fromNode":"data-components","fromSide":"right","toNode":"data-component-page","toSide":"left","label":"telemetry detail"},
+		{"id":"edge-tools-techniques","fromNode":"tools","fromSide":"right","toNode":"techniques","toSide":"left","label":"used for"},
+		{"id":"edge-mitigations-techniques","fromNode":"mitigations","fromSide":"right","toNode":"techniques","toSide":"left","label":"mitigates"},
+		{"id":"edge-click-path-technique","fromNode":"click-path","fromSide":"top","toNode":"technique-page","toSide":"bottom","label":"navigation"}
+	]
+}

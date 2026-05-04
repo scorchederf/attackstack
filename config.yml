@@ -1,0 +1,61 @@
+project:
+  name: attackstack
+  generator_version: "0.1.0"
+
+paths:
+  vault: vault
+  kb: vault/kb
+  ws: vault/ws
+  assets: vault/assets
+  cache: .cache
+  logs: logs
+  templates: templates
+
+build:
+  clean_generated: true
+  preserve_workspace: true
+  write_reports: true
+  dry_run: false
+  fail_on_warning: false
+
+workspace:
+  create_directories: true
+  create_gitkeep: true
+  create_empty_notes: false
+
+templates:
+  allow_overrides: true
+  fail_on_missing_placeholders: true
+
+downloads:
+  allow_downloads: true
+  no_download: false
+  force_download: false
+  allowed_domains:
+    - raw.githubusercontent.com
+    - github.com
+    - codeload.github.com
+    - attack.mitre.org
+
+safety:
+  include_code_snippets: true
+  strip_unsafe_html: true
+  fail_on_unsafe_html: true
+  preserve_safe_html_fallback: true
+  cache_external_images: true
+  fail_on_unresolved_mitre_links: true
+  redact_snippets_in_logs: true
+
+limits:
+  max_source_file_mb: 50
+  max_download_mb: 25
+  max_markdown_page_kb: 500
+  max_image_mb: 10
+  max_filename_length: 120
+
+modules:
+  mitre:
+    enabled: true
+    order: 10
+    source_url: "https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json"
+    domain: enterprise-attack

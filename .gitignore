@@ -1,5 +1,32 @@
-.cache/
-logs/
+# Python
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.venv/
+venv/
+env/
 
+# Build and cache output
+.cache/
+logs/
+dist/
+build/
+*.egg-info/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local config overrides
+config.local.yml
+config.local.yaml
+.env

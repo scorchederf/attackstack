@@ -1,0 +1,14 @@
+# Obsidian workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/app.json
+.obsidian/appearance.json
+.obsidian/hotkeys.json
+
+# Obsidian cache/plugin state
+.obsidian/cache/
+.obsidian/plugins/*/data.json
+
+# System files
+.DS_Store
+Thumbs.db

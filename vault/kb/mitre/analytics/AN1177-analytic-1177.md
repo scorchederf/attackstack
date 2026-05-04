@@ -1,0 +1,188 @@
+---
+aliases:
+  - "AN1177"
+  - "Analytic 1177"
+canonical_id: "mitre:analytic:AN1177"
+contains_code: false
+contains_offensive_content: false
+content_safety: "documentation_only"
+contributors: []
+execution_allowed: false
+external_images_cached: false
+external_references:
+  -
+    external_id: "AN1177"
+    source_name: "mitre-attack"
+    url: "https://attack.mitre.org/detectionstrategies/DET0418#AN1177"
+generated: true
+generated_at: "2026-05-04T08:12:46.337127+00:00"
+generated_by: "attackstack"
+generator_version: "0.1.0"
+html_sanitized: true
+kb_path: "kb/mitre/analytics/AN1177-analytic-1177.md"
+mitre_analytic_refs: []
+mitre_created: "2025-10-21T15:10:28.402Z"
+mitre_data_components: []
+mitre_deprecated: false
+mitre_domain: "enterprise-attack"
+mitre_id: "AN1177"
+mitre_log_source_references:
+  -
+    channel: "EventCode=4688"
+    name: "WinEventLog:Security"
+    x_mitre_data_component_ref: "x-mitre-data-component--3d20385b-24ef-40e1-9f56-f39750379077"
+  -
+    channel: "EventCode=4663, 4670, 4656"
+    name: "WinEventLog:Security"
+    x_mitre_data_component_ref: "x-mitre-data-component--5b8b466b-2c81-4fe7-946f-d677a74ae3db"
+  -
+    channel: "EventCode=4663, 4656, 4658"
+    name: "WinEventLog:Security"
+    x_mitre_data_component_ref: "x-mitre-data-component--639e87f3-acb6-448a-9645-258f20da4bc5"
+  -
+    channel: "EventCode=11"
+    name: "WinEventLog:Sysmon"
+    x_mitre_data_component_ref: "x-mitre-data-component--2b3bfe19-d59a-460d-93bb-2f546adc2d2c"
+  -
+    channel: "EventCode=4103, 4104, 4105, 4106"
+    name: "WinEventLog:PowerShell"
+    x_mitre_data_component_ref: "x-mitre-data-component--685f917a-e95e-4ba0-ade1-c7d354dae6e0"
+  -
+    channel: "EventCode=5857, 5858, 5860, 5861"
+    name: "WinEventLog:WMI"
+    x_mitre_data_component_ref: "x-mitre-data-component--05645013-2fed-4066-8bdc-626b2e201dd4"
+mitre_log_sources: []
+mitre_mitigations: []
+mitre_modified: "2025-11-12T22:03:39.105Z"
+mitre_mutable_elements:
+  -
+    description: "Time window for correlating process creation (4688/sysmon 1) with DACL changes (4670) and subsequent access (4663) - default 300 seconds, adjust based on system performance and network latency"
+    field: "TemporalCorrelationWindow"
+  -
+    description: "Environment-specific critical directories requiring enhanced monitoring (e.g., C:\\Windows\\System32, C:\\Program Files, %USERPROFILE%\\AppData) - customize per organizational security requirements"
+    field: "SensitivePathWhitelist"
+  -
+    description: "User accounts and service accounts authorized to perform legitimate DACL modifications - update to reflect current administrative staff and automated processes"
+    field: "AuthorizedAdministratorAccounts"
+  -
+    description: "Regex patterns for detecting malicious intent in permission modification commands - tune to reduce false positives while maintaining detection efficacy"
+    field: "SuspiciousCommandLinePatterns"
+  -
+    description: "Time-based risk scoring modifier for permission changes occurring outside standard business hours - adjust based on organizational work patterns"
+    field: "BusinessHoursThreshold"
+  -
+    description: "Minimum PowerShell script block size for ACL-related content analysis - balance between detection coverage and log volume"
+    field: "PowerShellScriptBlockSizeThreshold"
+  -
+    description: "Statistical baseline for normal file access patterns post-permission change - establish through historical analysis and update periodically"
+    field: "FileAccessFrequencyBaseline"
+  -
+    description: "Approved WMI classes and methods for legitimate permission operations (e.g., Win32_SecurityDescriptor) - maintain based on authorized management tools"
+    field: "WMIMethodInvocationWhitelist"
+mitre_platforms:
+  - "Windows"
+mitre_revoked: false
+mitre_stix_id: "x-mitre-analytic--7e4ac594-c46c-4c7e-ba6d-9a457ab1e767"
+mitre_tactic_ids: []
+mitre_tactics: []
+mitre_type: "x-mitre-analytic"
+mitre_url: "https://attack.mitre.org/detectionstrategies/DET0418#AN1177"
+mitre_version: ""
+module: "mitre"
+object_type: "analytic"
+related_canonical_ids:
+  - "mitre:analytic:AN1177"
+  - "mitre:data_component:DC0008"
+  - "mitre:data_component:DC0032"
+  - "mitre:data_component:DC0039"
+  - "mitre:data_component:DC0059"
+  - "mitre:data_component:DC0064"
+  - "mitre:data_component:DC0066"
+  - "mitre:detection_strategy:DET0418"
+related_mitre_ids:
+  - "AN1177"
+related_pages: []
+relationships: []
+source_name: "MITRE ATT&CK Enterprise"
+source_retrieved_at: "2026-05-04T08:12:44.163959+00:00"
+source_sha256: "df520ea0775a57db7bff760145b02fed89290802913e056b7ed5970b02f3626a"
+source_url: "https://attack.mitre.org/detectionstrategies/DET0418#AN1177"
+source_version: ""
+tags:
+  - "attackstack"
+  - "kb"
+  - "mitre"
+  - "analytic"
+title: "Analytic 1177"
+unsafe_content_notes: []
+unsafe_content_removed: false
+version: "1.0"
+ws_path: "ws/mitre/analytics/AN1177-analytic-1177.md"
+---
+
+<!-- GENERATED BY ATTACKSTACK. DO NOT EDIT THIS FILE DIRECTLY. USE ws/ NOTES INSTEAD. -->
+
+> [!info]+ Description
+> Multi-stage Windows DACL manipulation behavioral chain: (1) Process creation of permission-modifying utilities (icacls.exe, takeown.exe, attrib.exe, cacls.exe) or PowerShell ACL cmdlets, (2) Command-line analysis revealing privilege escalation intent through suspicious parameters (/grant, /takeown, /T, Set-Acl), (3) DACL modification events (4670) correlating with process execution, (4) Subsequent file access attempts (4663) indicating successful permission bypass, (5) Potential follow-on persistence or lateral movement activities
+
+![[ws/mitre/analytics/AN1177-analytic-1177]]
+
+> [!example]- detect
+> - MITRE ATT&CK Detection Strategies
+>   - [[kb/mitre/detection-strategies/DET0418-windows-dacl-manipulation-behavioral-chain-detection-strategy|Windows DACL Manipulation Behavioral Chain Detection Strategy]]
+>     - [[kb/mitre/analytics/AN1177-analytic-1177|AN1177 - Multi-stage Windows DACL manipulation behavioral chain: (1) Process creation of permission-modifying utilities (icacls.exe, takeown.exe, attrib.exe, cacls.exe) or PowerShell ACL...]]
+>       - Log Sources
+>         - WinEventLog:Security - EventCode=4688
+>         - WinEventLog:Security - EventCode=4663, 4670, 4656
+>         - WinEventLog:Security - EventCode=4663, 4656, 4658
+>         - WinEventLog:Sysmon - EventCode=11
+>         - WinEventLog:PowerShell - EventCode=4103, 4104, 4105, 4106
+>         - WinEventLog:WMI - EventCode=5857, 5858, 5860, 5861
+>       - Mutable Elements
+>         - TemporalCorrelationWindow - Time window for correlating process creation (4688/sysmon 1) with DACL changes (4670) and subsequent access (4663) - default 300 seconds, adjust based on system performance and network latency
+>         - SensitivePathWhitelist - Environment-specific critical directories requiring enhanced monitoring (e.g., C:\Windows\System32, C:\Program Files, %USERPROFILE%\AppData) - customize per organizational security requirements
+>         - AuthorizedAdministratorAccounts - User accounts and service accounts authorized to perform legitimate DACL modifications - update to reflect current administrative staff and automated processes
+>         - SuspiciousCommandLinePatterns - Regex patterns for detecting malicious intent in permission modification commands - tune to reduce false positives while maintaining detection efficacy
+>         - BusinessHoursThreshold - Time-based risk scoring modifier for permission changes occurring outside standard business hours - adjust based on organizational work patterns
+>         - PowerShellScriptBlockSizeThreshold - Minimum PowerShell script block size for ACL-related content analysis - balance between detection coverage and log volume
+>         - FileAccessFrequencyBaseline - Statistical baseline for normal file access patterns post-permission change - establish through historical analysis and update periodically
+>         - WMIMethodInvocationWhitelist - Approved WMI classes and methods for legitimate permission operations (e.g., Win32_SecurityDescriptor) - maintain based on authorized management tools
+>       - Data Components
+>         - [[kb/mitre/data-components/DC0008-wmi-creation|WMI Creation]]
+>         - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>         - [[kb/mitre/data-components/DC0039-file-creation|File Creation]]
+>         - [[kb/mitre/data-components/DC0059-file-metadata|File Metadata]]
+>         - [[kb/mitre/data-components/DC0064-command-execution|Command Execution]]
+>         - [[kb/mitre/data-components/DC0066-active-directory-object-modification|Active Directory Object Modification]]
+
+> [!info]- data components
+> - MITRE ATT&CK Data Components
+>   - [[kb/mitre/data-components/DC0008-wmi-creation|WMI Creation]]
+>   - [[kb/mitre/data-components/DC0032-process-creation|Process Creation]]
+>   - [[kb/mitre/data-components/DC0039-file-creation|File Creation]]
+>   - [[kb/mitre/data-components/DC0059-file-metadata|File Metadata]]
+>   - [[kb/mitre/data-components/DC0064-command-execution|Command Execution]]
+>   - [[kb/mitre/data-components/DC0066-active-directory-object-modification|Active Directory Object Modification]]
+
+> [!cite]- metadata
+> **Source:** MITRE ATT&CK Enterprise
+> **Log Sources:**
+> - WinEventLog:Security - EventCode=4688
+> - WinEventLog:Security - EventCode=4663, 4670, 4656
+> - WinEventLog:Security - EventCode=4663, 4656, 4658
+> - WinEventLog:Sysmon - EventCode=11
+> - WinEventLog:PowerShell - EventCode=4103, 4104, 4105, 4106
+> - WinEventLog:WMI - EventCode=5857, 5858, 5860, 5861
+>
+> **Mutable Elements:**
+> - TemporalCorrelationWindow - Time window for correlating process creation (4688/sysmon 1) with DACL changes (4670) and subsequent access (4663) - default 300 seconds, adjust based on system performance and network latency
+> - SensitivePathWhitelist - Environment-specific critical directories requiring enhanced monitoring (e.g., C:\Windows\System32, C:\Program Files, %USERPROFILE%\AppData) - customize per organizational security requirements
+> - AuthorizedAdministratorAccounts - User accounts and service accounts authorized to perform legitimate DACL modifications - update to reflect current administrative staff and automated processes
+> - SuspiciousCommandLinePatterns - Regex patterns for detecting malicious intent in permission modification commands - tune to reduce false positives while maintaining detection efficacy
+> - BusinessHoursThreshold - Time-based risk scoring modifier for permission changes occurring outside standard business hours - adjust based on organizational work patterns
+> - PowerShellScriptBlockSizeThreshold - Minimum PowerShell script block size for ACL-related content analysis - balance between detection coverage and log volume
+> - FileAccessFrequencyBaseline - Statistical baseline for normal file access patterns post-permission change - establish through historical analysis and update periodically
+> - WMIMethodInvocationWhitelist - Approved WMI classes and methods for legitimate permission operations (e.g., Win32_SecurityDescriptor) - maintain based on authorized management tools
+>
+> **References:**
+> - https://attack.mitre.org/detectionstrategies/DET0418#AN1177
