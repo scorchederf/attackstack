@@ -20,6 +20,8 @@ def test_list_modules_outputs_mitre_only(capsys) -> None:
     assert exit_code == 0
     output = capsys.readouterr().out
     assert "mitre" in output
+    assert "core" in output
+    assert "yes" in output
     assert "lolbas" not in output
 
 

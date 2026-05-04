@@ -11,6 +11,17 @@
 - [ ] `tests/modules/<module_name>/test_parser.py`
 - [ ] `tests/modules/<module_name>/test_writer.py`
 
+## Required integration
+
+- [ ] Analyse the source before implementation
+- [ ] Classify each resource type as `attack`, `defend`, or `detect`
+- [ ] Ask the user to approve the proposed module structure
+- [ ] Implement the `SourceModule` lifecycle
+- [ ] Register the module in `src/attackstack/modules/__init__.py`
+- [ ] Run after the MITRE core module
+- [ ] Resolve ATT&CK references through the core object index
+- [ ] Write only into the module's own KB and workspace folders
+
 ## Required metadata
 
 - [ ] `canonical_id`
@@ -55,3 +66,4 @@ Any future module should include parser, writer, manifest, templates, and tests.
 ## Related pages
 
 - [Writing A Module](09-writing-a-module.md)
+- [Agent Module Build Instructions](13-agent-module-build-instructions.md)

@@ -372,18 +372,9 @@ def root_index_body() -> str:
 
     return "\n".join(
         [
-            "## Map",
+            "## Framework",
             "",
-            "```text",
-            "Tactics",
-            "  -> Techniques / Subtechniques",
-            "       -> Detection Strategies",
-            "            -> Analytics",
-            "                 -> Data Components",
-            "",
-            "Tools -> Techniques / Subtechniques",
-            "Mitigations -> Techniques / Subtechniques",
-            "```",
+            "![[kb/mitre/mitre-framework.canvas]]",
             "",
             "## Sections",
             "",

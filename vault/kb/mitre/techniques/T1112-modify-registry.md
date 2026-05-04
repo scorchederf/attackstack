@@ -59,7 +59,7 @@ external_references:
     source_name: "Unit42 BabyShark Feb 2019"
     url: "https://unit42.paloaltonetworks.com/new-babyshark-malware-targets-u-s-national-security-think-tanks/"
 generated: true
-generated_at: "2026-05-04T08:12:46.337127+00:00"
+generated_at: "2026-05-04T11:23:39.013318+00:00"
 generated_by: "attackstack"
 generator_version: "0.1.0"
 html_sanitized: true
@@ -108,7 +108,7 @@ related_mitre_ids:
 related_pages: []
 relationships: []
 source_name: "MITRE ATT&CK Enterprise"
-source_retrieved_at: "2026-05-04T08:12:44.163959+00:00"
+source_retrieved_at: "2026-05-04T11:23:30.103481+00:00"
 source_sha256: "df520ea0775a57db7bff760145b02fed89290802913e056b7ed5970b02f3626a"
 source_url: "https://attack.mitre.org/techniques/T1112"
 source_version: ""

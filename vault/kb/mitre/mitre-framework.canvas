@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"tactics","type":"file","file":"kb/mitre/tactics/index.md","x":-520,"y":-120,"width":260,"height":100},
+		{"id":"techniques","type":"file","file":"kb/mitre/techniques/index.md","x":-160,"y":-120,"width":300,"height":100},
+		{"id":"detection-strategies","type":"file","file":"kb/mitre/detection-strategies/index.md","x":240,"y":-120,"width":320,"height":100},
+		{"id":"analytics","type":"file","file":"kb/mitre/analytics/index.md","x":660,"y":-120,"width":260,"height":100},
+		{"id":"data-components","type":"file","file":"kb/mitre/data-components/index.md","x":1020,"y":-120,"width":300,"height":100},
+		{"id":"tools","type":"file","file":"kb/mitre/tools/index.md","x":-520,"y":100,"width":260,"height":100},
+		{"id":"mitigations","type":"file","file":"kb/mitre/mitigations/index.md","x":-520,"y":280,"width":260,"height":100},
+		{"id":"core-flow","type":"text","text":"# Core Flow\n\nTactics organize techniques.\n\nTechniques are detected by strategies.\n\nStrategies are implemented by analytics.\n\nAnalytics use data components.","x":240,"y":100,"width":360,"height":230}
+	],
+	"edges":[
+		{"id":"edge-tactics-techniques","fromNode":"tactics","fromSide":"right","toNode":"techniques","toSide":"left","label":"organize"},
+		{"id":"edge-techniques-detection-strategies","fromNode":"techniques","fromSide":"right","toNode":"detection-strategies","toSide":"left","label":"detected by"},
+		{"id":"edge-detection-strategies-analytics","fromNode":"detection-strategies","fromSide":"right","toNode":"analytics","toSide":"left","label":"implemented by"},
+		{"id":"edge-analytics-data-components","fromNode":"analytics","fromSide":"right","toNode":"data-components","toSide":"left","label":"uses"},
+		{"id":"edge-tools-techniques","fromNode":"tools","fromSide":"right","toNode":"techniques","toSide":"bottom","label":"used for"},
+		{"id":"edge-mitigations-techniques","fromNode":"mitigations","fromSide":"right","toNode":"techniques","toSide":"bottom","label":"mitigates"},
+		{"id":"edge-core-flow-detection-strategies","fromNode":"core-flow","fromSide":"top","toNode":"detection-strategies","toSide":"bottom"}
+	]
+}

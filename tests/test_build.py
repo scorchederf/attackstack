@@ -104,15 +104,15 @@ def test_validate_project_passes_for_fixture_project(tmp_path: Path) -> None:
     assert result.ok
 
 
-def test_validate_project_fails_when_mitre_is_disabled(tmp_path: Path) -> None:
+def test_validate_project_keeps_mitre_enabled_as_core(tmp_path: Path) -> None:
     create_required_project_files(tmp_path)
     config = make_config(tmp_path, mitre_enabled=False)
     paths = build_project_paths(config, root=tmp_path)
 
     result = validate_project(config, paths)
 
-    assert not result.ok
-    assert "mitre" in result.errors[0].lower()
+    assert result.ok
+    assert enabled_module_names(config) == ["mitre"]
 
 
 def test_enabled_module_names_are_ordered(tmp_path: Path) -> None:

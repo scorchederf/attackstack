@@ -1,15 +1,30 @@
-"""Fixed module registry for the MITRE-only generator."""
+"""Module registry with MITRE as the core build layer."""
 
 from __future__ import annotations
 
 from typing import Any
 
 from attackstack.config import Config
-from attackstack.modules.mitre.manifest import MODULE_MANIFEST as MITRE_MANIFEST
+from attackstack.modules.base import SourceModule
+from attackstack.modules.mitre.core import MitreCoreModule
 
-AVAILABLE_MODULES: dict[str, dict[str, Any]] = {
-    "mitre": MITRE_MANIFEST,
+CORE_MODULE_NAME = "mitre"
+
+AVAILABLE_MODULES: dict[str, SourceModule] = {
+    CORE_MODULE_NAME: MitreCoreModule(),
 }
+
+
+def get_module(name: str) -> SourceModule:
+    """Return a registered source module by name."""
+
+    return AVAILABLE_MODULES[name]
+
+
+def core_module_names() -> list[str]:
+    """Return module names that always form the base build."""
+
+    return [CORE_MODULE_NAME]
 
 
 def list_module_rows(config: Config) -> list[dict[str, Any]]:
@@ -17,7 +32,8 @@ def list_module_rows(config: Config) -> list[dict[str, Any]]:
 
     module_config = config.section("modules")
     rows = []
-    for name, manifest in AVAILABLE_MODULES.items():
+    for name, module in AVAILABLE_MODULES.items():
+        manifest = module.manifest
         configured = module_config.get(name, {})
         rows.append(
             {
@@ -26,6 +42,7 @@ def list_module_rows(config: Config) -> list[dict[str, Any]]:
                 "enabled": bool(configured.get("enabled", manifest["enabled_by_default"])),
                 "order": int(configured.get("order", 999)),
                 "requires": manifest["requires"],
+                "core": name in core_module_names(),
                 "object_types": manifest["object_types"],
                 "contains_offensive_content": manifest["contains_offensive_content"],
             }

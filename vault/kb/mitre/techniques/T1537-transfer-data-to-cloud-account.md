@@ -43,7 +43,7 @@ external_references:
     source_name: "DOJ GRU Indictment Jul 2018"
     url: "https://cdn.cnn.com/cnn/2018/images/07/13/gru.indictment.pdf"
 generated: true
-generated_at: "2026-05-04T08:12:46.337127+00:00"
+generated_at: "2026-05-04T11:23:39.013318+00:00"
 generated_by: "attackstack"
 generator_version: "0.1.0"
 html_sanitized: true
@@ -86,7 +86,7 @@ related_mitre_ids:
 related_pages: []
 relationships: []
 source_name: "MITRE ATT&CK Enterprise"
-source_retrieved_at: "2026-05-04T08:12:44.163959+00:00"
+source_retrieved_at: "2026-05-04T11:23:30.103481+00:00"
 source_sha256: "df520ea0775a57db7bff760145b02fed89290802913e056b7ed5970b02f3626a"
 source_url: "https://attack.mitre.org/techniques/T1537"
 source_version: ""

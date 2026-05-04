@@ -15,6 +15,7 @@ REQUIRED_DOCS = [
     "docs/10-module-checklist.md",
     "docs/11-testing.md",
     "docs/12-troubleshooting.md",
+    "docs/13-agent-module-build-instructions.md",
     "docs/source-attribution.md",
 ]
 
@@ -57,7 +58,12 @@ def test_docs_describe_current_module_and_safety_model() -> None:
     overview = Path("docs/00-overview.md").read_text(encoding="utf-8")
     safety = Path("docs/08-safety-model.md").read_text(encoding="utf-8")
     modules = Path("docs/09-writing-a-module.md").read_text(encoding="utf-8")
+    agent_instructions = Path("docs/13-agent-module-build-instructions.md").read_text(
+        encoding="utf-8"
+    )
 
     assert "MITRE ATT&CK is the only generated knowledge source" in overview
     assert "unsafe HTML is stripped" in safety
-    assert "currently builds only MITRE" in modules
+    assert "currently builds MITRE as core" in modules
+    assert "Classify every resource type" in agent_instructions
+    assert "`attack`, `defend`, `detect`" in agent_instructions

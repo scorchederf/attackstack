@@ -8,20 +8,19 @@ from pathlib import Path
 from attackstack.config import Config
 from attackstack.indexes import ObjectIndex
 from attackstack.markdown import render_generated_markdown, utc_now_iso
-from attackstack.models import SourceRecord
-from attackstack.modules import list_module_rows
-from attackstack.modules.mitre.module import (
-    load_mitre_source,
-    parse_mitre_source,
+from attackstack.modules import core_module_names, get_module, list_module_rows
+from attackstack.modules.base import (
+    ModuleBuildContext,
+    apply_module_result,
+    relative_to_root,
 )
-from attackstack.modules.mitre.writer import MitreWriter
 from attackstack.paths import ProjectPaths, safe_join
 from attackstack.reports import ReportCollector, ReportWriter
 from attackstack.safety import (
     ensure_generated_file_can_be_deleted,
     ensure_generated_file_can_be_overwritten,
 )
-from attackstack.workspace import WorkspaceManager, default_workspace_dirs
+from attackstack.workspace import WorkspaceManager
 
 
 @dataclass(frozen=True)
@@ -55,9 +54,7 @@ def run_build(config: Config, paths: ProjectPaths, options: BuildOptions) -> Rep
     if not validation.ok:
         raise ValueError("; ".join(validation.errors))
 
-    enabled_modules = [
-        name for name in enabled_module_names(config, options.modules) if name == "mitre"
-    ]
+    enabled_modules = enabled_module_names(config, options.modules)
     collector = ReportCollector()
     collector.enabled_modules.extend(enabled_modules)
     for warning in validation.warnings:
@@ -80,7 +77,7 @@ def run_build(config: Config, paths: ProjectPaths, options: BuildOptions) -> Rep
     for module_name in enabled_modules:
         workspace_result = workspace_manager.ensure_module_dirs(
             module_name,
-            default_workspace_dirs(module_name),
+            get_module(module_name).workspace_dirs(),
         )
         collector.workspace_dirs.extend(
             relative_to_root(path, paths.root) for path in workspace_result.workspace_dirs
@@ -90,46 +87,17 @@ def run_build(config: Config, paths: ProjectPaths, options: BuildOptions) -> Rep
         )
 
     combined_index = ObjectIndex()
-    if "mitre" in enabled_modules:
-        mitre_source = load_mitre_source(
-            config,
-            paths.cache,
-            no_download=options.no_download,
-            force_download=options.force_download,
-        )
-        parsed_mitre = parse_mitre_source(mitre_source.path)
-        mitre_writer = MitreWriter(
-            vault_root=paths.vault,
-            kb_root=paths.kb,
-            ws_root=paths.ws,
-            template_root=paths.templates,
-            generator_version=str(config.section("project").get("generator_version", "0.1.0")),
-            source_version=mitre_source.source_version,
-            source_retrieved_at=mitre_source.retrieved_at,
-            source_sha256=mitre_source.source_sha256,
-        )
-        mitre_result = mitre_writer.write(parsed_mitre)
-        collector.generated_files.extend(
-            relative_to_root(path, paths.root) for path in mitre_result.generated_files
-        )
-        collector.generated_dirs.extend(
-            relative_to_root(path, paths.root) for path in unique_paths(mitre_result.generated_dirs)
-        )
-        for object_id, notes in mitre_result.unsafe_html_notes.items():
-            collector.add_unsafe_html_stripped(object_id, notes)
-        collector.add_source_record(
-            "mitre",
-            SourceRecord(
-                name="MITRE ATT&CK Enterprise",
-                url=mitre_source.source_url,
-                local_path=mitre_source.path,
-                version=mitre_source.source_version,
-                retrieved_at=mitre_source.retrieved_at,
-                sha256=mitre_source.source_sha256,
-            ),
-        )
-        for obj in mitre_result.knowledge_objects:
-            combined_index.add(obj)
+    context = ModuleBuildContext(
+        config=config,
+        paths=paths,
+        no_download=options.no_download,
+        force_download=options.force_download,
+        generator_version=str(config.section("project").get("generator_version", "0.1.0")),
+    )
+    for module_name in enabled_modules:
+        module = get_module(module_name)
+        module_result = module.build(context, combined_index)
+        apply_module_result(collector, paths, module_name, module_result, combined_index)
 
     if collector.unresolved_mitre_links and bool(
         config.section("safety").get("fail_on_unresolved_mitre_links", True)
@@ -204,15 +172,12 @@ def validate_project(
     errors: list[str] = []
     warnings: list[str] = []
     try:
-        enabled = [
-            name
-            for name in enabled_module_names(config, selected_modules or [])
-            if name == "mitre"
-        ]
+        enabled = enabled_module_names(config, selected_modules or [])
     except ValueError as error:
         return ValidationResult(errors=[str(error)])
-    if "mitre" not in enabled:
-        errors.append("Module 'mitre' is required.")
+    missing_core = [name for name in core_module_names() if name not in enabled]
+    if missing_core:
+        errors.append(f"Core module(s) are required: {', '.join(missing_core)}")
     for path in [paths.vault, paths.kb, paths.ws, paths.cache, paths.logs, paths.templates]:
         if not path.is_absolute():
             errors.append(f"Resolved path is not absolute: {path}")
@@ -234,7 +199,7 @@ def validate_project(
 
 
 def enabled_module_names(config: Config, selected_modules: list[str] | None = None) -> list[str]:
-    """Return enabled module names sorted by configured order."""
+    """Return enabled module names sorted by configured order, with core modules first."""
 
     selected = set(selected_modules or [])
     available = {row["name"] for row in list_module_rows(config)}
@@ -243,12 +208,21 @@ def enabled_module_names(config: Config, selected_modules: list[str] | None = No
         raise ValueError(f"Unknown module(s): {', '.join(sorted(unknown))}")
     rows = []
     for row in list_module_rows(config):
-        if selected:
+        if row["core"]:
+            rows.append(row)
+        elif selected:
             if row["name"] in selected:
                 rows.append(row)
         elif row["enabled"]:
             rows.append(row)
-    return [row["name"] for row in rows]
+    seen: set[str] = set()
+    ordered = []
+    for row in rows:
+        if row["name"] in seen:
+            continue
+        seen.add(row["name"])
+        ordered.append(row["name"])
+    return ordered
 
 
 def write_root_indexes(paths: ProjectPaths, enabled_modules: list[str]) -> None:
@@ -303,26 +277,6 @@ def root_index_metadata(path: Path) -> dict[str, object]:
         "related_pages": [],
         "relationships": [],
     }
-
-
-def relative_to_root(path: Path, root: Path) -> str:
-    """Return a POSIX path relative to the project root."""
-
-    return path.resolve().relative_to(root.resolve()).as_posix()
-
-
-def unique_paths(paths: list[Path]) -> list[Path]:
-    """Return paths in first-seen order without duplicates."""
-
-    seen: set[Path] = set()
-    unique: list[Path] = []
-    for path in paths:
-        resolved = path.resolve()
-        if resolved in seen:
-            continue
-        seen.add(resolved)
-        unique.append(path)
-    return unique
 
 
 def validation_to_text(result: ValidationResult) -> str:

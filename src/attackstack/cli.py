@@ -115,11 +115,15 @@ def run_list_modules(config: Config) -> int:
     """Print available modules in a simple table."""
 
     rows = list_module_rows(config)
-    print("name    enabled  order  requires  object_types")
-    print("------  -------  -----  --------  ------------")
+    print("name    enabled  core  order  requires  object_types")
+    print("------  -------  ----  -----  --------  ------------")
     for row in rows:
         requires = ", ".join(row["requires"]) if row["requires"] else "-"
         object_types = ", ".join(row["object_types"])
         enabled = "yes" if row["enabled"] else "no"
-        print(f"{row['name']:<6}  {enabled:<7}  {row['order']:<5}  {requires:<8}  {object_types}")
+        core = "yes" if row["core"] else "no"
+        print(
+            f"{row['name']:<6}  {enabled:<7}  {core:<4}  "
+            f"{row['order']:<5}  {requires:<8}  {object_types}"
+        )
     return 0
